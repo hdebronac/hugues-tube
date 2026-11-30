@@ -1,28 +1,28 @@
 {
  "curseurs": {
   "algotrading|comments": {
-   "plus_ancien": 1782973697,
-   "plus_recent": 1795444470
+   "plus_ancien": 1782243731,
+   "plus_recent": 1796045509
   },
   "algotrading|posts": {
-   "plus_ancien": 1662287106,
-   "plus_recent": 1795440562
+   "plus_ancien": 1651805127,
+   "plus_recent": 1796048909
   },
   "quantfinance|comments": {
-   "plus_ancien": 1790664558,
-   "plus_recent": 1795440479
+   "plus_ancien": 1789950048,
+   "plus_recent": 1796053430
   },
   "quantfinance|posts": {
-   "plus_ancien": 1776006342,
-   "plus_recent": 1795447694
+   "plus_ancien": 1769398461,
+   "plus_recent": 1796052909
   },
   "quant|comments": {
-   "plus_ancien": 1786934905,
-   "plus_recent": 1795436831
+   "plus_ancien": 1786279644,
+   "plus_recent": 1796044254
   },
   "quant|posts": {
-   "plus_ancien": 1710784653,
-   "plus_recent": 1795439017
+   "plus_ancien": 1697214431,
+   "plus_recent": 1796044254
   }
  },
  "elements": {
@@ -1610,6 +1610,22 @@
     "zmNM4m11rdY"
    ]
   },
+  "reddit:178qa7p": {
+   "auteur": "reddit:moalgos",
+   "communaute": "r/quant",
+   "date": 1697407185,
+   "fil": "reddit:178qa7p",
+   "id": "reddit:178qa7p",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/178qa7p/trading_system_tutorial/\nNow I am no expert at algorithmic trading, but in this video I developed a moving average algorithm and a socket connection with trading functions executed by rest. Feel free to watch the video or look at the code or both. However please do not trade with this code, this video is simply to teach how to use WebSockets, Rest Api's, Ping servers, Use Numpy & Threading.\n\nRepo: https://github.com/MoQuant/AlgoTradingSystem\n\nVideo: https://youtu.be/w4R7TR_W318?feature=shared",
+   "titre_fil": "Trading System Tutorial",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/178qa7p/",
+   "videos": [
+    "w4R7TR_W318"
+   ]
+  },
   "reddit:179srta": {
    "auteur": "reddit:Ahsan-Trader",
    "communaute": "r/algotrading",
@@ -1656,6 +1672,54 @@
    "url": "https://www.reddit.com/r/algotrading/comments/179yd4j/",
    "videos": [
     "hiBvPPjCIGc"
+   ]
+  },
+  "reddit:17d8h44": {
+   "auteur": "reddit:Odd_Discipline9354",
+   "communaute": "r/quant",
+   "date": 1697911370,
+   "fil": "reddit:17d8h44",
+   "id": "reddit:17d8h44",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/17d8h44/investing_in_the_us_market_in_the_odd_years/\nThis is not me saying, but actually a [famous quant youtuber in Korea posted this vid](https://www.youtube.com/watch?v=zR4wCKrnojI&t=40s&ab_channel=%ED%95%A0%EC%88%98%EC%9E%88%EB%8B%A4%21%EC%95%8C%EA%B3%A0%ED%88%AC%EC%9E%90) (it's in Korean), in which he argues that people should invest in the odd years and not the even years.\n\n**If you had invested in even years in the S&P 500, your cumulative returns would have been 154%, while if you had invested in odd years, you would have earned 1,931%.**\n\nI clicked the video knowing that this should be just plain bad data mining practice.\n\nBasically, the main reason for even year underperformance is that the US elections are held only in even years, and the worse performing even years was a result of a US election in which uncertainty was at peak (two strong candidates).\n\nIf you look at the table below (even year US broad market performance), the negative annual returns that had the largest contribution to overall underperformance happened in years in which a global macro risk event occurred (1974 - year after oil shock, Bretton-Woods, 2002- tech bubble, 2008 - subprime, 2022 - Fed tightening after COVID rally). This guy didn't mention a thing about these macro catalysts but instead argued that during these years uncertainty from US election was at peak, which resulted in huge underperformance.\n\n&#x200B;\n\nhttps://preview.redd.it/eg7k0022ilvb1.p […]",
+   "titre_fil": "Investing in the US market in the odd years provide superior returns compared to investing in even years",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/17d8h44/",
+   "videos": [
+    "zR4wCKrnojI"
+   ]
+  },
+  "reddit:17d8hxg": {
+   "auteur": "reddit:Odd_Discipline9354",
+   "communaute": "r/quant",
+   "date": 1697911431,
+   "fil": "reddit:17d8hxg",
+   "id": "reddit:17d8hxg",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/17d8hxg/investing_in_the_us_market_in_the_odd_years/\n This is not me saying, but actually a [famous quant youtuber in Korea posted this vid](https://www.youtube.com/watch?v=zR4wCKrnojI&t=40s&ab_channel=%ED%95%A0%EC%88%98%EC%9E%88%EB%8B%A4%21%EC%95%8C%EA%B3%A0%ED%88%AC%EC%9E%90) (it's in Korean), in which he argues that people should invest in the odd years and not the even years.\n\n**If you had invested in even years in the S&P 500, your cumulative returns would have been 154%, while if you had invested in odd years, you would have earned 1,931%.**\n\nI clicked the video knowing that this should be just plain bad data mining practice.\n\nBasically, the main reason for even year underperformance is that the US elections are held only in even years, and the worse performing even years was a result of a US election in which uncertainty was at peak (two strong candidates).\n\nIf you look at the table below (even year US broad market performance), the negative annual returns that had the largest contribution to overall underperformance happened in years in which a global macro risk event occurred (1974 - year after oil shock, Bretton-Woods, 2002- tech bubble, 2008 - subprime, 2022 - Fed tightening after COVID rally). This guy didn't mention a thing about these macro catalysts but instead argued that during these years uncertainty from US election was at peak, which resulted in huge underperformance.\n\nhttps://preview.redd.it/ypqrzbaeilvb1.png?width= […]",
+   "titre_fil": "Investing in the US market in the odd years provide superior returns compared to investing in even years",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/17d8hxg/",
+   "videos": [
+    "zR4wCKrnojI"
+   ]
+  },
+  "reddit:17fymdb": {
+   "auteur": "reddit:mackey88",
+   "communaute": "r/quant",
+   "date": 1698216022,
+   "fil": "reddit:17fymdb",
+   "id": "reddit:17fymdb",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/17fymdb/delta_as_a_probability_of_itmotm_seems_pretty/\nI have some historical option data and tried to do the analysis of the title by plotting the data.\n\nhttps://preview.redd.it/5t7kegh9lawb1.png?width=965&format=png&auto=webp&s=cc15b8a9dcb7b237c3b8485f6a2494dc7249a4ac\n\nGenerally, the chart makes sense. Y values greater than 1 are ITM, and less than 1 are OTM. As delta increases, more options shift to ITM at expiration. As I don't just have tons of data points at .5 delta I used binning with delta between .48 and .52 to see how close they are to 50/50 ITM/OTM. The results were 1192/2125 for ITM/OTM. You can visually see this here:\n\n&#x200B;\n\nhttps://preview.redd.it/ibemfcd0nawb1.png?width=964&format=png&auto=webp&s=44750568467770352e13f7aa026fd13fe9d9ac10\n\nDoes anyone have an explanation why .5 delta wouldn't end up closer to 50/50 for ITM/OTM? \n\nI try to walk through my data in a youtube video I made, but this kind of has me stumped unless my code is totally messed up. [https://youtu.be/MYnnhJNKqZU?si=aQRvADUvSmY2NKPr](https://youtu.be/MYnnhJNKqZU?si=aQRvADUvSmY2NKPr)",
+   "titre_fil": "Delta as a probability of ITM/OTM seems pretty flawed",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/17fymdb/",
+   "videos": [
+    "MYnnhJNKqZU"
    ]
   },
   "reddit:17gbwwy": {
@@ -1722,6 +1786,23 @@
     "5XoIEi6CYPQ"
    ]
   },
+  "reddit:17m4bjo": {
+   "auteur": "reddit:OppositeMidnight",
+   "communaute": "r/quant",
+   "date": 1698934165,
+   "fil": "reddit:17m4bjo",
+   "id": "reddit:17m4bjo",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/17m4bjo/quant_research_for_the_week/\n# ArXiv\n\nFinance\n\n[**Estimating Realized Correlation in High-Frequency Financial Data**](https://arxiv.org/abs/2310.19992): A new method for analyzing high-frequency financial data shows that intraday market changes are mainly driven by intraday correlation changes. (2023-10-30, shares: 5)\n\n[**Agent-based Model for Deep Hedging**](https://arxiv.org/pdf/2310.18755.pdf): The Chiarella-Heston model, an advanced agent-based model, enhances deep hedging strategies by incorporating different types of traders, and performs better in creating realistic financial time series than three other models. (2023-10-28, shares: 9)\n\n[**Estimating Systemic Risk in Networks**](https://arxiv.org/abs/2310.18658): The article proposes a two-step nonparametric estimation method for measuring financial systemic risk, showing that only the second step's estimation error affects the results. (2023-10-28, shares: 4)\n\n[**Optimal Fees in Hedge Funds with Compensation**](http://dx.doi.org/10.1016/j.jbankfin.2020.105884): The research suggests alternative fee schemes for hedge funds, arguing that traditional management and performance fees are suboptimal and that the recommended schemes reduce the fund's volatility. (2023-10-29, shares: 3)\n\n[**Visibility Graph Analysis of Oil Futures Markets**](https://arxiv.org/abs/2310.18903): A study using visibility graph methodology examines the effects of the Russia-Ukraine conflict and COVID […]",
+   "titre_fil": "Quant Research for the Week",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/17m4bjo/",
+   "videos": [
+    "PtzCJvdWdJc",
+    "trVhkfwfzPg"
+   ]
+  },
   "reddit:17mmyeg": {
    "auteur": "reddit:Accomplished_Tie6830",
    "communaute": "r/algotrading",
@@ -1736,6 +1817,22 @@
    "url": "https://www.reddit.com/r/algotrading/comments/17mmyeg/",
    "videos": [
     "lq5pKwPXmys"
+   ]
+  },
+  "reddit:17ngzcj": {
+   "auteur": "reddit:mackey88",
+   "communaute": "r/quant",
+   "date": 1699085510,
+   "fil": "reddit:17ngzcj",
+   "id": "reddit:17ngzcj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/17ngzcj/delta_as_a_probability_of_itmotm_part_2/\nIn my [last post](https://www.reddit.com/r/quant/comments/17fymdb/delta_as_a_probability_of_itmotm_seems_pretty/?utm_source=share&utm_medium=web2x&context=3) I looked at some historical option data to see if delta could be exploited to choose better positions. I feel like I ended up with more questions than answers. A few comments gave me some other things to consider, so here is an update.\n\nFirst, the data. I used options for SPY from October 20th 2021 to November 3rd 2023(pulling data from every 6th day). For calls, this gave me 99,817 data points and for puts 104,047 data points. These two charts can be downloaded from my Google Drive: [https://drive.google.com/drive/folders/1Mz1JiEIlViAkOu8yYV6iJQAeQxrSCPV6?usp=drive\\_link](https://drive.google.com/drive/folders/1Mz1JiEIlViAkOu8yYV6iJQAeQxrSCPV6?usp=drive_link)\n\nCalls Chart\n\nhttps://preview.redd.it/l5wbvgf5eayb1.png?width=693&format=png&auto=webp&s=abae0b7f25dcd363a6f9c0fe930e01e155e5b6a7\n\nPut Chart\n\nhttps://preview.redd.it/hicbq05deayb1.png?width=684&format=png&auto=webp&s=f4198f49cc0ea138453a29eaeec84a6b1c253994\n\nTo create a similar-looking charts, I multiplied all put deltas by -1 and inversed the ratio for strike price vs close price at expiration so that on the y less than 1.0 is OTM and greater than 1.0 is ITM. While it is clear there is a skew on the data it is hard to tell by how much. As a result, I pulled actual numbers. In  […]",
+   "titre_fil": "Delta as a probability of ITM/OTM - Part 2",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/17ngzcj/",
+   "videos": [
+    "9VOpQE0QoA0"
    ]
   },
   "reddit:17no60f": {
@@ -1786,6 +1883,22 @@
     "JMqM17S9AHc"
    ]
   },
+  "reddit:17zfgga": {
+   "auteur": "reddit:Marvelous_Mischief",
+   "communaute": "r/quant",
+   "date": 1700451749,
+   "fil": "reddit:17zfgga",
+   "id": "reddit:17zfgga",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/17zfgga/beginner_how_can_i_test_for_cointegration_for_a/\nHello everyone, I'm a beginner trying to create a pairs trading algorithm. I'm currently researching how to find cointegrated stocks and I found this video:  [Testing for Cointegration for Statistical Arbitrage and Pairs-Trading Strategies (Python) - YouTube](https://www.youtube.com/watch?v=84zGcQkYioo) \n\n&#x200B;\n\nI implemented the code which you can check out here:  [https://pastebin.com/uedt6yHF](https://pastebin.com/uedt6yHF) \n\nTesting for XOM and CVX over 2011 to 2020 shows a high p-value and a less than 90% success rate after running an Augmented Dickey-Fuller test on the residuals between the two pairs. However, I also found this online cointegration analyzer:  [Asset Cointegration Analysis (portfoliovisualizer.com)](https://www.portfoliovisualizer.com/asset-cointegration)  which finds a >95% success rate and a p-value of 0.02. \n\n&#x200B;\n\nI later ran tests on IVV and SPY, which are both S&P500 ETFs and theoretically should be highly cointegrated (which [portfoliovisualizer.com](https://portfoliovisualizer.com) confirms) but my algorithm returns a p-value of 0.31 and an adf value of -1.72 (time period of 2011 to 2020). \n\nI'm assuming I went wrong somewhere in the code, but can anyone confirm?",
+   "titre_fil": "[Beginner] How can I test for cointegration for a pairs trading strategy?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/17zfgga/",
+   "videos": [
+    "84zGcQkYioo"
+   ]
+  },
   "reddit:1805uiu": {
    "auteur": "reddit:Westernworld1",
    "communaute": "r/algotrading",
@@ -1832,6 +1945,58 @@
    "url": "https://www.reddit.com/r/algotrading/comments/186nwgp/",
    "videos": [
     "xeVGYDzWZTI"
+   ]
+  },
+  "reddit:186r4to": {
+   "auteur": "reddit:OppositeMidnight",
+   "communaute": "r/quant",
+   "date": 1701269368,
+   "fil": "reddit:186r4to",
+   "id": "reddit:186r4to",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/186r4to/quant_research_of_the_week_4th_edition/\n# SSRN\n\n### Recently Published\n\n## Quantitative\n\n[**Learning Algorithms and Spoofing**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4639959): The paper presents a model to test if a trading algorithm can manipulate the limit order book, concluding that market conditions can allow such manipulation. (2023-11-21, shares: 18.0)\n\n[**Machine Learning for Asset Management**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4638186): Machine Learning for Asset Management discusses the use of machine learning in finance, its history, and its applications in asset management. (2023-11-20, shares: 6.0)\n\n[**Machine Learning for Path-Dependent Contracts**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4646847): The study introduces machine learning algorithms for pricing certain financial products and a new method for calculating sensitivities using Chebyshev interpolation techniques. (2023-11-28, shares: 5.0)\n\n[**Reinforcement Learning for Quadratic Hedging**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4645455): The study compares Reinforcement Learning and Deep Trajectory-based Stochastic Optimal Control in hedging a European call option under different market conditions. (2023-11-20, shares: 3.0)\n\n[**Shared Causal Manifolds for Risk Management**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4637990): A finance webinar presented a machine learning-based framework for […]",
+   "titre_fil": "Quant Research of the Week (4th Edition)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/186r4to/",
+   "videos": [
+    "hoJcpI_cknw",
+    "gpUboY0au_E",
+    "LlWDx0LSDok",
+    "sbFUxYuaxnE",
+    "nktWfI-F6wo"
+   ]
+  },
+  "reddit:187oow5": {
+   "auteur": "reddit:moalgos",
+   "communaute": "r/quant",
+   "date": 1701367085,
+   "fil": "reddit:187oow5",
+   "id": "reddit:187oow5",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/oeIB-wsjpfc?feature=shared\nSo I made this simple statistical analyzer which imports a stock and plots whether its current price is either in the upper or lower tail of the normal distribution. The time period examined is also able to be changed and there are plots of its candlesticks and its correlation to the S&P 500 along with a simple Anova table testing its alpha and beta for significance. Overall I will say this is very basic, but me being an aspiring quant, I love working on these types of programs to boost my skills and make it in in a few years.",
+   "titre_fil": "Simple Statistical Analysis Web-App for Stocks",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/187oow5/",
+   "videos": [
+    "oeIB-wsjpfc"
+   ]
+  },
+  "reddit:187u7u9": {
+   "auteur": "reddit:squarerootof-1",
+   "communaute": "r/quant",
+   "date": 1701380973,
+   "fil": "reddit:187u7u9",
+   "id": "reddit:187u7u9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=V7wAwqUm4wo\nAn Ex-Brevan Howard quant friend of mine just started making YouTube videos for quant interview example questions.",
+   "titre_fil": "Drunkard on a Cliff | Quant Interviews",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/187u7u9/",
+   "videos": [
+    "V7wAwqUm4wo"
    ]
   },
   "reddit:188h02e": {
@@ -1898,6 +2063,39 @@
     "FRS5eAHKCB8"
    ]
   },
+  "reddit:18brvj5": {
+   "auteur": "reddit:sna9py33",
+   "communaute": "r/quant",
+   "date": 1701824754,
+   "fil": "reddit:18brvj5",
+   "id": "reddit:18brvj5",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/QRXeOFrbnfY?t=43",
+   "titre_fil": "Advice for frustrated Citadel Employees",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/18brvj5/",
+   "videos": [
+    "QRXeOFrbnfY"
+   ]
+  },
+  "reddit:18csq03": {
+   "auteur": "reddit:OppositeMidnight",
+   "communaute": "r/quant",
+   "date": 1701944807,
+   "fil": "reddit:18csq03",
+   "id": "reddit:18csq03",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/18csq03/quant_research_of_the_week_5th_edition/\n \n\n# SSRN\n\n### Recently Published\n\n## Quantitative\n\n[**Deep Reinforcement Learning for US Equities Trading**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4645453): The study shows that Deep Reinforcement Learning can effectively interpret synthetic alpha signals in financial trading, outperforming the market benchmark. (2023-11-27, shares: 3.0)\n\n[**Machine Learning for Portfolio Performance**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4655091): The study introduces a method to determine the impact of individual factors on portfolio performance, providing insights into the economic value of return predictability in machine learning models. (2023-11-29, shares: 2.0)\n\n[**Machine Learning for Path-Dependent Contracts**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4646847): The study introduces a new method for pricing financial products with early-termination features using machine learning algorithms and Chebyshev interpolation techniques. (2023-11-28, shares: 5.0)\n\n[**Historical Calibration of SVJD Models with Deep Learning**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4650097): The paper suggests using deep neural networks to calibrate parameters of Stochastic Volatility Jump Diffusion models, proving to be more accurate, robust, and faster than other methods. (2023-12-01, shares: 2.0)\n\n## Financial\n\n[**Competition between ETFs and Mutual Funds**](https:// […]",
+   "titre_fil": "Quant Research of the Week (5th Edition)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/18csq03/",
+   "videos": [
+    "XAGA5A4wR20",
+    "k67wtyWWfx8"
+   ]
+  },
   "reddit:18dnsry": {
    "auteur": "reddit:Defiant-Branch4346",
    "communaute": "r/algotrading",
@@ -1928,6 +2126,42 @@
    "url": "https://www.reddit.com/r/algotrading/comments/18ftgmq/",
    "videos": [
     "2CA05KLXvcA"
+   ]
+  },
+  "reddit:18hj2ww": {
+   "auteur": "reddit:OppositeMidnight",
+   "communaute": "r/quant",
+   "date": 1702480693,
+   "fil": "reddit:18hj2ww",
+   "id": "reddit:18hj2ww",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/18hj2ww/quant_research_of_the_week_6th_edition/\n# SSRN\n\n### Recently Published\n\n## Quantitative\n\n[**Volatility Modeling with Covariates using Deep Learning**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4657189): The RECHX model, integrating exogenous variables into a recurrent neural network, is introduced for predicting volatility in financial assets. (2023-12-07, shares: 5.0)\n\n[**Portfolio Asset Selection with Graph Based Representation Learning**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4659016): The Representation Portfolio Selection (RPS) method is introduced for portfolio optimization, showing that popular algorithms can benefit from this asset selection approach. (2023-12-09, shares: 2.0)\n\n[**TimesNet for Volatility Forecasting**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4660025): The study shows that the TimesNet model is effective in predicting stock volatility, particularly during extreme market movements, making it a strong neural network benchmark in volatility research. (2023-12-10, shares: 3.0)\n\n[**Comparative Analysis of LLMs for Financial Sentiment**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4658156): The use of Large Language Models, specifically the gpt3.5turbo model, in financial sentiment analysis is examined, highlighting the potential of in-context learning and fine-tuning on finance-specific datasets. (2023-12-08, shares: 4.0)\n\n[**Optimal Attention Allocation for Portfoli […]",
+   "titre_fil": "Quant Research of the Week (6th Edition)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/18hj2ww/",
+   "videos": [
+    "S1Yyn9Vs5Tk",
+    "P4_iexMuhKg",
+    "IiAiTxlCZrM",
+    "TM_gSy4rZ2g",
+    "aWUdci7T-Ig"
+   ]
+  },
+  "reddit:18i1u5e": {
+   "auteur": "reddit:kingsley_heath",
+   "communaute": "r/quant",
+   "date": 1702533252,
+   "fil": "reddit:18i1u5e",
+   "id": "reddit:18i1u5e",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/18i1u5e/can_chatgpt_forecast_stock_price_movements/\nThought this lecture was interesting. Have any of you tried this?   \n\n\n* Video lecture: [https://youtu.be/IiAiTxlCZrM](https://youtu.be/IiAiTxlCZrM)\n* Link to the original paper: [https://papers.ssrn.com/sol3/papers.cfm?abstract\\_id=4412788](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4412788)",
+   "titre_fil": "Can ChatGPT Forecast Stock Price Movements?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/18i1u5e/",
+   "videos": [
+    "IiAiTxlCZrM"
    ]
   },
   "reddit:18jrpr1": {
@@ -1978,6 +2212,38 @@
     "2cj0EF1Ydhk"
    ]
   },
+  "reddit:18mxfpn": {
+   "auteur": "reddit:OppositeMidnight",
+   "communaute": "r/quant",
+   "date": 1703086667,
+   "fil": "reddit:18mxfpn",
+   "id": "reddit:18mxfpn",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/18mxfpn/quant_research_of_the_week_7th_edition/\n# SSRN\n\n### Recently Published\n\n## Quantitative\n\n[**Tactical ETF Strategy: Volatility Risk Premia & Crisis Alpha Harvesting**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4666899): The author proposes a systematic method for investing in volatility risk premia via ETFs, utilizing futures contracts for backtesting data. (2023-12-17, shares: 2.0)\n\n[**Online Portfolio Selection with Deep Sequence Features and Reversal Info**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4669850): A new algorithm uses machine learning and financial data to improve online portfolio selection and automated trading. (2023-12-19, shares: 2.0)\n\n[**Fractional Regularization for Sparse Portfolio Optimization**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4666990): The paper introduces a new L1L2 regularized sparse portfolio optimization model using the ADMM method, and discusses an extension of the model to include a more general L1Lq regularization. (2023-12-17, shares: 3.0)\n\n## Financial\n\n[**ETF Cross-Arbitrage**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4667997): Due to the unique characteristics of the ETF lending market, ETFs are costlier to borrow than stocks, creating profitable opportunities for cross-ETF arbitrage. (2023-12-18, shares: 2.0)\n\n[**Cryptocurrency Carry Trade: Risk and Return**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4666425): Cryptocurrency carry tr […]",
+   "titre_fil": "Quant Research of the Week (7th Edition)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/18mxfpn/",
+   "videos": [
+    "4Yy2IjRztyg"
+   ]
+  },
+  "reddit:18ncwuc": {
+   "auteur": "reddit:Distinct-Wafer6667",
+   "communaute": "r/quant",
+   "date": 1703128375,
+   "fil": "reddit:18ncwuc",
+   "id": "reddit:18ncwuc",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/_7yVHLUX94w\n[removed]",
+   "titre_fil": "How to Easily Calculate Portfolio Variance for Multiple Securities in Excel (total & active risk ) https://youtu.be/_7yVHLUX94w",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/18ncwuc/",
+   "videos": [
+    "_7yVHLUX94w"
+   ]
+  },
   "reddit:18osj1n": {
    "auteur": "reddit:johjoel4",
    "communaute": "r/algotrading",
@@ -2026,6 +2292,26 @@
     "_dp4dEzU80E"
    ]
   },
+  "reddit:18xm0ls": {
+   "auteur": "reddit:OppositeMidnight",
+   "communaute": "r/quant",
+   "date": 1704295762,
+   "fil": "reddit:18xm0ls",
+   "id": "reddit:18xm0ls",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/18xm0ls/quant_research_of_the_week_8th_edition/\n# ArXiv\n\n# Finance\n\n[**Forecasting implied volatility with path-dependence**](http://arxiv.org/abs/2312.15950): A new forecasting model is suggested that uses past returns and their squares to predict implied volatility surfaces and underlying asset returns for up to two years. (2023-12-26, shares: 8)\n\n[**Risk-neutral PDE for portfolio diversification**](http://arxiv.org/abs/2401.00949): A formula is introduced for the conditional probability of a portfolio based on its optimal common drivers, aiding in dynamic risk management. (2024-01-01, shares: 7)\n\n[**Trading strategies with shadow prices optimization**](http://arxiv.org/abs/2401.00970): A paper finds that a simple shadow price strategy for maximizing long-term returns given average volatility is nearly optimal, but suggests alternative strategies for different risk aversions. (2024-01-01, shares: 6)\n\n[**Deep reinforcement learning for quant trading**](http://arxiv.org/abs/2312.15730): AI and machine learning are revolutionizing quantitative trading with advanced algorithms, including a new model, QTNet, that uses deep reinforcement learning to manage volatile financial data. (2023-12-25, shares: 6)\n\n[**Stochastic-horizon reinforcement learning for CVA hedging**](http://arxiv.org/abs/2312.14044): The study explores dynamic risk management of potential credit losses on a derivatives portfolio, using recent advancements in risk-averse Re […]",
+   "titre_fil": "Quant Research of the Week (8th Edition)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/18xm0ls/",
+   "videos": [
+    "VMFN-1zPnsk",
+    "f0al9173xno",
+    "Ds1kU-rPRL8",
+    "RXnG6_mnDhM",
+    "s-JtMjnKsec"
+   ]
+  },
   "reddit:18y3kzs": {
    "auteur": "reddit:Loud_Examination9919",
    "communaute": "r/algotrading",
@@ -2058,6 +2344,22 @@
     "HLrnZeTSEzc"
    ]
   },
+  "reddit:192wdfq": {
+   "auteur": "reddit:mackey88",
+   "communaute": "r/quant",
+   "date": 1704851420,
+   "fil": "reddit:192wdfq",
+   "id": "reddit:192wdfq",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/192wdfq/spy_and_qqq_historical_option_data/\nI have collected about 2ish years of SPY and QQQ option data. It is JSON format and was pulled 2x per days. It isn’t perfect but thought others might be able to make use of it.\n\nhttps://drive.google.com/drive/folders/1DB5c7rL-DCGJgivTOnooX-TVp_8cKSAP\n\nI pulled the data everyday including weekends. Depending on how you use the data you will need to remove weekend data(the weekend data is just the close data from Friday). Also occasionally a data request failed and files ended up with a size of 0 kb. The file might also need to be removed if I hadn’t gotten them all already.\n\nHere is a tutorial where I go through some sample data to get you started if you need help. \n\nhttps://youtu.be/sqKzx4-FLbU",
+   "titre_fil": "SPY and QQQ Historical Option Data",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/192wdfq/",
+   "videos": [
+    "sqKzx4-FLbU"
+   ]
+  },
   "reddit:1938nmm": {
    "auteur": "reddit:YosephusMaximus0",
    "communaute": "r/algotrading",
@@ -2072,6 +2374,22 @@
    "url": "https://www.reddit.com/r/algotrading/comments/1938nmm/",
    "videos": [
     "QMT8qBCeQz8"
+   ]
+  },
+  "reddit:195u10t": {
+   "auteur": "reddit:danipudani",
+   "communaute": "r/quant",
+   "date": 1705169190,
+   "fil": "reddit:195u10t",
+   "id": "reddit:195u10t",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/LVBcYGZPfKU?si=uZpGAODFkfkh6e1C\nPeter Norvig, one of the world’s leading AI experts talks about the “death of data science” and the next AI Winter",
+   "titre_fil": "The next AI winter? with AI author Peter Norvig",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/195u10t/",
+   "videos": [
+    "LVBcYGZPfKU"
    ]
   },
   "reddit:196efny": {
@@ -2104,6 +2422,41 @@
    "url": "https://www.reddit.com/r/algotrading/comments/196zr28/",
    "videos": [
     "r6UfZGelnDA"
+   ]
+  },
+  "reddit:1994aei": {
+   "auteur": "reddit:OppositeMidnight",
+   "communaute": "r/quant",
+   "date": 1705517345,
+   "fil": "reddit:1994aei",
+   "id": "reddit:1994aei",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/1994aei/quant_research_of_the_week_10th_edition/\n# SSRN\n\n### Recently Published\n\n**Quantitative**\n\n[**SpotV2Net: Intraday Spot Volatility Forecasting**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4692194): SpotV2Net, a new forecasting model based on Graph Attention Network architecture, enhances the accuracy of intraday spot volatility predictions for financial assets. (2024-01-11, shares: 2.0)\n\n[**Model Averaging & Double Machine Learning**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4691169): The article presents two new stacking methods for double-debiased machine learning (DDML), showing its robustness against unknown functional forms, with software available in Stata and R. (2024-01-11, shares: 3.0)\n\n[**Data Preparation for Code Smell Detection: A Literature Review**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4693778): The review examines data preparation techniques in deep learning-based code smell detection, suggesting ways to prepare high-quality data and emphasizing the need for data diversity, standardization, and accessibility. (2024-01-13, shares: 2.0)\n\n**Financial**\n\n[**Gamma Risk and Volatility Propagation in Trading**](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4692190): A study reveals that short-term options trading does not increase market volatility, but rather has an inverse relationship with intraday volatility. (2024-01-11, shares: 27.0)\n\n[**Option Flows and Market Instability** […]",
+   "titre_fil": "Quant Research of the Week (10th Edition)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1994aei/",
+   "videos": [
+    "qkKAJwg4ohQ",
+    "T-AyBUMcWeg",
+    "5w99hUczjyY",
+    "BYZntg0228I"
+   ]
+  },
+  "reddit:19clasu": {
+   "auteur": "reddit:Distinct-Wafer6667",
+   "communaute": "r/quant",
+   "date": 1705891713,
+   "fil": "reddit:19clasu",
+   "id": "reddit:19clasu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/19clasu/payback_yield/\nLoans: What is Payback Yield?\nhttps://youtu.be/ascDSiX6ydQ",
+   "titre_fil": "Payback yield",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/19clasu/",
+   "videos": [
+    "ascDSiX6ydQ"
    ]
   },
   "reddit:19d0irg": {
@@ -2218,6 +2571,54 @@
     "VJm9BBJwMDY"
    ]
   },
+  "reddit:19t9yfy93eva9": {
+   "auteur": "reddit:starostise",
+   "communaute": "r/quant",
+   "date": 1795797464,
+   "fil": "reddit:1y5yhsi",
+   "id": "reddit:19t9yfy93eva9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "It's not much about which language is faster, managing an orderbook needs a specific data structure that does not create a copy of the data table at each insertion or deletion. These operations should be done in place.\n\nBut then that's just the first step.\n\nIn our case, we had to create our own dedicated DataFrame objects in Python to store and update the raw data in real time. Then, computations are done from much smaller samples that are created as actual pandas.DataFrame because they are only meant to be read.\n\nCheck out David Gross' lecture [**https://www.youtube.com/watch?v=8uAW5FQtcvE**](https://www.youtube.com/watch?v=8uAW5FQtcvE)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/quant/comments/1y5yhsi/_/19t9yfy93eva9/",
+   "videos": [
+    "8uAW5FQtcvE"
+   ]
+  },
+  "reddit:19ta1am7ibukj": {
+   "auteur": "reddit:GregTalksMoney",
+   "communaute": "r/algotrading",
+   "date": 1795801300,
+   "fil": "reddit:1y6uhiq",
+   "id": "reddit:19ta1am7ibukj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "for the doubters here is a video of the bot trading live: [https://youtu.be/GfI6bm7fozY](https://youtu.be/GfI6bm7fozY)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/algotrading/comments/1y6uhiq/_/19ta1am7ibukj/",
+   "videos": [
+    "GfI6bm7fozY"
+   ]
+  },
+  "reddit:19ta1dmtee742": {
+   "auteur": "reddit:GregTalksMoney",
+   "communaute": "r/algotrading",
+   "date": 1795801413,
+   "fil": "reddit:1y6uhiq",
+   "id": "reddit:19ta1dmtee742",
+   "mots": [],
+   "source": "reddit",
+   "texte": "did I vibe code this screen share too? [https://youtu.be/GfI6bm7fozY](https://youtu.be/GfI6bm7fozY)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/algotrading/comments/1y6uhiq/_/19ta1dmtee742/",
+   "videos": [
+    "GfI6bm7fozY"
+   ]
+  },
   "reddit:1acmm9u": {
    "auteur": "reddit:dallibab",
    "communaute": "r/algotrading",
@@ -2250,6 +2651,38 @@
     "qB9N3BDERog"
    ]
   },
+  "reddit:1ahwwfd": {
+   "auteur": "reddit:donaldtrumpiscute",
+   "communaute": "r/quant",
+   "date": 1706969291,
+   "fil": "reddit:1ahwwfd",
+   "id": "reddit:1ahwwfd",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=qB9N3BDERog",
+   "titre_fil": "Could AI Trading Bots Transform the World of Investing?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1ahwwfd/",
+   "videos": [
+    "qB9N3BDERog"
+   ]
+  },
+  "reddit:1ahx83u": {
+   "auteur": "reddit:danipudani",
+   "communaute": "r/quant",
+   "date": 1706970251,
+   "fil": "reddit:1ahx83u",
+   "id": "reddit:1ahx83u",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/YkLrR74LvJU?si=Jis3hDXtKM5TAP45",
+   "titre_fil": "Darts - Time Series Forecasting in Python",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1ahx83u/",
+   "videos": [
+    "YkLrR74LvJU"
+   ]
+  },
   "reddit:1ahx8ua": {
    "auteur": "reddit:danipudani",
    "communaute": "r/algotrading",
@@ -2266,6 +2699,54 @@
     "YkLrR74LvJU"
    ]
   },
+  "reddit:1akfdhz": {
+   "auteur": "reddit:fancypigollo",
+   "communaute": "r/quant",
+   "date": 1707240873,
+   "fil": "reddit:1akfdhz",
+   "id": "reddit:1akfdhz",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/MQyyATi3_Vs?si=9a7X5oH3EGXvBLMu",
+   "titre_fil": "TA lib with Python and Pandas",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1akfdhz/",
+   "videos": [
+    "MQyyATi3_Vs"
+   ]
+  },
+  "reddit:1akfenf": {
+   "auteur": "reddit:fancypigollo",
+   "communaute": "r/quant",
+   "date": 1707240950,
+   "fil": "reddit:1akfenf",
+   "id": "reddit:1akfenf",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/MQyyATi3_Vs?si=9a7X5oH3EGXvBLMu",
+   "titre_fil": "TA lib with Python and Pandas",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1akfenf/",
+   "videos": [
+    "MQyyATi3_Vs"
+   ]
+  },
+  "reddit:1alud9n": {
+   "auteur": "reddit:datonsx",
+   "communaute": "r/quant",
+   "date": 1707394533,
+   "fil": "reddit:1alud9n",
+   "id": "reddit:1alud9n",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/mXR_6M1dhB8?feature=share",
+   "titre_fil": "Download FRED API data automatically with Python",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1alud9n/",
+   "videos": [
+    "mXR_6M1dhB8"
+   ]
+  },
   "reddit:1aml2da": {
    "auteur": "reddit:forextradinghub",
    "communaute": "r/algotrading",
@@ -2280,6 +2761,38 @@
    "url": "https://www.reddit.com/r/algotrading/comments/1aml2da/",
    "videos": [
     "azn42PK7LZ8"
+   ]
+  },
+  "reddit:1amw3nz": {
+   "auteur": "reddit:Chaos0794",
+   "communaute": "r/quant",
+   "date": 1707506198,
+   "fil": "reddit:1amw3nz",
+   "id": "reddit:1amw3nz",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/1amw3nz/futures_trading_algorithm_for_ninjatrader8/\nHey everyone, check out this upcoming Algorithm for trading futures on the NinjaTrader8 platform\n\nhttps://youtu.be/Bmy61SAqHGE?si=pA2feRv7c4N0Ksle",
+   "titre_fil": "Futures Trading Algorithm for NinjaTrader8",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1amw3nz/",
+   "videos": [
+    "Bmy61SAqHGE"
+   ]
+  },
+  "reddit:1aq4vnj": {
+   "auteur": "reddit:fancypigollo",
+   "communaute": "r/quant",
+   "date": 1707859179,
+   "fil": "reddit:1aq4vnj",
+   "id": "reddit:1aq4vnj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/t93aVVAP19E?si=Ij445B2frjrG4geW",
+   "titre_fil": "VectorBT for Quantitative Analysis in Python",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1aq4vnj/",
+   "videos": [
+    "t93aVVAP19E"
    ]
   },
   "reddit:1aq6udd": {
@@ -2314,6 +2827,22 @@
     "M-HBYEonyKA"
    ]
   },
+  "reddit:1asda2l": {
+   "auteur": "reddit:Leandro_Quant",
+   "communaute": "r/quant",
+   "date": 1708102097,
+   "fil": "reddit:1asda2l",
+   "id": "reddit:1asda2l",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/vd0Gs19A9Z8?si=D6Qs2Xlzq7n-4CWm\nHello everyone, \n\nI started a youtube channel in January : Leandro Tovnim\n\nwhose the goal is to help you to prepare interviews or to understand financial/quant concepts.\nI have experience in Investment bank and I see that some concepts are not full understand by interns or students.\n\nIn this channel I present some basic stuffs such as greeks but I prepared videos about more quantitative concepts (stochastic models, pca, fixed income, trading strat,...).\n\nI will also present some IB or Hedge funds papers that I found interesting (I have 4/5 papers/publications in mind)\n\nI hope it would help some of you to understand better some concepts.\n\nIf you have some subject that you would like to see notify it to me, I do not promise to have the answer all the time but I will try my best.\n\nThe attached video is about implied volatility",
+   "titre_fil": "Helpful YouTube Channel",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1asda2l/",
+   "videos": [
+    "vd0Gs19A9Z8"
+   ]
+  },
   "reddit:1au6iju": {
    "auteur": "reddit:WhyChooseGold",
    "communaute": "r/algotrading",
@@ -2344,6 +2873,22 @@
    "url": "https://www.reddit.com/r/algotrading/comments/1au6kaa/",
    "videos": [
     "_Qs8230jKXo"
+   ]
+  },
+  "reddit:1au6lvi": {
+   "auteur": "reddit:WhyChooseGold",
+   "communaute": "r/quant",
+   "date": 1708294593,
+   "fil": "reddit:1au6lvi",
+   "id": "reddit:1au6lvi",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/ET8295p4rcE",
+   "titre_fil": "ATRFX Is A Mutual Fund That Combines Different Trend-Following Strategies, Thoughts?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1au6lvi/",
+   "videos": [
+    "ET8295p4rcE"
    ]
   },
   "reddit:1aveo1e": {
@@ -2394,6 +2939,22 @@
     "A5w-dEgIU1M"
    ]
   },
+  "reddit:1b1nbaz": {
+   "auteur": "reddit:throwitfaraway978976",
+   "communaute": "r/quant",
+   "date": 1709068639,
+   "fil": "reddit:1b1nbaz",
+   "id": "reddit:1b1nbaz",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=A5w-dEgIU1M",
+   "titre_fil": "The Trillion Dollar Equation",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1b1nbaz/",
+   "videos": [
+    "A5w-dEgIU1M"
+   ]
+  },
   "reddit:1b1nq3h": {
    "auteur": "reddit:throwitfaraway978976",
    "communaute": "r/algotrading",
@@ -2410,6 +2971,38 @@
     "A5w-dEgIU1M"
    ]
   },
+  "reddit:1b3iidh": {
+   "auteur": "reddit:us3r001",
+   "communaute": "r/quant",
+   "date": 1709258740,
+   "fil": "reddit:1b3iidh",
+   "id": "reddit:1b3iidh",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/1b3iidh/life_of_a_quant_in_cfm_equity_background_in/\n[https://www.youtube.com/watch?v=YuMxSBxRVw0](https://www.youtube.com/watch?v=YuMxSBxRVw0)\n\nLong but enjoyable interview for noobies.\n\nSubtitles worked well for me.\n\n&#x200B;",
+   "titre_fil": "Life of a Quant in CFM (Equity) | Background in Physics (postdoc, PhD)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1b3iidh/",
+   "videos": [
+    "YuMxSBxRVw0"
+   ]
+  },
+  "reddit:1b4wgpq": {
+   "auteur": "reddit:XtianS",
+   "communaute": "r/quant",
+   "date": 1709407737,
+   "fil": "reddit:1b4wgpq",
+   "id": "reddit:1b4wgpq",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/1b4wgpq/questions_about_harq_model/\nI found [this series on youtube](https://youtu.be/1n0nlrPvE8s?si=byvPGRRYmdKFT-v3&t=9), where he creates the HARQ model in excel. My first question is, is this accurately reproduced in the video? I was able to follow along and build it, but I'm not knowledgable enough to test it.\n\nThe second question, is am I understanding this accurately? I plugged in the hourly S&P data. The forecast var for 3/1 was .19. If you were to take the square root for the volatility, that would be .44%. The intraday move from 3/1 was around .9% and the close-close was .8%. So this would seem to be a bad prediction. \n\nWhen you plug in the realized data for 3/1, the sum of the hourly RV, however, is .17. that's a more accurate prediction, but it seems I'm not understanding how to apply these numbers to real world data. Thanks in advance for any help.",
+   "titre_fil": "Questions about HARQ Model",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1b4wgpq/",
+   "videos": [
+    "1n0nlrPvE8s"
+   ]
+  },
   "reddit:1b6e32a": {
    "auteur": "reddit:getsolutions12",
    "communaute": "r/algotrading",
@@ -2424,6 +3017,22 @@
    "url": "https://www.reddit.com/r/algotrading/comments/1b6e32a/",
    "videos": [
     "d8kvLRj3mCg"
+   ]
+  },
+  "reddit:1bf4hjy": {
+   "auteur": "reddit:daydaybroskii",
+   "communaute": "r/quant",
+   "date": 1710473367,
+   "fil": "reddit:1bf4hjy",
+   "id": "reddit:1bf4hjy",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/1bf4hjy/databento_quants_worth_following/\nhttps://m.youtube.com/watch?v=f0YHj1N2Brc\n\nCool new series “quants worth following” from u/databento. Thought worth a shout. From the description…\n\n\"Quants worth following\" is our latest interview series hosted by CEO and Co-founder of Databento, Christina Qi. In this series, we aim to highlight thought leaders in the quant trading industry that we believe deserve more recognition and recommend people to follow.\n\nChristina sat down with Petra Bakosova, CEO of Hull Tactical Asset Allocation (HTAA), to gain her perspective on common quant stereotypes, career advice and resources, and upcoming trend predictions in the industry.\n\nFor more on Petra Bakosova, check out her LinkedIn profile:  \n\n / pbakosova  \n\nRead the blog here: https://to.dbn.to/48NR9YE",
+   "titre_fil": "Databento “quants worth following”",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1bf4hjy/",
+   "videos": [
+    "f0YHj1N2Brc"
    ]
   },
   "reddit:1bjkvce": {
@@ -5757,6 +6366,22 @@
     "UDJdFKquJYk"
    ]
   },
+  "reddit:1qr3t01": {
+   "auteur": "reddit:Local_Ad135",
+   "communaute": "r/quantfinance",
+   "date": 1769775246,
+   "fil": "reddit:1qr3t01",
+   "id": "reddit:1qr3t01",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=tF8e6ObjUPA",
+   "titre_fil": "Jane Street Quant Interview Question",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1qr3t01/",
+   "videos": [
+    "tF8e6ObjUPA"
+   ]
+  },
   "reddit:1qscfvj": {
    "auteur": "reddit:liliiadash",
    "communaute": "r/quant",
@@ -5771,6 +6396,38 @@
    "url": "https://www.reddit.com/r/quant/comments/1qscfvj/",
    "videos": [
     "8HYQWyPFtp0"
+   ]
+  },
+  "reddit:1qtm7cc": {
+   "auteur": "reddit:Funny_Bug_3761",
+   "communaute": "r/quantfinance",
+   "date": 1770009501,
+   "fil": "reddit:1qtm7cc",
+   "id": "reddit:1qtm7cc",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/gallery/1qtm7cc\n[https://youtube.com/shorts/FoUS-hUoHN4?si=NJ\\_s7RHB3g9bqJYR](https://youtube.com/shorts/FoUS-hUoHN4?si=NJ_s7RHB3g9bqJYR)",
+   "titre_fil": "Do you think it's real",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1qtm7cc/",
+   "videos": [
+    "FoUS-hUoHN4"
+   ]
+  },
+  "reddit:1quiipn": {
+   "auteur": "reddit:Significant-Ad1908",
+   "communaute": "r/quantfinance",
+   "date": 1770093670,
+   "fil": "reddit:1quiipn",
+   "id": "reddit:1quiipn",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1quiipn/beyond_trendlines_validating_price_breakouts_with/\nI’ve been obsessed with a specific problem lately: **false breakouts**. We’ve all been there—the chart looks perfect, the resistance breaks, you jump in, and then the market reverses 5 minutes later.\n\nTo solve this, I’ve been building a **real-time quantitative alert system**. The core idea is to move past traditional \"visual\" technical analysis and instead validate price action using more robust mathematical models—the kind usually reserved for institutional pricing desks.\n\nI’ve put together a quick demonstration of how the logic works and how it filters market noise in real-time. I’d love to get some feedback from this community on the mathematical approach I'm taking:\n\n👉[**Watch: Real-Time Quantitative Breakout System**](https://youtu.be/7IeP0KoZJ50?si=bWbj_tZ_3AHz-f2f)",
+   "titre_fil": "Beyond Trendlines: Validating Price Breakouts with Quantitative Mode",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1quiipn/",
+   "videos": [
+    "7IeP0KoZJ50"
    ]
   },
   "reddit:1qwrsrm": {
@@ -5853,6 +6510,54 @@
     "hYmR5qk4z8w"
    ]
   },
+  "reddit:1r5n4hc": {
+   "auteur": "reddit:EntrepreneurCold5668",
+   "communaute": "r/quantfinance",
+   "date": 1771182702,
+   "fil": "reddit:1r5n4hc",
+   "id": "reddit:1r5n4hc",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1r5n4hc/thoughts_on_this_for_quant_dev/\n[https://www.youtube.com/watch?v=gFxHkJTIV4U](https://www.youtube.com/watch?v=gFxHkJTIV4U)",
+   "titre_fil": "Thoughts on this for Quant Dev",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1r5n4hc/",
+   "videos": [
+    "gFxHkJTIV4U"
+   ]
+  },
+  "reddit:1r5or5f": {
+   "auteur": "reddit:Significant-Ad1908",
+   "communaute": "r/quantfinance",
+   "date": 1771186500,
+   "fil": "reddit:1r5or5f",
+   "id": "reddit:1r5or5f",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1r5or5f/20_weekly_breakout_alerts_these_4_setups_stand/\nHere’s a Reddit post in English following your exact structure, with the video link included.\n\nHi everyone,\n\nThis week we got **20+ weekly breakout alerts**.  \nAfter applying my selection filters (**controlled slope, clean structure, compression before breakout, and fundamental strength**), these are the **4 tickers I like the most right now**:\n\n# 1️⃣ ADAM — Adamas Trust Inc\n\n**Sector:** Real Estate (REIT – Mortgage)  \n**Market Cap:** 736M  \n**P/E:** 8.16  \n**Dividend Yield:** 1.24%\n\nInteresting structure coming out of a consolidation base. Valuation is relatively low, and REITs could benefit from sector rotation if conditions stay supportive.\n\n# 2️⃣ VICI — VICI Properties\n\n**Sector:** Real Estate (REIT – Diversified)  \n**Market Cap:** 31B  \n**P/E:** 29.30  \n**Dividend Yield:** 0.83%\n\nCleaner, more orderly trend compared to many other REITs. Strong market cap and liquidity, which helps execution and follow-through.\n\n# 3️⃣ PNW — Pinnacle West Capital\n\n**Sector:** Utilities (Regulated Electric)  \n**Market Cap:** 11.9B  \n**Dividend Yield:** 2.13%\n\n**Horizontal level breakout** on a key area. Defensive sector + technically clean context, which makes it a solid candidate when you want stability rather than pure momentum noise.\n\n# 4️⃣ IRM — Iron Mountain\n\n**Sector:** Real Estate (REIT – Specialty)  \n**Market Cap:** 32.4B  \n**Dividend Yield:** 3.61%\n\nSolid technical structure, recl […]",
+   "titre_fil": "20+ Weekly Breakout Alerts → These 4 Setups Stand Out (ADAM, VICI, PNW, IRM)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1r5or5f/",
+   "videos": [
+    "J9sxVbAJsyc"
+   ]
+  },
+  "reddit:1r7dyjd": {
+   "auteur": "reddit:ORATS_Matt",
+   "communaute": "r/quantfinance",
+   "date": 1771352175,
+   "fil": "reddit:1r7dyjd",
+   "id": "reddit:1r7dyjd",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=JGDzbo5qjBY",
+   "titre_fil": "They have been on a tear. Find out why. Backtesting double calendars in different volatility regimes",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1r7dyjd/",
+   "videos": [
+    "JGDzbo5qjBY"
+   ]
+  },
   "reddit:1r8i47m": {
    "auteur": "reddit:EpsilonMuV",
    "communaute": "r/quant",
@@ -5901,6 +6606,38 @@
     "hx2kR56XezQ"
    ]
   },
+  "reddit:1rkw7py": {
+   "auteur": "reddit:Common_Strategy_2497",
+   "communaute": "r/quantfinance",
+   "date": 1772655296,
+   "fil": "reddit:1rkw7py",
+   "id": "reddit:1rkw7py",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/9HD6xo2iO1g\nDropped 1 gem and disappeared",
+   "titre_fil": "Any similar channels to wallstreetquants?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1rkw7py/",
+   "videos": [
+    "9HD6xo2iO1g"
+   ]
+  },
+  "reddit:1rkzf4s": {
+   "auteur": "reddit:Local_Ad135",
+   "communaute": "r/quantfinance",
+   "date": 1772662543,
+   "fil": "reddit:1rkzf4s",
+   "id": "reddit:1rkzf4s",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=u0dCRInI-U4",
+   "titre_fil": "10 Levels Of Quant Interview Questions",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1rkzf4s/",
+   "videos": [
+    "u0dCRInI-U4"
+   ]
+  },
   "reddit:1rltzos": {
    "auteur": "reddit:Grouchy_Spare1850",
    "communaute": "r/quant",
@@ -5917,6 +6654,22 @@
     "0p8o7AeHDzg"
    ]
   },
+  "reddit:1rnkhof": {
+   "auteur": "reddit:Local_Ad135",
+   "communaute": "r/quantfinance",
+   "date": 1772915424,
+   "fil": "reddit:1rnkhof",
+   "id": "reddit:1rnkhof",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=jE9-cRkTcv4",
+   "titre_fil": "Easy Jane Street Interview Question",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1rnkhof/",
+   "videos": [
+    "jE9-cRkTcv4"
+   ]
+  },
   "reddit:1rpq86g": {
    "auteur": "reddit:Kaomet",
    "communaute": "r/quant",
@@ -5931,6 +6684,22 @@
    "url": "https://www.reddit.com/r/quant/comments/1rpq86g/",
    "videos": [
     "Ol18JoeXlVI"
+   ]
+  },
+  "reddit:1rq9luo": {
+   "auteur": "reddit:Local_Ad135",
+   "communaute": "r/quantfinance",
+   "date": 1773177018,
+   "fil": "reddit:1rq9luo",
+   "id": "reddit:1rq9luo",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=ZvUGliU1xvQ",
+   "titre_fil": "An easy citadel interview question",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1rq9luo/",
+   "videos": [
+    "ZvUGliU1xvQ"
    ]
   },
   "reddit:1rrnl73": {
@@ -5981,6 +6750,22 @@
     "Q4Ae1JOMHQ8"
    ]
   },
+  "reddit:1rrzx86": {
+   "auteur": "reddit:Remote-Law-6593",
+   "communaute": "r/quantfinance",
+   "date": 1773342399,
+   "fil": "reddit:1rrzx86",
+   "id": "reddit:1rrzx86",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1rrzx86/qbots_expands_mean_reversion_futures_grid_and/\nCrypto markets move fast. Sometimes violently fast.\n\nA coin can rise 20% overnight… only to drop 15% the next day. Traders who try to manually capture these moves often face the same challenges:\n\n• emotional decisions  \n• missed entries  \n• constant chart watching  \n• inconsistent execution\n\nThe reality is simple: **crypto markets run 24/7 — humans don’t.**\n\nThis is exactly the problem **QBots .trade** was designed to solve.\n\nInstead of guessing market direction or chasing pumps, QBots executes disciplined automated strategies that operate continuously, following strict rules designed for real market conditions.\n\nAnd the platform has just expanded significantly.\n\nExplainer video: [https://www.youtube.com/watch?v=o5lnA4xTfA4](https://www.youtube.com/watch?v=o5lnA4xTfA4)\n\n# A New Generation of QBots Strategies\n\nQBots originally launched with **Grid Trading** and **Dollar Cost Averaging (DCA)** bots — two strategies designed for volatile and trending markets.\n\nNow the platform is expanding with three additional automated strategies:\n\n• **Mean Reversion Bot (New)**  \n• **Futures Grid Bot (New)**  \n• **Momentum Bot (Launching March 2026)**\n\nEach strategy targets a different market condition, giving traders a **complete automation toolkit.**\n\n# The New Mean Reversion Bot\n\nMarkets rarely move in straight lines.\n\nPrices constantly swing between **overbought and oversold levels** — a  […]",
+   "titre_fil": "QBots Expands: Mean Reversion, Futures Grid and Momentum Bots Bring Smarter Automation to Crypto Trading",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1rrzx86/",
+   "videos": [
+    "o5lnA4xTfA4"
+   ]
+  },
   "reddit:1rsoa5r": {
    "auteur": "reddit:6212817",
    "communaute": "r/quant",
@@ -6013,6 +6798,70 @@
     "wx0-WsNR6u4"
    ]
   },
+  "reddit:1rtm5a9": {
+   "auteur": "reddit:Yawnie2",
+   "communaute": "r/quantfinance",
+   "date": 1773501736,
+   "fil": "reddit:1rtm5a9",
+   "id": "reddit:1rtm5a9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1rtm5a9/qbots_expands_mean_reversion_futures_grid_and/\nCrypto markets move fast. Sometimes violently fast.\n\nA coin can rise 20% overnight… only to drop 15% the next day. Traders who try to manually capture these moves often face the same challenges:\n\n• emotional decisions  \n• missed entries  \n• constant chart watching  \n• inconsistent execution\n\nThe reality is simple: **crypto markets run 24/7 — humans don’t.**\n\nThis is exactly the problem **QBots .trade** was designed to solve.\n\nInstead of guessing market direction or chasing pumps, QBots executes disciplined automated strategies that operate continuously, following strict rules designed for real market conditions.\n\nAnd the platform has just expanded significantly.\n\nExplainer video: [https://www.youtube.com/watch?v=o5lnA4xTfA4](https://www.youtube.com/watch?v=o5lnA4xTfA4)\n\n# A New Generation of QBots Strategies\n\nQBots originally launched with **Grid Trading** and **Dollar Cost Averaging (DCA)** bots — two strategies designed for volatile and trending markets.\n\nNow the platform is expanding with three additional automated strategies:\n\n• **Mean Reversion Bot (New)**  \n• **Futures Grid Bot (New)**  \n• **Momentum Bot (Launching March 2026)**\n\nEach strategy targets a different market condition, giving traders a **complete automation toolkit.**\n\n# The New Mean Reversion Bot\n\nMarkets rarely move in straight lines.\n\nPrices constantly swing between **overbought and oversold levels** — a  […]",
+   "titre_fil": "QBots Expands: Mean Reversion, Futures Grid and Momentum Bots Bring Smarter Automation to Crypto Trading",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1rtm5a9/",
+   "videos": [
+    "o5lnA4xTfA4"
+   ]
+  },
+  "reddit:1rtuc47": {
+   "auteur": "reddit:Local_Ad135",
+   "communaute": "r/quantfinance",
+   "date": 1773520954,
+   "fil": "reddit:1rtuc47",
+   "id": "reddit:1rtuc47",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=DoRPoSXStu0",
+   "titre_fil": "A HARD Quant Interview Question",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1rtuc47/",
+   "videos": [
+    "DoRPoSXStu0"
+   ]
+  },
+  "reddit:1rvfc6n": {
+   "auteur": "reddit:Local_Ad135",
+   "communaute": "r/quantfinance",
+   "date": 1773680680,
+   "fil": "reddit:1rvfc6n",
+   "id": "reddit:1rvfc6n",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=lGlvbdQaYHE",
+   "titre_fil": "Easy Quant Interview Question",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1rvfc6n/",
+   "videos": [
+    "lGlvbdQaYHE"
+   ]
+  },
+  "reddit:1rw47ef": {
+   "auteur": "reddit:West-Mycologist-6490",
+   "communaute": "r/quantfinance",
+   "date": 1773747875,
+   "fil": "reddit:1rw47ef",
+   "id": "reddit:1rw47ef",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=YXlZV-aiVW4\nAfter seeing bunch of retail traders get their hands on claude code and trying to automate their trading I came to a conclusion that none of them have any idea on how to backtest their strategy properly. They simply overfit it and then brag about 70% wr 3 RR strategy that they've developed.\n\n  \nThis inspired me to do a completely free guide on backtesting and I made it interactive, you can find it here: [https://www.ufvg.fun/](https://www.ufvg.fun/)\n\nIt's a step by step framework and it has many overlooked info. It is not just a reminder to prevent lookahead bias and use OOS validation. \n\nAlso I made a video about it you can give it a watch: [https://www.youtube.com/watch?v=YXlZV-aiVW4](https://www.youtube.com/watch?v=YXlZV-aiVW4)\n\n  \nlmk what yall think",
+   "titre_fil": "I made a completely free interactive backtesting guide",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1rw47ef/",
+   "videos": [
+    "YXlZV-aiVW4"
+   ]
+  },
   "reddit:1rw48g1": {
    "auteur": "reddit:West-Mycologist-6490",
    "communaute": "r/quant",
@@ -6027,6 +6876,134 @@
    "url": "https://www.reddit.com/r/quant/comments/1rw48g1/",
    "videos": [
     "YXlZV-aiVW4"
+   ]
+  },
+  "reddit:1ryircd": {
+   "auteur": "reddit:AlbertiApop2029",
+   "communaute": "r/quantfinance",
+   "date": 1773969833,
+   "fil": "reddit:1ryircd",
+   "id": "reddit:1ryircd",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/wY9RRwCcmdY\nTruly fascinating stuff.",
+   "titre_fil": "Algorithm Maker Reveals The Complete Truth Behind Market 'Manipulations' - Rishi Narang",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1ryircd/",
+   "videos": [
+    "wY9RRwCcmdY"
+   ]
+  },
+  "reddit:1rz85r0": {
+   "auteur": "reddit:AlbertiApop2029",
+   "communaute": "r/quantfinance",
+   "date": 1774040419,
+   "fil": "reddit:1rz85r0",
+   "id": "reddit:1rz85r0",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/KZeIEiBrT_w",
+   "titre_fil": "The Strange Math That Predicts (Almost) Anything",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1rz85r0/",
+   "videos": [
+    "KZeIEiBrT_w"
+   ]
+  },
+  "reddit:1rzjgpg": {
+   "auteur": "reddit:AlbertiApop2029",
+   "communaute": "r/quantfinance",
+   "date": 1774071435,
+   "fil": "reddit:1rzjgpg",
+   "id": "reddit:1rzjgpg",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/ed2FWNWwE3I",
+   "titre_fil": "Quants | The Alchemists of Wall Street",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1rzjgpg/",
+   "videos": [
+    "ed2FWNWwE3I"
+   ]
+  },
+  "reddit:1s013pa": {
+   "auteur": "reddit:AlbertiApop2029",
+   "communaute": "r/quantfinance",
+   "date": 1774123060,
+   "fil": "reddit:1s013pa",
+   "id": "reddit:1s013pa",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/Ol18JoeXlVI",
+   "titre_fil": "This Paradox Splits Smart People 50/50 - Newcomb's Paradox",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1s013pa/",
+   "videos": [
+    "Ol18JoeXlVI"
+   ]
+  },
+  "reddit:1s1pu91": {
+   "auteur": "reddit:Local_Ad135",
+   "communaute": "r/quantfinance",
+   "date": 1774291950,
+   "fil": "reddit:1s1pu91",
+   "id": "reddit:1s1pu91",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=pqrgDtfUqbQ",
+   "titre_fil": "A fun quant interview question",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1s1pu91/",
+   "videos": [
+    "pqrgDtfUqbQ"
+   ]
+  },
+  "reddit:1s3n1ts": {
+   "auteur": "reddit:Local_Ad135",
+   "communaute": "r/quantfinance",
+   "date": 1774472135,
+   "fil": "reddit:1s3n1ts",
+   "id": "reddit:1s3n1ts",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=8vzlXQJlEpo",
+   "titre_fil": "Easy Quant Interview Question",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1s3n1ts/",
+   "videos": [
+    "8vzlXQJlEpo"
+   ]
+  },
+  "reddit:1s5lfv0": {
+   "auteur": "reddit:Local_Ad135",
+   "communaute": "r/quantfinance",
+   "date": 1774657104,
+   "fil": "reddit:1s5lfv0",
+   "id": "reddit:1s5lfv0",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=fTCz5GFoPfM",
+   "titre_fil": "An easy quant interview question",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1s5lfv0/",
+   "videos": [
+    "fTCz5GFoPfM"
+   ]
+  },
+  "reddit:1s9o42q": {
+   "auteur": "reddit:ORATS_Matt",
+   "communaute": "r/quantfinance",
+   "date": 1775057979,
+   "fil": "reddit:1s9o42q",
+   "id": "reddit:1s9o42q",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=xsKC7m5Nx9E",
+   "titre_fil": "Using an options data API vs buying bulk historical files",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1s9o42q/",
+   "videos": [
+    "xsKC7m5Nx9E"
    ]
   },
   "reddit:1sbeshn": {
@@ -6045,6 +7022,22 @@
     "D9164Noaaps"
    ]
   },
+  "reddit:1sdoiai": {
+   "auteur": "reddit:not-cracked-dev",
+   "communaute": "r/quantfinance",
+   "date": 1775448410,
+   "fil": "reddit:1sdoiai",
+   "id": "reddit:1sdoiai",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1sdoiai/_/\n[https://www.youtube.com/watch?v=PT2Zu\\_rdZfI](https://www.youtube.com/watch?v=PT2Zu_rdZfI)",
+   "titre_fil": "...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1sdoiai/",
+   "videos": [
+    "PT2Zu_rdZfI"
+   ]
+  },
   "reddit:1sfgxgb": {
    "auteur": "reddit:__d_l_n__",
    "communaute": "r/quant",
@@ -6059,6 +7052,22 @@
    "url": "https://www.reddit.com/r/quant/comments/1sfgxgb/",
    "videos": [
     "KKbgulTp3FE"
+   ]
+  },
+  "reddit:1si5sye": {
+   "auteur": "reddit:Local_Ad135",
+   "communaute": "r/quantfinance",
+   "date": 1775871946,
+   "fil": "reddit:1si5sye",
+   "id": "reddit:1si5sye",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=UJbcIrrFhsw",
+   "titre_fil": "Tough Quant Interview Question",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1si5sye/",
+   "videos": [
+    "UJbcIrrFhsw"
    ]
   },
   "reddit:1sljms2": {
@@ -8653,6 +9662,54 @@
     "XZ62EwiCb4I"
    ]
   },
+  "reddit:1y467gh": {
+   "auteur": "reddit:Quantisnow",
+   "communaute": "r/quantfinance",
+   "date": 1795502196,
+   "fil": "reddit:1y467gh",
+   "id": "reddit:1y467gh",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1y467gh/sec_filings_data_for_event_studies_8k_items_form/\ndisclosure: we built this (quantisnow). 44s demo with voice: https://youtu.be/S2trZ7_MVCU\n\nposting here because it might save someone the edgar parsing step. the things that took us longest to get right were the ones event studies usually need:\n\n- 8-k events by item number (4.01 auditor changes, 5.02 officer departures, 1.03 bankruptcy, 3.01 delisting notices) with exact acceptance times in us eastern\n- form 4 open-market buys and sales with dollar values, insider role and the 10b5-1 flag, amendments marked so they don't double count\n- 13f holdings by quarter, 13d/13g stakes, xbrl statements\n- market cap and sector filters on all of it, so universes like \"microcaps only\" are one clause: `issuer.marketCap:<300000000`\n\nexample: 8-k item 4.01 filings from companies under $300m in the last 90 days returned 26 rows today. microcap open-market insider buys over $100k in the last 30 days: 102.\n\nthere's a rest api, a python-friendly json shape, some notebooks with real outputs (https://www.quantisnow.com/sec-api/notebooks), a cli and an mcp server. free to sign up.\n\ncaveats worth knowing: market cap is today's value, not point-in-time, so it's fine for screening recent events and wrong for a backtest that needs historical size buckets. tell me if that's a dealbreaker, it's the next thing i'd fix.",
+   "titre_fil": "sec filings data for event studies: 8-k items, form 4 trades and full text, filterable by market cap and sector",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1y467gh/",
+   "videos": [
+    "S2trZ7_MVCU"
+   ]
+  },
+  "reddit:1y83mut": {
+   "auteur": "reddit:krill13579",
+   "communaute": "r/quantfinance",
+   "date": 1795920349,
+   "fil": "reddit:1y83mut",
+   "id": "reddit:1y83mut",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/oegSHvz6a8w?si=5MJD3XXNq5Lpkn87\ni received two qt internship offers for next summer, one of which is citsec. i came across this video about this citsec qt intern's very negative experience, and i'm a bit worried about their culture. has anyone else who has either worked there or knows other people who have experienced similar things? any further insights would be really helpful because i'm really torn between my two offers for money/prestige related reasons.",
+   "titre_fil": "citsec qt intern had awful experience?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1y83mut/",
+   "videos": [
+    "oegSHvz6a8w"
+   ]
+  },
+  "reddit:ouvst1r": {
+   "auteur": "reddit:TinyYak8793",
+   "communaute": "r/algotrading",
+   "date": 1782901865,
+   "fil": "reddit:1u9snb0",
+   "id": "reddit:ouvst1r",
+   "mots": [],
+   "source": "reddit",
+   "texte": "[https://youtu.be/6\\_Hov8\\_bnv8](https://youtu.be/6_Hov8_bnv8)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/algotrading/comments/1u9snb0/_/ouvst1r/",
+   "videos": [
+    "6_Hov8_bnv8"
+   ]
+  },
   "reddit:oxok6ff": {
    "auteur": "reddit:Rooster_Odd",
    "communaute": "r/algotrading",
@@ -9085,6 +10142,38 @@
     "4cHiXysSrcg"
    ]
   },
+  "reddit:pbthn0q": {
+   "auteur": "reddit:Reasonable_Buddy_927",
+   "communaute": "r/quantfinance",
+   "date": 1790274788,
+   "fil": "reddit:1wojarr",
+   "id": "reddit:pbthn0q",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Yep, check out this https://youtube.com/shorts/ZnzRCfAHnyI?si=9U1yPN8GlGXysH\\_B",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1wojarr/_/pbthn0q/",
+   "videos": [
+    "ZnzRCfAHnyI"
+   ]
+  },
+  "reddit:pbthoaz": {
+   "auteur": "reddit:Reasonable_Buddy_927",
+   "communaute": "r/quantfinance",
+   "date": 1790274797,
+   "fil": "reddit:1wojarr",
+   "id": "reddit:pbthoaz",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/ZnzRCfAHnyI?si=9U1yPN8GlGXysH\\_B",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1wojarr/_/pbthoaz/",
+   "videos": [
+    "ZnzRCfAHnyI"
+   ]
+  },
   "reddit:phlcbn6": {
    "auteur": "reddit:gotcha_bitches",
    "communaute": "r/quantfinance",
@@ -9147,6 +10236,950 @@
    "url": "https://www.reddit.com/r/algotrading/comments/1x9xvmi/_/phpbnzv/",
    "videos": [
     "RvHW36lrBJ4"
+   ]
+  },
+  "reddit:un5l7r": {
+   "auteur": "reddit:One-Safety-3654",
+   "communaute": "r/algotrading",
+   "date": 1652259891,
+   "fil": "reddit:un5l7r",
+   "id": "reddit:un5l7r",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/p0vhf-7Lus4?feature=share",
+   "titre_fil": "artificial granite",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/un5l7r/",
+   "videos": [
+    "p0vhf-7Lus4"
+   ]
+  },
+  "reddit:uotcx7": {
+   "auteur": "reddit:bhg_investments",
+   "communaute": "r/algotrading",
+   "date": 1652453140,
+   "fil": "reddit:uotcx7",
+   "id": "reddit:uotcx7",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/PGiSVvFZu90",
+   "titre_fil": "Technology_Future*",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/uotcx7/",
+   "videos": [
+    "PGiSVvFZu90"
+   ]
+  },
+  "reddit:up1j74": {
+   "auteur": "reddit:Alden-OMARLTY",
+   "communaute": "r/algotrading",
+   "date": 1652476221,
+   "fil": "reddit:up1j74",
+   "id": "reddit:up1j74",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/yQMsSt5iq6w",
+   "titre_fil": "Mortgage Rate Update 05.13.22 . #mortgage #mortgagerates #interestrates #RealManCity #housingmarket #jobmarket #Viral #cryptocurrency #Cryptocrash https://youtu.be/yQMsSt5iq6w",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/up1j74/",
+   "videos": [
+    "yQMsSt5iq6w"
+   ]
+  },
+  "reddit:ur8pvj": {
+   "auteur": "reddit:Due_Act_9957",
+   "communaute": "r/algotrading",
+   "date": 1652742664,
+   "fil": "reddit:ur8pvj",
+   "id": "reddit:ur8pvj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/oMXwn263GRk",
+   "titre_fil": "see my first video on my youtube channel on",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/ur8pvj/",
+   "videos": [
+    "oMXwn263GRk"
+   ]
+  },
+  "reddit:usxxeg": {
+   "auteur": "reddit:Mountain-Kitchen-193",
+   "communaute": "r/algotrading",
+   "date": 1652945084,
+   "fil": "reddit:usxxeg",
+   "id": "reddit:usxxeg",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=-yiMrOBeX5A&feature=share",
+   "titre_fil": "STYLEV https://stylev.tb.ru/",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/usxxeg/",
+   "videos": [
+    "-yiMrOBeX5A"
+   ]
+  },
+  "reddit:v3fwun": {
+   "auteur": "reddit:Aybee-TV",
+   "communaute": "r/algotrading",
+   "date": 1654195728,
+   "fil": "reddit:v3fwun",
+   "id": "reddit:v3fwun",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/wljNd9MCkic",
+   "titre_fil": "Don't miss out on this as NFT will be locked forever soon",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/v3fwun/",
+   "videos": [
+    "wljNd9MCkic"
+   ]
+  },
+  "reddit:v3xvzm": {
+   "auteur": "reddit:Accomplished_Tie6830",
+   "communaute": "r/algotrading",
+   "date": 1654257866,
+   "fil": "reddit:v3xvzm",
+   "id": "reddit:v3xvzm",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=zw0SLNoLyms&feature=share",
+   "titre_fil": "5 Minute Gold (XAU/USD) Scalping Strategy | M5 Gold Scalping Indicator |...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/v3xvzm/",
+   "videos": [
+    "zw0SLNoLyms"
+   ]
+  },
+  "reddit:v53ue4": {
+   "auteur": "reddit:CalinCito",
+   "communaute": "r/algotrading",
+   "date": 1654395897,
+   "fil": "reddit:v53ue4",
+   "id": "reddit:v53ue4",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/_7DZLsr-Poc",
+   "titre_fil": "musica sin copyright 2022 Ian post Rapid motion",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/v53ue4/",
+   "videos": [
+    "_7DZLsr-Poc"
+   ]
+  },
+  "reddit:v53yj0": {
+   "auteur": "reddit:CalinCito",
+   "communaute": "r/algotrading",
+   "date": 1654396313,
+   "fil": "reddit:v53yj0",
+   "id": "reddit:v53yj0",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/ou8pIp5Kocs",
+   "titre_fil": "Unique visuals music 2022 youtube audio library Vidiq Descarga todo",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/v53yj0/",
+   "videos": [
+    "ou8pIp5Kocs"
+   ]
+  },
+  "reddit:v59tz0": {
+   "auteur": "reddit:Same-Childhood-206",
+   "communaute": "r/algotrading",
+   "date": 1654421444,
+   "fil": "reddit:v59tz0",
+   "id": "reddit:v59tz0",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/uZoNHOweNzc",
+   "titre_fil": "I have used this tradingview strategy and it helps identigy trends really early. Check it out!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/v59tz0/",
+   "videos": [
+    "uZoNHOweNzc"
+   ]
+  },
+  "reddit:v69358": {
+   "auteur": "reddit:dardonacci",
+   "communaute": "r/algotrading",
+   "date": 1654537265,
+   "fil": "reddit:v69358",
+   "id": "reddit:v69358",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=fEoEAbPoBGA",
+   "titre_fil": "I recommend this video for quants that want to start running high frequency trading strategies",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/v69358/",
+   "videos": [
+    "fEoEAbPoBGA"
+   ]
+  },
+  "reddit:v8zjfx": {
+   "auteur": "reddit:Accomplished_Tie6830",
+   "communaute": "r/algotrading",
+   "date": 1654835644,
+   "fil": "reddit:v8zjfx",
+   "id": "reddit:v8zjfx",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=GZbCfLQcOww&feature=share",
+   "titre_fil": "Aggressive 15 Minute Buy Sell Signal Indicator Scalping Strategy | Forex...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/v8zjfx/",
+   "videos": [
+    "GZbCfLQcOww"
+   ]
+  },
+  "reddit:v9shsa": {
+   "auteur": "reddit:Lazy-Let550",
+   "communaute": "r/algotrading",
+   "date": 1654933170,
+   "fil": "reddit:v9shsa",
+   "id": "reddit:v9shsa",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=Sz9hNavijD0&feature=share",
+   "titre_fil": "موقع لتعدين الروبل الروسي روعة اثباتات للسحوبات السابقة",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/v9shsa/",
+   "videos": [
+    "Sz9hNavijD0"
+   ]
+  },
+  "reddit:v9wb4m": {
+   "auteur": "reddit:Lazy-Let550",
+   "communaute": "r/algotrading",
+   "date": 1654949566,
+   "fil": "reddit:v9wb4m",
+   "id": "reddit:v9wb4m",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=mNtv4BiIyLo&feature=share",
+   "titre_fil": "اثبات سحب 10 دولار في 5 دقائق عمل.funbox الموقع الرائع المنافس ل",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/v9wb4m/",
+   "videos": [
+    "mNtv4BiIyLo"
+   ]
+  },
+  "reddit:vacctu": {
+   "auteur": "reddit:Lazy-Let550",
+   "communaute": "r/algotrading",
+   "date": 1655000955,
+   "fil": "reddit:vacctu",
+   "id": "reddit:vacctu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=zgp7-9O-PHs&feature=share",
+   "titre_fil": "المجاني و طريقة الحصول عليه.vip1ربح 21 دولار . شرح لل",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vacctu/",
+   "videos": [
+    "zgp7-9O-PHs"
+   ]
+  },
+  "reddit:vaqnc8": {
+   "auteur": "reddit:Ok_Opportunity_7034",
+   "communaute": "r/algotrading",
+   "date": 1655054363,
+   "fil": "reddit:vaqnc8",
+   "id": "reddit:vaqnc8",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/OS0dehOdFDk",
+   "titre_fil": "Pearson airport sucks. End the mandates now. Get our airports working again.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vaqnc8/",
+   "videos": [
+    "OS0dehOdFDk"
+   ]
+  },
+  "reddit:vb4nsp": {
+   "auteur": "reddit:Lazy-Let550",
+   "communaute": "r/algotrading",
+   "date": 1655097488,
+   "fil": "reddit:vb4nsp",
+   "id": "reddit:vb4nsp",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=bI9cOCB6vs0&feature=share",
+   "titre_fil": "The first Arab site, especially Tunisian profit. And increase YouTube views 1000 views per day for beginners",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vb4nsp/",
+   "videos": [
+    "bI9cOCB6vs0"
+   ]
+  },
+  "reddit:vdq2xh": {
+   "auteur": "reddit:Adept_Ad_3403",
+   "communaute": "r/algotrading",
+   "date": 1655397361,
+   "fil": "reddit:vdq2xh",
+   "id": "reddit:vdq2xh",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/8jY2vF8I-2U",
+   "titre_fil": "Bitcoin has lost more than 50% of its value this year. Here’s what you need to know !",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vdq2xh/",
+   "videos": [
+    "8jY2vF8I-2U"
+   ]
+  },
+  "reddit:vf7d51": {
+   "auteur": "reddit:Mountain-Kitchen-193",
+   "communaute": "r/algotrading",
+   "date": 1655562424,
+   "fil": "reddit:vf7d51",
+   "id": "reddit:vf7d51",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=nET2b_xwxRc&feature=share",
+   "titre_fil": "RockeTON построй мечту! и еще 1 страница — Личный Microsoft​ Edge 202...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vf7d51/",
+   "videos": [
+    "nET2b_xwxRc"
+   ]
+  },
+  "reddit:vfpv90": {
+   "auteur": "reddit:investingpodcastlog",
+   "communaute": "r/algotrading",
+   "date": 1655623844,
+   "fil": "reddit:vfpv90",
+   "id": "reddit:vfpv90",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=cIo7G8vvyns&feature=share",
+   "titre_fil": "Clash of the Economic Titans",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vfpv90/",
+   "videos": [
+    "cIo7G8vvyns"
+   ]
+  },
+  "reddit:vhbaw2": {
+   "auteur": "reddit:Accomplished_Tie6830",
+   "communaute": "r/algotrading",
+   "date": 1655811552,
+   "fil": "reddit:vhbaw2",
+   "id": "reddit:vhbaw2",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=ufVBFzflHUM&feature=share",
+   "titre_fil": "Live Signals Dow Jones INDEX (DJI) (US30) & S&P (US500) M1 Chart | Best ...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vhbaw2/",
+   "videos": [
+    "ufVBFzflHUM"
+   ]
+  },
+  "reddit:vjgs50": {
+   "auteur": "reddit:travelingtrader714",
+   "communaute": "r/algotrading",
+   "date": 1656048109,
+   "fil": "reddit:vjgs50",
+   "id": "reddit:vjgs50",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=u6vdIQOEbvM&feature=share",
+   "titre_fil": "Stock Market Expectations: $BHAT | $PEV | $FENG | $SFT | $BOXD | $REV | ...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vjgs50/",
+   "videos": [
+    "u6vdIQOEbvM"
+   ]
+  },
+  "reddit:vlgede": {
+   "auteur": "reddit:Stock_Tradition_3344",
+   "communaute": "r/algotrading",
+   "date": 1656283210,
+   "fil": "reddit:vlgede",
+   "id": "reddit:vlgede",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/QUTaQvnwLzM",
+   "titre_fil": "Discussion with Jim Simon, Jun 13, 2022",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vlgede/",
+   "videos": [
+    "QUTaQvnwLzM"
+   ]
+  },
+  "reddit:vlkykp": {
+   "auteur": "reddit:Apart_Savings5457",
+   "communaute": "r/algotrading",
+   "date": 1656297504,
+   "fil": "reddit:vlkykp",
+   "id": "reddit:vlkykp",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=-_xJviFppag&feature=share",
+   "titre_fil": "Nhập môn Forex|Kháng cự - Hỗ trợ. Những điều cần biết|Thị trường ngoại h...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vlkykp/",
+   "videos": [
+    "-_xJviFppag"
+   ]
+  },
+  "reddit:vlljln": {
+   "auteur": "reddit:Apart_Savings5457",
+   "communaute": "r/algotrading",
+   "date": 1656299369,
+   "fil": "reddit:vlljln",
+   "id": "reddit:vlljln",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=-_xJviFppag&feature=share",
+   "titre_fil": "Nhập môn Forex|Kháng cự - Hỗ trợ. Những điều cần biết|Thị trường ngoại h...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vlljln/",
+   "videos": [
+    "-_xJviFppag"
+   ]
+  },
+  "reddit:vmc80x": {
+   "auteur": "reddit:thedustyBc1",
+   "communaute": "r/algotrading",
+   "date": 1656383434,
+   "fil": "reddit:vmc80x",
+   "id": "reddit:vmc80x",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=hS3cK6uk0Yw",
+   "titre_fil": "ripple xrp: this could be a major turn in the lawsuit, sec chairman speaks out! (btc a commodity?!)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vmc80x/",
+   "videos": [
+    "hS3cK6uk0Yw"
+   ]
+  },
+  "reddit:vmenma": {
+   "auteur": "reddit:Commercial-Reply-322",
+   "communaute": "r/algotrading",
+   "date": 1656391396,
+   "fil": "reddit:vmenma",
+   "id": "reddit:vmenma",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=3aaRvT_SMCo&feature=share",
+   "titre_fil": "RankMate Review : Guaranteed Rank Your Site......",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vmenma/",
+   "videos": [
+    "3aaRvT_SMCo"
+   ]
+  },
+  "reddit:vmrz8q": {
+   "auteur": "reddit:TheBullishShark",
+   "communaute": "r/algotrading",
+   "date": 1656435529,
+   "fil": "reddit:vmrz8q",
+   "id": "reddit:vmrz8q",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/2c7HM8deSMI",
+   "titre_fil": "Weekly Watch (06/28)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vmrz8q/",
+   "videos": [
+    "2c7HM8deSMI"
+   ]
+  },
+  "reddit:vqapeg": {
+   "auteur": "reddit:truthexposed786",
+   "communaute": "r/algotrading",
+   "date": 1656827644,
+   "fil": "reddit:vqapeg",
+   "id": "reddit:vqapeg",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/iQ4CTt9wTRQ",
+   "titre_fil": "Ambassador - Free Palestine (Official Video)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vqapeg/",
+   "videos": [
+    "iQ4CTt9wTRQ"
+   ]
+  },
+  "reddit:vr1kqt": {
+   "auteur": "reddit:Apart_Savings5457",
+   "communaute": "r/algotrading",
+   "date": 1656918494,
+   "fil": "reddit:vr1kqt",
+   "id": "reddit:vr1kqt",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=8utUOJ8w09w&feature=share",
+   "titre_fil": "Nhập môn Forex|Đọc hiểu câu chuyên của nến|Thị trường ngoại hối Forex Vi...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vr1kqt/",
+   "videos": [
+    "8utUOJ8w09w"
+   ]
+  },
+  "reddit:vrp9av": {
+   "auteur": "reddit:RecommendationTop457",
+   "communaute": "r/algotrading",
+   "date": 1656994248,
+   "fil": "reddit:vrp9av",
+   "id": "reddit:vrp9av",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=MP87-SkxdLI&feature=share",
+   "titre_fil": "THE GENIE SCRIPT REVIEW! [KNOW IT FIRST!] https://www.digistore24.com/re...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vrp9av/",
+   "videos": [
+    "MP87-SkxdLI"
+   ]
+  },
+  "reddit:vsw1v8": {
+   "auteur": "reddit:Adept_Ad_3403",
+   "communaute": "r/algotrading",
+   "date": 1657129996,
+   "fil": "reddit:vsw1v8",
+   "id": "reddit:vsw1v8",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/UHQiUT_PV1g",
+   "titre_fil": "Who REALLY controls GAS prices? (IT IS NOT WHO YOU THINK)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vsw1v8/",
+   "videos": [
+    "UHQiUT_PV1g"
+   ]
+  },
+  "reddit:vvqgkc": {
+   "auteur": "reddit:Ralph_greg",
+   "communaute": "r/algotrading",
+   "date": 1657456123,
+   "fil": "reddit:vvqgkc",
+   "id": "reddit:vvqgkc",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/tkx9qT8SacU",
+   "titre_fil": "ANALYSIS ON EURAUD PAIR",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vvqgkc/",
+   "videos": [
+    "tkx9qT8SacU"
+   ]
+  },
+  "reddit:vx4k43": {
+   "auteur": "reddit:Ralph_greg",
+   "communaute": "r/algotrading",
+   "date": 1657607864,
+   "fil": "reddit:vx4k43",
+   "id": "reddit:vx4k43",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=kKnYlufQzzM&feature=share",
+   "titre_fil": "Analysis on EURGBP 12/07/22 (FOREX ANALYSIS THIS WEEK)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vx4k43/",
+   "videos": [
+    "kKnYlufQzzM"
+   ]
+  },
+  "reddit:vxjb2j": {
+   "auteur": "reddit:zerotoprotrader",
+   "communaute": "r/algotrading",
+   "date": 1657653849,
+   "fil": "reddit:vxjb2j",
+   "id": "reddit:vxjb2j",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=jiwrvx16mvM&feature=share",
+   "titre_fil": "CRYPTOCURRENCY BOT LONG AND SHORT SIGNALS NO REPAINTING 96%",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/vxjb2j/",
+   "videos": [
+    "jiwrvx16mvM"
+   ]
+  },
+  "reddit:w08r5x": {
+   "auteur": "reddit:CatalystNZ",
+   "communaute": "r/algotrading",
+   "date": 1657948245,
+   "fil": "reddit:w08r5x",
+   "id": "reddit:w08r5x",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/ABlJpup5pDw",
+   "titre_fil": "I'm working on visualizing Back-tests and Market Breadth of US Stocks, and I put together a short video if anyone is interested (Grafana/Python)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/w08r5x/",
+   "videos": [
+    "ABlJpup5pDw"
+   ]
+  },
+  "reddit:w0l8uu": {
+   "auteur": "reddit:slinger0",
+   "communaute": "r/algotrading",
+   "date": 1657991063,
+   "fil": "reddit:w0l8uu",
+   "id": "reddit:w0l8uu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/dy4dnPRvO7U",
+   "titre_fil": "19years old Successful African trader shares his experience",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/w0l8uu/",
+   "videos": [
+    "dy4dnPRvO7U"
+   ]
+  },
+  "reddit:w34vac": {
+   "auteur": "reddit:AdministrativeSet236",
+   "communaute": "r/algotrading",
+   "date": 1658268114,
+   "fil": "reddit:w34vac",
+   "id": "reddit:w34vac",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/algotrading/comments/w34vac/are_any_of_you_using_equity_stopstake_profits/\nI'm working on a new system that only uses equity stops/tp's. I've seen how having specific values per order can easily work against you. for example the price could spike and hit either directions, yet theoretically, if you close the position it makes no difference because the next trade could close and negate it. If you made 1000 trades with a 100 pip sl&tp, you would need a probability of over 50% to be profitable, however, if you only close positions based on whatever percent of your portfolio you are willing to risk/profit then you only need to be gaining value faster than you're losing it. \n\n(obviously you would still close contradictory positions etc. based on your strategy) \n\nHere is my algorithm's back-test results on about 10 pairs: [https://youtu.be/otxprYvCHLM](https://youtu.be/otxprYvCHLM)",
+   "titre_fil": "Are any of you using equity stops/take profits?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/w34vac/",
+   "videos": [
+    "otxprYvCHLM"
+   ]
+  },
+  "reddit:w39mal": {
+   "auteur": "reddit:ccandrp",
+   "communaute": "r/algotrading",
+   "date": 1658281048,
+   "fil": "reddit:w39mal",
+   "id": "reddit:w39mal",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=sc-rQA70oMs&feature=share",
+   "titre_fil": "FOREX INDUSTRY IS SLEEPING ON ME!!!! (Official Video)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/w39mal/",
+   "videos": [
+    "sc-rQA70oMs"
+   ]
+  },
+  "reddit:w3vb3d": {
+   "auteur": "reddit:Quick_Lengthiness_45",
+   "communaute": "r/algotrading",
+   "date": 1658345701,
+   "fil": "reddit:w3vb3d",
+   "id": "reddit:w3vb3d",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/GFLx5B-5ZyY",
+   "titre_fil": "Know about indian share market end economy",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/w3vb3d/",
+   "videos": [
+    "GFLx5B-5ZyY"
+   ]
+  },
+  "reddit:w4t724": {
+   "auteur": "reddit:ComfortableNote1138",
+   "communaute": "r/algotrading",
+   "date": 1658441101,
+   "fil": "reddit:w4t724",
+   "id": "reddit:w4t724",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/uUyt7sN9NTs",
+   "titre_fil": "Can someone please give me more information on Nabriva? This is all I can find.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/w4t724/",
+   "videos": [
+    "uUyt7sN9NTs"
+   ]
+  },
+  "reddit:w5yucu": {
+   "auteur": "reddit:mastertrader13501350",
+   "communaute": "r/algotrading",
+   "date": 1658564461,
+   "fil": "reddit:w5yucu",
+   "id": "reddit:w5yucu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/FFXoDMuRWl8",
+   "titre_fil": "Best intraday indicator strategy| Best intraday Banknifty indicator strategy | +75000 profit",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/w5yucu/",
+   "videos": [
+    "FFXoDMuRWl8"
+   ]
+  },
+  "reddit:w6wv7n": {
+   "auteur": "reddit:Arakhsis29",
+   "communaute": "r/algotrading",
+   "date": 1658672872,
+   "fil": "reddit:w6wv7n",
+   "id": "reddit:w6wv7n",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/SGyjHynhyVE",
+   "titre_fil": "FAUCETPAY",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/w6wv7n/",
+   "videos": [
+    "SGyjHynhyVE"
+   ]
+  },
+  "reddit:wazkz2": {
+   "auteur": "reddit:Cold-Ad85",
+   "communaute": "r/algotrading",
+   "date": 1659084404,
+   "fil": "reddit:wazkz2",
+   "id": "reddit:wazkz2",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/zq9qtiOVU2g\nYouTube sub me",
+   "titre_fil": "BENZ OUTSIDE OFFICIAL MUSIC VIDEO",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/wazkz2/",
+   "videos": [
+    "zq9qtiOVU2g"
+   ]
+  },
+  "reddit:wbr016": {
+   "auteur": "reddit:TheAssarTeamHoldings",
+   "communaute": "r/algotrading",
+   "date": 1659163095,
+   "fil": "reddit:wbr016",
+   "id": "reddit:wbr016",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=HqDLWowhgRg",
+   "titre_fil": "Testing my latest hedging algo. $100 Targets achieved in less than a Minute",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/wbr016/",
+   "videos": [
+    "HqDLWowhgRg"
+   ]
+  },
+  "reddit:wbs74b": {
+   "auteur": "reddit:Hercules-Montana",
+   "communaute": "r/algotrading",
+   "date": 1659167879,
+   "fil": "reddit:wbs74b",
+   "id": "reddit:wbs74b",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://variety.com/2022/film/news/oppenheimer-teaser-christopher-nolan-1235321859/  -   https://youtu.be/DVEoBIZm0V8",
+   "titre_fil": "Christopher Nolan’s ‘Oppenheimer’ Teaser Arrives Online: Watch the Intense First Footage",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/wbs74b/",
+   "videos": [
+    "DVEoBIZm0V8"
+   ]
+  },
+  "reddit:wd78x1": {
+   "auteur": "reddit:BroadviewDev2020",
+   "communaute": "r/algotrading",
+   "date": 1659325062,
+   "fil": "reddit:wd78x1",
+   "id": "reddit:wd78x1",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=yIcCtXpVL5s",
+   "titre_fil": "Evija 3.1 Signal Set Generator is OUT NOW!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/wd78x1/",
+   "videos": [
+    "yIcCtXpVL5s"
+   ]
+  },
+  "reddit:wi6n04": {
+   "auteur": "reddit:MostAd1742",
+   "communaute": "r/algotrading",
+   "date": 1659845373,
+   "fil": "reddit:wi6n04",
+   "id": "reddit:wi6n04",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/3NFoiYpvhrE",
+   "titre_fil": "Berkshire Hathaway, Bank of America, Now no longer BIGGEST FINTECH COMPANY of the world. In July, 2022 This company's market capitalization made it 14th strongest company of the world. which company is this ??",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/wi6n04/",
+   "videos": [
+    "3NFoiYpvhrE"
+   ]
+  },
+  "reddit:wlvl03": {
+   "auteur": "reddit:Amanjain7",
+   "communaute": "r/algotrading",
+   "date": 1660235132,
+   "fil": "reddit:wlvl03",
+   "id": "reddit:wlvl03",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=k72j-WFnsuY&feature=share",
+   "titre_fil": "Rec Ltd Daily Chart Analysis with pattern.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/wlvl03/",
+   "videos": [
+    "k72j-WFnsuY"
+   ]
+  },
+  "reddit:wmhuyr": {
+   "auteur": "reddit:BoogieNL",
+   "communaute": "r/algotrading",
+   "date": 1660299984,
+   "fil": "reddit:wmhuyr",
+   "id": "reddit:wmhuyr",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/lsIBN4kw-pg",
+   "titre_fil": "This is how China can cause the next financial crisis😱",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/wmhuyr/",
+   "videos": [
+    "lsIBN4kw-pg"
+   ]
+  },
+  "reddit:woib4v": {
+   "auteur": "reddit:crypt0nomy",
+   "communaute": "r/algotrading",
+   "date": 1660515293,
+   "fil": "reddit:woib4v",
+   "id": "reddit:woib4v",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=cVyc46cZu-0&feature=share",
+   "titre_fil": "𝗖𝗙𝗢𝗟𝗢 𝗔𝗥𝗕𝗜𝗧𝗥𝗔𝗚𝗘, 𝗨𝗡 𝗣𝗢𝗥𝗧𝗔𝗟 𝗖𝗢𝗡 𝗜𝗡𝗙𝗢𝗥𝗠𝗔𝗖𝗜𝗢𝗡 𝗗𝗘 𝗠𝗨𝗖𝗛𝗢 𝗩𝗔𝗟𝗢𝗥",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/woib4v/",
+   "videos": [
+    "cVyc46cZu-0"
+   ]
+  },
+  "reddit:wq8tbc": {
+   "auteur": "reddit:mayra7914",
+   "communaute": "r/algotrading",
+   "date": 1660691875,
+   "fil": "reddit:wq8tbc",
+   "id": "reddit:wq8tbc",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/1gBMGd38Qko",
+   "titre_fil": "Umm an interesting topic for you ☺️",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/wq8tbc/",
+   "videos": [
+    "1gBMGd38Qko"
+   ]
+  },
+  "reddit:ws7dr5": {
+   "auteur": "reddit:Ralph_greg",
+   "communaute": "r/algotrading",
+   "date": 1660893153,
+   "fil": "reddit:ws7dr5",
+   "id": "reddit:ws7dr5",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=n-i0dh2qFFA&feature=share",
+   "titre_fil": "The Risk Management Trading Strategy That's Proven to Work",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/ws7dr5/",
+   "videos": [
+    "n-i0dh2qFFA"
+   ]
+  },
+  "reddit:wt3iiu": {
+   "auteur": "reddit:Large_Chance7067",
+   "communaute": "r/algotrading",
+   "date": 1660989953,
+   "fil": "reddit:wt3iiu",
+   "id": "reddit:wt3iiu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/56kN21NxoTY?feature=share",
+   "titre_fil": "Jonny since",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/wt3iiu/",
+   "videos": [
+    "56kN21NxoTY"
+   ]
+  },
+  "reddit:wts2ka": {
+   "auteur": "reddit:gagansahay",
+   "communaute": "r/algotrading",
+   "date": 1661061453,
+   "fil": "reddit:wts2ka",
+   "id": "reddit:wts2ka",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/MMffglCJkwo",
+   "titre_fil": "Top 10 Countries Population wise 1950 to 2022 Data",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/wts2ka/",
+   "videos": [
+    "MMffglCJkwo"
+   ]
+  },
+  "reddit:wuokzk": {
+   "auteur": "reddit:Ralph_greg",
+   "communaute": "r/algotrading",
+   "date": 1661159319,
+   "fil": "reddit:wuokzk",
+   "id": "reddit:wuokzk",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=sMDNy7ZbAH4&feature=share",
+   "titre_fil": "Make $1000 Per Week With This Secret Scalping Strategy (Should Not Be Fo...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/wuokzk/",
+   "videos": [
+    "sMDNy7ZbAH4"
+   ]
+  },
+  "reddit:wuoxdd": {
+   "auteur": "reddit:Original_Eye2833",
+   "communaute": "r/algotrading",
+   "date": 1661160584,
+   "fil": "reddit:wuoxdd",
+   "id": "reddit:wuoxdd",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=yBduydQTa7s&t=17s",
+   "titre_fil": "Best Customizable Championship Belts Design",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/wuoxdd/",
+   "videos": [
+    "yBduydQTa7s"
+   ]
+  },
+  "reddit:x2h9rg": {
+   "auteur": "reddit:PastReplacement3781",
+   "communaute": "r/algotrading",
+   "date": 1661961641,
+   "fil": "reddit:x2h9rg",
+   "id": "reddit:x2h9rg",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=t6OLxlem13Q&feature=share",
+   "titre_fil": "Jim Cramer's Bold Buy Recommendation for CNBC's Investing Club - 'Right ...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/x2h9rg/",
+   "videos": [
+    "t6OLxlem13Q"
+   ]
+  },
+  "reddit:x4nwvc": {
+   "auteur": "reddit:Ralph_greg",
+   "communaute": "r/algotrading",
+   "date": 1662187975,
+   "fil": "reddit:x4nwvc",
+   "id": "reddit:x4nwvc",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=p9bw2glcnLM&feature=share",
+   "titre_fil": "I Found The Best Scalping Strategy || (Trading Strategy).",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/x4nwvc/",
+   "videos": [
+    "p9bw2glcnLM"
    ]
   },
   "reddit:x5litn": {

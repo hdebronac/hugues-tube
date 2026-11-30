@@ -34,6 +34,13 @@
   "url_chaine": "https://www.youtube.com/@TomScottGo",
   "verifie_le": 1794128561
  },
+ "-MiM5xfAe2c": {
+  "chaine": "Sabine Hossenfelder",
+  "etat": "disponible",
+  "titre": "AI Is Getting Intelligent. But Not How You Think",
+  "url_chaine": "https://www.youtube.com/@SabineHossenfelder",
+  "verifie_le": 1796053076
+ },
  "-Nvne3LzBls": {
   "chaine": "Saturday Night Live",
   "etat": "disponible",
@@ -54,6 +61,13 @@
   "titre": "A New Gaming GPU Challenger: Bolt Graphics Takes Aim at NVIDIA",
   "url_chaine": "https://www.youtube.com/@GamersNexus",
   "verifie_le": 1794229121
+ },
+ "-xwU6Tgp8Tk": {
+  "chaine": "Ari K",
+  "etat": "disponible",
+  "titre": "CLAUDIO",
+  "url_chaine": "https://www.youtube.com/@AriKuschnir",
+  "verifie_le": 1796053076
  },
  "0ANECpNdt-4": {
   "chaine": "media.ccc.de",
@@ -173,6 +187,13 @@
   "titre": "Richard Feynman. Why.",
   "url_chaine": "https://www.youtube.com/@fir3w4lk3r",
   "verifie_le": 1794128561
+ },
+ "3NJCXdhr9C8": {
+  "chaine": "The O'Kellys",
+  "etat": "disponible",
+  "titre": "Good Sails Make a BIG difference in Catamaran Performance",
+  "url_chaine": "https://www.youtube.com/@TheOKellys",
+  "verifie_le": 1796053076
  },
  "3TNpOD6bov8": {
   "chaine": "Degenerative Pixels",
@@ -356,6 +377,13 @@
   "url_chaine": "https://www.youtube.com/@CGPGrey",
   "verifie_le": 1794128561
  },
+ "7RWLdJK5jJo": {
+  "chaine": "Sailing Parlay Revival",
+  "etat": "disponible",
+  "titre": "DOCUMENTARY: CIRCUMNAVIGATING THE WORLD USING ONLY THE STARS...",
+  "url_chaine": "https://www.youtube.com/@ParlayRevival",
+  "verifie_le": 1796053076
+ },
  "7fD3yaRvp3o": {
   "chaine": "DIY Solar Power with Will Prowse",
   "etat": "disponible",
@@ -425,6 +453,13 @@
   "titre": "Sailing in the Gulf Islands, British Columbia.",
   "url_chaine": "https://www.youtube.com/@SampsonBoatCo",
   "verifie_le": 1794217786
+ },
+ "8Ppw8254nLI": {
+  "chaine": "Chris Hay",
+  "etat": "disponible",
+  "titre": "LLMs Are Databases - So Query Them",
+  "url_chaine": "https://www.youtube.com/@chrishayuk",
+  "verifie_le": 1796053076
  },
  "8QDU8fcdrSM": {
   "chaine": "xCreate",
@@ -510,6 +545,13 @@
   "url_chaine": "https://www.youtube.com/@DavidBerlioz",
   "verifie_le": 1794217786
  },
+ "9tuTKhqWZso": {
+  "chaine": null,
+  "etat": "indisponible",
+  "titre": null,
+  "url_chaine": null,
+  "verifie_le": 1796053076
+ },
  "A5w-dEgIU1M": {
   "chaine": "Veritasium",
   "etat": "disponible",
@@ -586,6 +628,13 @@
   "titre": "How To Connect WhatsApp To n8n Without Having a Business! (Step-By-Step Tutorial)",
   "url_chaine": "https://www.youtube.com/@SWAutomation",
   "verifie_le": 1794833521
+ },
+ "B2rFx4Fy1us": {
+  "chaine": "Theo - t3․gg",
+  "etat": "disponible",
+  "titre": "If you like Open Models, I'm sorry",
+  "url_chaine": "https://www.youtube.com/@theo",
+  "verifie_le": 1796053076
  },
  "B7GDr-VFuEo": {
   "chaine": "Alex Ziskind",
@@ -691,6 +740,13 @@
   "titre": "How We Build Effective Agents: Barry Zhang, Anthropic",
   "url_chaine": "https://www.youtube.com/@aiDotEngineer",
   "verifie_le": 1794128561
+ },
+ "DIernxr0JQQ": {
+  "chaine": "sentdex",
+  "etat": "disponible",
+  "titre": "Cleaning the house with LLMs (llm2real)",
+  "url_chaine": "https://www.youtube.com/@sentdex",
+  "verifie_le": 1796053076
  },
  "DcYLT37ImBY": {
   "chaine": "Peter Whidden",
@@ -944,6 +1000,13 @@
   "url_chaine": "https://www.youtube.com/@SAILINGintoFREEDOM",
   "verifie_le": 1794217786
  },
+ "H1U73J8dS2g": {
+  "chaine": "Santhej Kallada | N8N Automation ",
+  "etat": "disponible",
+  "titre": "Apply To 1000+ Jobs Daily Using AI | LinkedIn Job Application Automation With N8N",
+  "url_chaine": "https://www.youtube.com/@SanthejKallada",
+  "verifie_le": 1796053076
+ },
  "HB5TrK7A4pI": {
   "chaine": "Strange Loop Conference",
   "etat": "disponible",
@@ -1048,6 +1111,20 @@
   "titre": "Anthropic Opened Its Books. What Is It Really Worth?",
   "url_chaine": "https://www.youtube.com/@PBoyle",
   "verifie_le": 1794229121
+ },
+ "IhxOM6hp_6Q": {
+  "chaine": "WXChasing",
+  "etat": "disponible",
+  "titre": "Hurricane Beryl - Carriacou, Grenada - Tyrell Bay, Hospital, NW island - Drone",
+  "url_chaine": "https://www.youtube.com/@WxChasing",
+  "verifie_le": 1796053076
+ },
+ "IiAiTxlCZrM": {
+  "chaine": "Hudson & Thames",
+  "etat": "disponible",
+  "titre": "Can ChatGPT Forecast Stock Price Movements? Return Predictability and Large Language Models",
+  "url_chaine": "https://www.youtube.com/@HudsonThamesResearch",
+  "verifie_le": 1796053076
  },
  "J08qIsBXs9k": {
   "chaine": "Hadidiz",
@@ -1273,6 +1350,20 @@
   "url_chaine": "https://www.youtube.com/@PewDiePie",
   "verifie_le": 1794217786
  },
+ "ONQcX9s6_co": {
+  "chaine": "Protorikis",
+  "etat": "disponible",
+  "titre": "Qwen3.6 vs Gemma 4: Which Actually Remembers Your Code?",
+  "url_chaine": "https://www.youtube.com/@Protorikis",
+  "verifie_le": 1796053076
+ },
+ "ONgECvZNI3o": {
+  "chaine": "NetworkChuck",
+  "etat": "disponible",
+  "titre": "You NEED to Use n8n RIGHT NOW!! (Free, Local, Private)",
+  "url_chaine": "https://www.youtube.com/@NetworkChuck",
+  "verifie_le": 1796053076
+ },
  "OPZCQk8jF-I": {
   "chaine": "Palisade Research",
   "etat": "disponible",
@@ -1300,6 +1391,13 @@
   "titre": "The ONE ChatGPT Prompt to Rule Them All 👑",
   "url_chaine": "https://www.youtube.com/@JWestdigital",
   "verifie_le": 1794128561
+ },
+ "Ol18JoeXlVI": {
+  "chaine": "Veritasium",
+  "etat": "disponible",
+  "titre": "This Paradox Splits Smart People 50/50",
+  "url_chaine": "https://www.youtube.com/@veritasium",
+  "verifie_le": 1796053076
  },
  "OwMu0pyYZBc": {
   "chaine": "Anthropic",
@@ -1714,6 +1812,13 @@
   "url_chaine": "https://www.youtube.com/@AgentMailMedia",
   "verifie_le": 1794128561
  },
+ "Y2xs7ZLtxJE": {
+  "chaine": "Charlie Ang",
+  "etat": "disponible",
+  "titre": "I hired a bouncer that checks your agents: 20 out of 35 Opus runs did not get in",
+  "url_chaine": "https://www.youtube.com/@Emotional_Tree_8148",
+  "verifie_le": 1796053076
+ },
  "Y4_YYrIKLac": {
   "chaine": "Armin Ronacher",
   "etat": "disponible",
@@ -1972,6 +2077,13 @@
   "titre": "Every LLM in Emacs, with gptel",
   "url_chaine": "https://www.youtube.com/@karthink",
   "verifie_le": 1794128561
+ },
+ "budTmdQfXYU": {
+  "chaine": "NetworkChuck",
+  "etat": "disponible",
+  "titre": "n8n Now Runs My ENTIRE Homelab",
+  "url_chaine": "https://www.youtube.com/@NetworkChuck",
+  "verifie_le": 1796053076
  },
  "c46VaM_VZGU": {
   "chaine": "studyturtlehq",
@@ -2400,6 +2512,13 @@
   "url_chaine": "https://www.youtube.com/@howardjeremyp",
   "verifie_le": 1794128561
  },
+ "jvTVA7J925Y": {
+  "chaine": "Oncell AI",
+  "etat": "disponible",
+  "titre": "Build a Perplexity Clone in 5 Minutes — Open Source",
+  "url_chaine": "https://www.youtube.com/@oncellAI",
+  "verifie_le": 1796053076
+ },
  "jyQwgBAaBag": {
   "chaine": "Veritasium",
   "etat": "disponible",
@@ -2469,6 +2588,13 @@
   "titre": "Building a FLYING BOAT: Foiling LASER design and ENGINEERING",
   "url_chaine": "https://www.youtube.com/@EdoardoChisale",
   "verifie_le": 1794217786
+ },
+ "l4EzuMKmeA0": {
+  "chaine": "Nariman Codes",
+  "etat": "disponible",
+  "titre": "Build Karpathy’s LLM Wiki using Ollama, Langchain and Obsidian",
+  "url_chaine": "https://www.youtube.com/@NarimanCodes",
+  "verifie_le": 1796053076
  },
  "l5ggH-YhuAw": {
   "chaine": "brenpoly",
@@ -2708,6 +2834,13 @@
   "url_chaine": "https://www.youtube.com/@CaptainHarlow",
   "verifie_le": 1794217786
  },
+ "q9cUzlMgGgk": {
+  "chaine": "Dr. Josh C. Simmons",
+  "etat": "disponible",
+  "titre": "Backdoored LLMs Hack All Systems and Cannot Be Detected: MAJOR Cybersecurity Incident",
+  "url_chaine": "https://www.youtube.com/@drjoshcsimmons",
+  "verifie_le": 1796053076
+ },
  "qTogNUV3CAI": {
   "chaine": "Dwarkesh Patel",
   "etat": "disponible",
@@ -2903,6 +3036,13 @@
   "titre": "Something is jamming GPS over Europe. Here's what we found",
   "url_chaine": "https://www.youtube.com/@veritasium",
   "verifie_le": 1795445335
+ },
+ "tzzg8CVkl2A": {
+  "chaine": "ClojureTV",
+  "etat": "disponible",
+  "titre": "What tipped the scales for Clojure - Brendan Foote (Clojure/Conj 2026)",
+  "url_chaine": "https://www.youtube.com/@ClojureTV",
+  "verifie_le": 1796053076
  },
  "u0u5vZQxvDY": {
   "chaine": "Sailing Ruby Rose",
@@ -3211,6 +3351,13 @@
   "titre": "Build an AI-Powered Job Search Agent | Bright Data MCP + Nebius AI Studio",
   "url_chaine": "https://www.youtube.com/@Arindam_1729",
   "verifie_le": 1794128561
+ },
+ "zONGVaONKe8": {
+  "chaine": "Degenerative Pixels",
+  "etat": "disponible",
+  "titre": "No One Needs Us Anymore",
+  "url_chaine": "https://www.youtube.com/@degenerativepixels",
+  "verifie_le": 1796053076
  },
  "zZr54G7ec7A": {
   "chaine": "Terence Tao",

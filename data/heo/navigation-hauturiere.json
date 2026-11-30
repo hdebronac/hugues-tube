@@ -2479,6 +2479,55 @@
    "videos": [
     "KGhVKyi7z1g"
    ]
+  },
+  "heo:6b04b95635bcc23b3aa33ee8": {
+   "auteur": "heo:bballarin",
+   "communaute": "Hisse et Oh",
+   "date": 1795471702,
+   "fil": "heo:sailing/panne-moteur-sur-un-39-pieds-de-6-point-8-tonnes-lege-regagner-le-port-avec-les-2-point-5-ch-de-lannexe",
+   "id": "heo:6b04b95635bcc23b3aa33ee8",
+   "mots": [],
+   "source": "hisse_et_oh",
+   "texte": "Sur le coup, l'idée m'a effleuré l'esprit, mais sans chaise à hauteur d'eau sur le tableau arrière, et avec une si petite motorisation, j'ai chassé cette pensée. J'ai fini ma navigation a voile autant que faire ce peut, et me suis ancré au plus prêt du port avec encore une dizaine de nœuds de vent. Le port, contacté sur le canal 9, venait me chercher seulement à l'intérieur du périmètre du port, et seulement pour me conduire directement au chantier.\n\nJ'ai pris l'annexe, suit rentré au port, puis à la maison, et me suis mis à cogiter. Je me suis mis a interroger l'I.A. avec mon idée saugrenue et contre toute attente elle m'a répondu que c'était parfaitement possible, d'autant qu'en retournant au bateau a minuit passé, le vent était retombé à 3 noeuds.\n\nEn faisant le chemin en sens inverse avec l'annexe, je me suis dit que plutôt que d'amarrer l'annexe a couple, j'allais l'amarrer cul-à-cul avec mon bateau, les cônes des deux boudins faisant butoir contre mon tableau arrière, le hors-bord en marche arrière, facilement accessible en cas de besoin depuis la plage arrière (du sun charm 39).\n\nDe retour a quai, en me documentant un peu, j'ai compris que ma perte totale de transmission provenait probablement d'une rupture totale de ma \"damper plate\".\n\nJ'ai une ligne d'arbre droite avec un inverseur Hurth et un joint PSS. Pour remplacer le \"damper plate\" il faut retirer l'inverseur, et pour retirer l'inverseur il faut repousser la ligne d'arbre.\n\nAvec un joint tournant type PSS, il y  […]",
+   "titre_fil": "Panne moteur sur un 39 pieds de 6.8 tonnes lège: regagner le port avec les 2.5 ch de l'annexe ?",
+   "type": "commentaire",
+   "url": "https://www.hisse-et-oh.com/sailing/panne-moteur-sur-un-39-pieds-de-6-point-8-tonnes-lege-regagner-le-port-avec-les-2-point-5-ch-de-lannexe#6b04b95635bcc23b3aa33ee8",
+   "videos": [
+    "4d4vtP15SwQ",
+    "HaBJ4qW-o_8"
+   ]
+  },
+  "heo:6b07f54eeb2475528858173f": {
+   "auteur": "heo:Patxaran",
+   "communaute": "Hisse et Oh",
+   "date": 1795683662,
+   "fil": "heo:sailing/greeur-a-la-rochelle",
+   "id": "heo:6b07f54eeb2475528858173f",
+   "mots": [],
+   "source": "hisse_et_oh",
+   "texte": "",
+   "titre_fil": "Gréeur à La Rochelle",
+   "type": "commentaire",
+   "url": "https://www.hisse-et-oh.com/sailing/greeur-a-la-rochelle#6b07f54eeb2475528858173f",
+   "videos": [
+    "_i1L4jKsvk0"
+   ]
+  },
+  "heo:6b08d29279537af42c76a758": {
+   "auteur": "heo:bballarin",
+   "communaute": "Hisse et Oh",
+   "date": 1795740306,
+   "fil": "heo:sailing/remise-en-fonction-debimetre-gin",
+   "id": "heo:6b08d29279537af42c76a758",
+   "mots": [],
+   "source": "hisse_et_oh",
+   "texte": "La tentative est concluante. J'ai ouvert l'électronique du débitmètre G.I.N. et j'ai interconnecté le diviseur d'impulsion à base de microcontrôleur directement sur la carte mère. J'ai utilisé la vis du radiateur du régulateur de la carte mère pour y fixer la carte microcontrôleur en mezzanine (voir photo).\n\nEnsuite j'ai testé l'ensemble capteur de débit et débitmètre sur l'évier. Le débitmètre est initialisé avec une capacité restante que j'ai mis arbitrairement à 495 litres (affichage \"rest\" 495). Ensuite je fait couler environ 5 litres d'eau dans un sceau (jusqu'à atteindre \"rest\" 490) puis je vais peser le sceau et je trouve environ 6kg avec la tare donc on est dans les clous avec le rapport 660/39 (soit un peu moins de 17) programmé dans le microcontrôleur. La LED qu'on voit flasher sur la carte microcontroleur flash donc (en moyenne) toutes les 17 impulsions du capteur YF-B1 (voir video):",
+   "titre_fil": "Remise en fonction débimetre G.I.N.",
+   "type": "commentaire",
+   "url": "https://www.hisse-et-oh.com/sailing/remise-en-fonction-debimetre-gin#6b08d29279537af42c76a758",
+   "videos": [
+    "eZwELLrjwh8"
+   ]
   }
  },
  "fils": {
@@ -2486,13 +2535,16 @@
    "vu_le": 1794210486
   },
   "sailing/2-jeunes-1-vieux-dufour-35-et-de-magnifiques-images-tupaia": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/a-ceux-qui-echouent": {
    "vu_le": 1794210486
   },
   "sailing/a-la-gite-de-leau-en-fond-de-cale-qui-rentre-par-les-pompes-devacuations": {
    "vu_le": 1794210486
+  },
+  "sailing/a-la-recherche-de-christophe-buhot": {
+   "vu_le": 1796053076
   },
   "sailing/abandon-de-projet-je-donne-mon-ptit-hom-11m-deriveur-plan-j-p-tutard": {
    "vu_le": 1794210486
@@ -2521,6 +2573,9 @@
   "sailing/achat-bahia-22-conseils": {
    "vu_le": 1794210486
   },
+  "sailing/achat-de-cuir-point-point-point": {
+   "vu_le": 1796053076
+  },
   "sailing/achat-dun-bateau-a-letranger": {
    "vu_le": 1794833521
   },
@@ -2534,16 +2589,16 @@
    "vu_le": 1795445335
   },
   "sailing/achat-groupe-panneaux-solaires-550w-aiko": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/achat-pieces-volvo": {
    "vu_le": 1794210486
   },
   "sailing/achat-sieges-accastillages": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/acheter-des-bouteilles-camping-gaz-907-2-point-7kg-en-scandinavie-et-baltique": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/aerotherme-slash-conseils": {
    "vu_le": 1794210486
@@ -2570,7 +2625,7 @@
    "vu_le": 1794210486
   },
   "sailing/alarme-batterie-voyant-et-buzer-volvo-d2-55cv": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/alarme-programmable-de-temperature-dechappement-du-moteur": {
    "vu_le": 1794210486
@@ -2588,10 +2643,13 @@
    "vu_le": 1794210486
   },
   "sailing/annexe-3d-tender-v-shape-duree-de-vie-limitee": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/annuaire-de-pieces-imprimees-3d": {
    "vu_le": 1795445335
+  },
+  "sailing/anode-moteur-beta-marine-bd722": {
+   "vu_le": 1796053076
   },
   "sailing/anode-moteur-qualite": {
    "vu_le": 1794210486
@@ -2601,6 +2659,9 @@
   },
   "sailing/antifooling-silicone-seajet-seosil": {
    "vu_le": 1794210486
+  },
+  "sailing/antifouling-au-silicone": {
+   "vu_le": 1796053076
   },
   "sailing/antifouling-electronique-3": {
    "vu_le": 1794210486
@@ -2624,19 +2685,22 @@
    "vu_le": 1794210486
   },
   "sailing/appel-aux-proprietaires-de-triaskell-dans-le-morbihan": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/appli-simulateur-de-manoeuvre-de-port-pour-voiliers-opensource": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/aquila-passage-du-mouillage-au-davier": {
    "vu_le": 1794210486
   },
   "sailing/arbre-dun-voisin-qui-tombe-sur-un-bateau-hiverne-par-un-chantier": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
+  },
+  "sailing/arriere-sunshine-38": {
+   "vu_le": 1796053076
   },
   "sailing/association-proprietaires-westerly": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/atlantique-en-furie": {
    "vu_le": 1794210486
@@ -2647,11 +2711,23 @@
   "sailing/attalia-32-ou-melody": {
    "vu_le": 1794210486
   },
+  "sailing/autopilote-ev100-et-raymarine-axiom-9-seatalk-ng-to-nmea2000": {
+   "vu_le": 1796053076
+  },
   "sailing/autre-simulateur": {
    "vu_le": 1794833521
   },
   "sailing/avis-aventura-36-cruiser-mon-premier-cata": {
    "vu_le": 1794210486
+  },
+  "sailing/avis-chantier-comar-it": {
+   "vu_le": 1796053076
+  },
+  "sailing/avis-dehler-optima-9-point-2": {
+   "vu_le": 1796053076
+  },
+  "sailing/avis-et-recherche-sun-odyssey-52-point-2": {
+   "vu_le": 1796053076
   },
   "sailing/avis-schema-electrique-3": {
    "vu_le": 1794210486
@@ -2666,7 +2742,7 @@
    "vu_le": 1795445335
   },
   "sailing/avis-sur-les-cap-corse": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/avis-sur-les-chariot-de-lattes-de-gv-selden-iws": {
    "vu_le": 1794210486
@@ -2678,7 +2754,7 @@
    "vu_le": 1794210486
   },
   "sailing/avis-sur-voilier-dufour-36-classic": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/avis-sur-yanmar-1-gm-10": {
    "vu_le": 1794210486
@@ -2711,7 +2787,7 @@
    "vu_le": 1795445335
   },
   "sailing/barbotin-bronze-soudure": {
-   "vu_le": 1794210486
+   "vu_le": 1796053076
   },
   "sailing/barometre-marin": {
    "vu_le": 1794210486
@@ -2723,7 +2799,7 @@
    "vu_le": 1794210486
   },
   "sailing/bateaux-bepox-7": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/bateaux-de-gros-temps-1": {
    "vu_le": 1794210486
@@ -2747,7 +2823,10 @@
    "vu_le": 1794210486
   },
   "sailing/belliure-39-at-northwind-38": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
+  },
+  "sailing/bequille-brin-de-folie-ou-folie-douce": {
+   "vu_le": 1796053076
   },
   "sailing/bequilles-kerlouan": {
    "vu_le": 1794210486
@@ -2758,8 +2837,11 @@
   "sailing/biloup-26-navigation-sous-voiles": {
    "vu_le": 1794210486
   },
+  "sailing/bimini-a-debarquer-ou-pas-point-point-point": {
+   "vu_le": 1796053076
+  },
   "sailing/bimini-dufour-1800": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/boiserie-dufour-2800-vernis-ou-huile": {
    "vu_le": 1794833521
@@ -2768,7 +2850,7 @@
    "vu_le": 1794210486
   },
   "sailing/bongo-8-point-70-olea-30-charge-utile": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/bonjour-a-tous-les-amis-de-la-mer": {
    "vu_le": 1794210486
@@ -2792,10 +2874,13 @@
    "vu_le": 1794210486
   },
   "sailing/branchement-cable-inverseur-manette-seastar-slash-teleflex-slash-dometic-et-inverseur-ms25-a-a": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/branchement-du-frigo-sur-batterie-moteur-arcadia": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
+  },
+  "sailing/branchement-dun-ais-nasa-radar": {
+   "vu_le": 1796053076
   },
   "sailing/brise-de-mer-31-2": {
    "vu_le": 1795445335
@@ -2807,7 +2892,7 @@
    "vu_le": 1794210486
   },
   "sailing/budget-changement-vannes-slash-passe-coque": {
-   "vu_le": 1794833521
+   "vu_le": 1796053076
   },
   "sailing/bug-tablette-sailproof": {
    "vu_le": 1794210486
@@ -2834,7 +2919,7 @@
    "vu_le": 1794210486
   },
   "sailing/capote-de-descente-et-taud-integral-de-cockpit-selection-37": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/capteur-dangle-de-barre-2": {
    "vu_le": 1794210486
@@ -2843,13 +2928,22 @@
    "vu_le": 1794210486
   },
   "sailing/capteur-inductif-volvo-2003": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/carriacou-le-chantier-de-tyrell-qui-a-des-nouvelles": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/carte-de-micronesie": {
    "vu_le": 1794833521
+  },
+  "sailing/carte-marine-papier-transat-admiralty-chart-4215-recife-to-dakar": {
+   "vu_le": 1796053076
+  },
+  "sailing/carte-navigation-navionics-premium": {
+   "vu_le": 1796053076
+  },
+  "sailing/carte-transat-cap-vert-bresil": {
+   "vu_le": 1796053076
   },
   "sailing/cartes-antares-ecosse-pour-opencpn-sur-tablette-android-sail-proof": {
    "vu_le": 1794210486
@@ -2858,7 +2952,7 @@
    "vu_le": 1794210486
   },
   "sailing/cartes-marines-de-thailande-sur-inavx": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/cartographie-guyane-francaise": {
    "vu_le": 1794210486
@@ -2885,7 +2979,7 @@
    "vu_le": 1794210486
   },
   "sailing/challenger-bravo-deformation-plus-fissures-de-la-doublure-de-la-coque": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/changement-de-batterie-plb1-oceansignal-rescue-me": {
    "vu_le": 1794210486
@@ -2960,10 +3054,10 @@
    "vu_le": 1794210486
   },
   "sailing/choisir-mon-futur-trimaran": {
-   "vu_le": 1794833521
+   "vu_le": 1796053076
   },
   "sailing/choisir-son-premier-micro-croiseur": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/choix-antenne-et-coaxial": {
    "vu_le": 1794210486
@@ -3008,7 +3102,7 @@
    "vu_le": 1794210486
   },
   "sailing/comment-accrocher-des-posters-dans-un-voilier": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/comment-coincer-son-ecoute-sur-un-deriveur": {
    "vu_le": 1794833521
@@ -3026,7 +3120,7 @@
    "vu_le": 1794210486
   },
   "sailing/concentration-de-sun-rise": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/connaissez-vous-ce-bateau-7": {
    "vu_le": 1794210486
@@ -3046,6 +3140,9 @@
   "sailing/conseils-pour-la-vente-de-mon-kirie-fifty-40-de-1983": {
    "vu_le": 1794210486
   },
+  "sailing/conseils-pour-route-arzon-dieppe": {
+   "vu_le": 1796053076
+  },
   "sailing/conseils-pour-tuyau-souple-eau-potable-127mm": {
    "vu_le": 1794210486
   },
@@ -3055,6 +3152,9 @@
   "sailing/consommation-permanente-du-bms-bluetooth-des-batteries-lithium": {
    "vu_le": 1794210486
   },
+  "sailing/constructions-composites": {
+   "vu_le": 1796053076
+  },
   "sailing/convoyage-slash-cabotage-bormes-la-faviere-sete": {
    "vu_le": 1794210486
   },
@@ -3062,7 +3162,7 @@
    "vu_le": 1795445335
   },
   "sailing/coproprietaires-gunboat-55": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/coques-qui-tapent": {
    "vu_le": 1794210486
@@ -3119,13 +3219,13 @@
    "vu_le": 1794210486
   },
   "sailing/dehler-31-duetta-94-1986": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/delphia-33-point-3-meche-de-safran": {
    "vu_le": 1794210486
   },
   "sailing/demande-davis-sur-un-fun-jeanneau": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/demarrage-a-froid-regime-ralenti-md2020": {
    "vu_le": 1794210486
@@ -3164,16 +3264,19 @@
    "vu_le": 1794210486
   },
   "sailing/deriveur-transportable": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/des-antilles-au-bresil": {
    "vu_le": 1794210486
   },
   "sailing/des-bahamas-au-canada-et-autres-plans-de-navigation": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/des-nouvelles-de-la-godille-electrique-temo": {
    "vu_le": 1794210486
+  },
+  "sailing/descente-le-long-des-cotes-marocaines-en-voilier-12m-vers-agadir": {
+   "vu_le": 1796053076
   },
   "sailing/desequilibre-batteries-lithium": {
    "vu_le": 1794210486
@@ -3188,7 +3291,7 @@
    "vu_le": 1794210486
   },
   "sailing/detection-des-cibles-ais-par-onwa-ks200a": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/dictionnaire-marin": {
    "vu_le": 1794833521
@@ -3203,10 +3306,10 @@
    "vu_le": 1794210486
   },
   "sailing/discussion-libre-sur-limpression-3d-partie-3": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/dispositif-de-relevage-de-quille-first-21-point-7-2006": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/distrimarine-un-avis": {
    "vu_le": 1794210486
@@ -3224,7 +3327,7 @@
    "vu_le": 1794210486
   },
   "sailing/documentation-voilier-jeanneau-mascaret": {
-   "vu_le": 1794210486
+   "vu_le": 1796053076
   },
   "sailing/dommage-le-fil-est-ferme": {
    "vu_le": 1794210486
@@ -3239,13 +3342,16 @@
    "vu_le": 1794210486
   },
   "sailing/dufour-1800-impressions-positives-et-negatives-optimisation-point-point-point": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/dufour-30-classic-en-solo": {
    "vu_le": 1794833521
   },
   "sailing/dufour-31-moteur-hb": {
    "vu_le": 1794210486
+  },
+  "sailing/dufour-35-classic-club-de-proprietaire": {
+   "vu_le": 1796053076
   },
   "sailing/dufour-405-gl-qualite": {
    "vu_le": 1794210486
@@ -3260,7 +3366,7 @@
    "vu_le": 1794210486
   },
   "sailing/echangeur-beta-marine": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/echouage-regulier-sur-brio-de-chez-jeanneau": {
    "vu_le": 1794210486
@@ -3278,22 +3384,22 @@
    "vu_le": 1794210486
   },
   "sailing/electronique-route": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/eloge-des-petits-bateaux-point-point-point": {
    "vu_le": 1794210486
   },
   "sailing/emplacement-de-la-sonde-de-temperature-dans-un-frigo": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/emplacement-parc-batterie": {
    "vu_le": 1794210486
   },
   "sailing/en-voila-un-beau-voilier-albin-82ms-qui-connait-des-astuces-refit-entretien-a-surveiller": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/encore-des-orques-ou-pas": {
-   "vu_le": 1794210486
+   "vu_le": 1796053076
   },
   "sailing/enfoncement-de-la-coque-delamination-reparation": {
    "vu_le": 1794833521
@@ -3323,7 +3429,7 @@
    "vu_le": 1794210486
   },
   "sailing/eolienne-reversible-hydrogenerateur-duogen-3-de-atmb": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/epontille-de-melody": {
    "vu_le": 1795445335
@@ -3335,7 +3441,7 @@
    "vu_le": 1794210486
   },
   "sailing/essai-fifty-kirie-33-revue-bateaux": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/est-ce-le-moment-de-vendre-son-voilier-sa-danseuse": {
    "vu_le": 1794210486
@@ -3353,7 +3459,7 @@
    "vu_le": 1794210486
   },
   "sailing/etancheite-tube-de-jaumiere": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/etap-32-s": {
    "vu_le": 1794210486
@@ -3362,7 +3468,7 @@
    "vu_le": 1794833521
   },
   "sailing/etoile-heoclub-challenger": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/etoile-heoclub-first-35-2": {
    "vu_le": 1794210486
@@ -3371,16 +3477,16 @@
    "vu_le": 1794210486
   },
   "sailing/fabrication-dun-sac-de-pont": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/fabrication-palier-safran-quel-diametre-interieur": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/faire-le-tour-du-monde-plus-grand-monde": {
    "vu_le": 1794210486
   },
   "sailing/farymann-15cv-a30-a-redemarrer-ou-passage-a-lelectrique": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/fax-meteo-us-consultation-publique-du-nws-jusqu-au-13-juillet": {
    "vu_le": 1794210486
@@ -3412,14 +3518,23 @@
   "sailing/first-25-point-7-quillard": {
    "vu_le": 1794210486
   },
+  "sailing/first-25-point-7-tete-de-mat": {
+   "vu_le": 1796053076
+  },
   "sailing/first-31-point-7-ou-first-30-jk": {
    "vu_le": 1794210486
   },
+  "sailing/first-class-7-mecanisme-quille-relevable": {
+   "vu_le": 1796053076
+  },
+  "sailing/fisher-25-et-triaskell": {
+   "vu_le": 1796053076
+  },
   "sailing/fissure-skeg-feeling-920": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/fissure-tableau-arriere": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/fixation-du-frein-de-bome-walder": {
    "vu_le": 1794833521
@@ -3431,7 +3546,10 @@
    "vu_le": 1794210486
   },
   "sailing/fixations-dun-guindeau-en-aluminium": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
+  },
+  "sailing/fixations-quille-et-varangues-sur-first-300-spirit": {
+   "vu_le": 1796053076
   },
   "sailing/fixer-marches-de-mat": {
    "vu_le": 1794210486
@@ -3443,7 +3561,10 @@
    "vu_le": 1794210486
   },
   "sailing/fond-de-cockpit-trop-glissant": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
+  },
+  "sailing/formation-electricite-marine-a-arzal-morbihan-comprendre-et-depanner-son-installation-12-v": {
+   "vu_le": 1796053076
   },
   "sailing/formation-master-200-gt-belge-conseils-pour-devenir-skipper-pro": {
    "vu_le": 1794210486
@@ -3458,13 +3579,13 @@
    "vu_le": 1794210486
   },
   "sailing/fuite-dhuile-aimant-darret-volvo-penta-d2-40b": {
-   "vu_le": 1794210486
+   "vu_le": 1796053076
   },
   "sailing/fuite-gaz-oil-sun-odyssey-35": {
    "vu_le": 1794210486
   },
   "sailing/fuite-pompe-a-eau-moteur-yanmar-1gm10": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/fumee-blanche-apres-45-mn-sur-moteur-yanmar-1gm10-1": {
    "vu_le": 1794210486
@@ -3475,11 +3596,14 @@
   "sailing/fusible-sur-batterie-shb-mrbf-ou-disjoncteur": {
    "vu_le": 1794210486
   },
+  "sailing/galere-pour-une-place-de-port": {
+   "vu_le": 1796053076
+  },
   "sailing/gallinago-carnet-de-bord-de-tourdumondistes-en-figaro-1": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/gaz-a-tanger-pb-de-joint": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/gaz-aux-canaries": {
    "vu_le": 1794210486
@@ -3497,7 +3621,7 @@
    "vu_le": 1794833521
   },
   "sailing/ggr-2026-en-virtuel": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/gib-sea-392": {
    "vu_le": 1795445335
@@ -3509,19 +3633,19 @@
    "vu_le": 1794210486
   },
   "sailing/golden-globe-race-ggr-2026-2027-3": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/gps-lecteur-de-carte-sur-tablette": {
    "vu_le": 1794210486
   },
   "sailing/gps-nav-et-co-defaillant-chez-vous-aussi": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/grand-voile-drascombe-lugger": {
    "vu_le": 1794210486
   },
   "sailing/greement-changer-haubans": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/greement-gennak-ou-code-0-sur-emmagasineur-en-tete": {
    "vu_le": 1794210486
@@ -3529,14 +3653,20 @@
   "sailing/greement-walker-bay": {
    "vu_le": 1794210486
   },
+  "sailing/greeur-a-la-rochelle": {
+   "vu_le": 1796053076
+  },
   "sailing/grib-courants-en-2026": {
    "vu_le": 1794210486
   },
   "sailing/groupe-froid-slash-frigo-feeling-850": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/gsc-2027-2028-realisation-des-navigations-prealables": {
    "vu_le": 1795445335
+  },
+  "sailing/gudrun-38-qui-connait": {
+   "vu_le": 1796053076
   },
   "sailing/guide-nautique-japon": {
    "vu_le": 1794210486
@@ -3548,7 +3678,7 @@
    "vu_le": 1794210486
   },
   "sailing/guindeau-quick-hector-1000w-10mm": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/gv-non-lattee-vs-lattee": {
    "vu_le": 1794210486
@@ -3565,8 +3695,14 @@
   "sailing/hivernage-a-flot-en-mer-baltique": {
    "vu_le": 1794210486
   },
+  "sailing/hivernage-a-terre-voilier-bretagne-sud": {
+   "vu_le": 1796053076
+  },
+  "sailing/hivernage-dans-les-glaces-de-laponie-on-est-monte-trop-haut-on-est-reste-perche": {
+   "vu_le": 1796053076
+  },
   "sailing/hivernage-majorque": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/hivernage-pyrenees-orientales-et-aude": {
    "vu_le": 1795445335
@@ -3581,13 +3717,16 @@
    "vu_le": 1794210486
   },
   "sailing/hiverner-mn-bateau-en-suede-au-nord-de-goteborg": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/hiverner-mon-bateau-en-ecosse": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/hommage-a-charlie-dalin": {
    "vu_le": 1794210486
+  },
+  "sailing/hydrogenerateur-watt-et-sea": {
+   "vu_le": 1796053076
   },
   "sailing/ia-et-routage-sur-gemini": {
    "vu_le": 1795445335
@@ -3605,10 +3744,13 @@
    "vu_le": 1794210486
   },
   "sailing/imoca-globe-series-2026-2-femmes-sur-le-podium": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
+  },
+  "sailing/info-pour-les-anciens-de-cherbourg": {
+   "vu_le": 1796053076
   },
   "sailing/infomation-sur-le-formocean-sauvage-41-joubert-nivelt": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/infos-chaps-35-dans-voile-magazine-et-voiles-et-voiliers": {
    "vu_le": 1795445335
@@ -3616,11 +3758,14 @@
   "sailing/infos-sur-un-petit-deriveur-avant-de-lacheter-le-caneton-57": {
    "vu_le": 1794210486
   },
+  "sailing/inquietude-dun-navire-allant-en-martinique": {
+   "vu_le": 1796053076
+  },
   "sailing/installation-bout-dehors-sur-first-305": {
    "vu_le": 1794833521
   },
   "sailing/installation-panneaux-solaires-dufour-1800": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/instruments-de-navigation-6": {
    "vu_le": 1794210486
@@ -3632,7 +3777,10 @@
    "vu_le": 1794210486
   },
   "sailing/jarrive-a-gibraltar-a-velo": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
+  },
+  "sailing/je-cherche-la-vidange-deau-de-mer-sur-le-volvo-d1-20": {
+   "vu_le": 1796053076
   },
   "sailing/je-lance-une-bouee-en-bretagne-sud": {
    "vu_le": 1794210486
@@ -3649,11 +3797,14 @@
   "sailing/jester-challenge-2027-slash-2028": {
    "vu_le": 1795445335
   },
+  "sailing/joints-hublots-lewmar-ancien-modele": {
+   "vu_le": 1796053076
+  },
   "sailing/joli-petit-scow-croisiere-rapide-de-8m50": {
    "vu_le": 1794210486
   },
   "sailing/journal-de-bord-a-telecharger": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/journal-de-bord-gota-canal-et-norvege": {
    "vu_le": 1794210486
@@ -3672,6 +3823,9 @@
   },
   "sailing/la-coque-de-nos-bateaux-sont-elles-reellement-symetriques": {
    "vu_le": 1794210486
+  },
+  "sailing/lampe-de-poche-puissante": {
+   "vu_le": 1796053076
   },
   "sailing/lancelin-albatros-ou-cousin-dyneestar": {
    "vu_le": 1794833521
@@ -3727,6 +3881,12 @@
   "sailing/location-antilles": {
    "vu_le": 1794210486
   },
+  "sailing/location-cata-4-mois-antilles": {
+   "vu_le": 1796053076
+  },
+  "sailing/location-de-radeau-de-survie-entre-plaisanciers": {
+   "vu_le": 1796053076
+  },
   "sailing/location-gestion-est-ce-interessant": {
    "vu_le": 1794210486
   },
@@ -3749,7 +3909,7 @@
    "vu_le": 1794210486
   },
   "sailing/macoui-application-de-meteo-et-routage-gratuite-2": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/mallard-start-7": {
    "vu_le": 1794210486
@@ -3767,10 +3927,10 @@
    "vu_le": 1794210486
   },
   "sailing/mat-casse-cherche-mat-first-22-25-evasion-22-brio-etap": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/mat-isomat-de-1980-1040-slash-complet-bome-et-greement": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/mat-recherche-suite-casse-jollenkreuzer-15": {
    "vu_le": 1795445335
@@ -3800,10 +3960,10 @@
    "vu_le": 1794210486
   },
   "sailing/mise-a-jour-signalk": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/mode-demploi-des-toilettes-comment-ca-marche": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/modification-treuil-de-quille-microsail-r-regate-de-1982": {
    "vu_le": 1794210486
@@ -3824,7 +3984,7 @@
    "vu_le": 1794210486
   },
   "sailing/moteur-beta-50-plus-inverseur-tmc-60": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/moteur-bukh-20cv-de-35-ans": {
    "vu_le": 1794210486
@@ -3833,7 +3993,7 @@
    "vu_le": 1794210486
   },
   "sailing/moteur-honda-hors-bord": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/moteur-lofrans-x2-project": {
    "vu_le": 1794210486
@@ -3851,7 +4011,7 @@
    "vu_le": 1794210486
   },
   "sailing/mouillage-anse-de-pen-castel-port-arzon": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/mouillage-en-solo-guindeau-manuel": {
    "vu_le": 1794833521
@@ -3866,7 +4026,7 @@
    "vu_le": 1794210486
   },
   "sailing/nauticat-35-vos-avis-sont-les-bienvenus": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/nautinect-autopilot": {
    "vu_le": 1794210486
@@ -3887,7 +4047,7 @@
    "vu_le": 1794210486
   },
   "sailing/nettoyage-rail-de-gv": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/nmea200-et-esp32-s3": {
    "vu_le": 1794210486
@@ -3898,6 +4058,9 @@
   "sailing/noeud-papillon": {
    "vu_le": 1794833521
   },
+  "sailing/nom-du-tissus-protection-soleil": {
+   "vu_le": 1796053076
+  },
   "sailing/notice-demploi-vhf-ro-4800": {
    "vu_le": 1794210486
   },
@@ -3907,6 +4070,9 @@
   "sailing/notice-pompe-l-et-s-mp5310": {
    "vu_le": 1794210486
   },
+  "sailing/notre-dame-des-flots-a-nouveau-en-grande-balade": {
+   "vu_le": 1796053076
+  },
   "sailing/nourriture-autorisee-pour-royaume-uni": {
    "vu_le": 1794210486
   },
@@ -3914,7 +4080,7 @@
    "vu_le": 1794210486
   },
   "sailing/nouveau-pilote-de-barre-franche-navimpulse-alternative-point-point-point": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/nouveau-possesseur-dun-dingo-version-dl-plan-jp-villenave": {
    "vu_le": 1794210486
@@ -3923,7 +4089,7 @@
    "vu_le": 1794210486
   },
   "sailing/nouveau-site-daccastillage": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/nouvel-imoca-groupe-dubreuil": {
    "vu_le": 1794210486
@@ -3941,10 +4107,10 @@
    "vu_le": 1794210486
   },
   "sailing/o-meche-de-safran-sun-fizz": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/oceanis-343-gte": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/oceanis-36cc-changement-du-four": {
    "vu_le": 1794210486
@@ -3964,8 +4130,11 @@
   "sailing/on-est-des-petit-joueurs-avec-nos-voiliers": {
    "vu_le": 1794210486
   },
+  "sailing/open-cpn-et-ipad-1": {
+   "vu_le": 1796053076
+  },
   "sailing/opencpn-5-point-14-point-0-1-ubuntu-26-point-04-ou-sont-les-plugins": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/opencpn-android-10-cm93-qui-a-reussi": {
    "vu_le": 1794210486
@@ -3977,10 +4146,13 @@
    "vu_le": 1795445335
   },
   "sailing/opencpn-plugin-chartgrabber": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
+  },
+  "sailing/opencpn-route-pertz-gps": {
+   "vu_le": 1796053076
   },
   "sailing/opencpn-tableau-de-bord-a-partir-du-bateau": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/orion-xs-charge-de-secours-vers-batterie-moteur-doublon": {
    "vu_le": 1794210486
@@ -3989,22 +4161,28 @@
    "vu_le": 1794210486
   },
   "sailing/ou-trouver-une-ampoule-pour-le-feu-de-mouillage-aqua-signal-series-25": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/outils-pour-construire-un-blog-suivi-du-bateau": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
+  },
+  "sailing/outils-pour-reparation-gel-coat": {
+   "vu_le": 1796053076
   },
   "sailing/ouvrages-voile-et-voiliers": {
    "vu_le": 1795445335
   },
   "sailing/packraft-en-guise-dannexe": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/palan-pour-etais-largable-first-31-point-7": {
    "vu_le": 1794210486
   },
   "sailing/panne-demarreur-yanmar-2gm20": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
+  },
+  "sailing/panne-moteur-sur-un-39-pieds-de-6-point-8-tonnes-lege-regagner-le-port-avec-les-2-point-5-ch-de-lannexe": {
+   "vu_le": 1796053076
   },
   "sailing/panne-raymarine-i40-clignotement-rouge": {
    "vu_le": 1794210486
@@ -4015,14 +4193,17 @@
   "sailing/panneau-de-pont-superchallenger-mk3": {
    "vu_le": 1794210486
   },
+  "sailing/panneau-solaire-topcon": {
+   "vu_le": 1796053076
+  },
   "sailing/partage-dexperiences-sur-lappli-tziboat-sur-android-et-ios": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/partage-dexperiences-sur-lusage-de-lapplication-navimetrix": {
    "vu_le": 1794210486
   },
   "sailing/partage-dexperiences-sur-lusage-de-lapplication-navimetrix-2": {
-   "vu_le": 1794833521
+   "vu_le": 1796053076
   },
   "sailing/partage-dexperiences-sur-lusage-tablette-8-pouces-sailproof-3": {
    "vu_le": 1794210486
@@ -4048,6 +4229,12 @@
   "sailing/pen-duick-4-slash-manureva": {
    "vu_le": 1794833521
   },
+  "sailing/perdu-de-vue-la-marie-jo-michel-et-flo": {
+   "vu_le": 1796053076
+  },
+  "sailing/perdus-en-mer-histoire-de-survies": {
+   "vu_le": 1796053076
+  },
   "sailing/permis-cotier-pays-baltiques": {
    "vu_le": 1794210486
   },
@@ -4070,7 +4257,7 @@
    "vu_le": 1794210486
   },
   "sailing/pieces-detachees-pour-anemometre-raymarine-tacktick-t120": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/pieces-volvo-penta-d2-55": {
    "vu_le": 1795445335
@@ -4082,7 +4269,7 @@
    "vu_le": 1794210486
   },
   "sailing/pile-a-combustible-21": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/pilote-auto-milo-des-essais-et-avis": {
    "vu_le": 1794210486
@@ -4090,8 +4277,17 @@
   "sailing/pilote-automatique-sur-un-tabur-320": {
    "vu_le": 1794833521
   },
+  "sailing/pilote-plastimo-at-50-1": {
+   "vu_le": 1796053076
+  },
   "sailing/pilote-pour-sun-shine-36": {
    "vu_le": 1794210486
+  },
+  "sailing/place-sur-ber-ou-a-flot-aux-baleares-pour-3-mois-conseils": {
+   "vu_le": 1796053076
+  },
+  "sailing/plan-de-support-panneau-solaire-pour-bavaria-42-cruiser": {
+   "vu_le": 1796053076
   },
   "sailing/plans-du-mousquetaire-herbulot": {
    "vu_le": 1795445335
@@ -4105,8 +4301,11 @@
   "sailing/plus-vite-plus-grand-plus-loin": {
    "vu_le": 1794210486
   },
+  "sailing/pogo-30-que-faut-il-surveiller": {
+   "vu_le": 1796053076
+  },
   "sailing/pogo-36-bateau-de-voyage": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/pogo-6-point-50-aux-encheres": {
    "vu_le": 1794210486
@@ -4121,7 +4320,7 @@
    "vu_le": 1794210486
   },
   "sailing/pompe-electrique-pour-deriveur": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/pompe-manuelle-cale-gibsea-84-de-1985-achat-recent": {
    "vu_le": 1794210486
@@ -4133,13 +4332,13 @@
    "vu_le": 1794210486
   },
   "sailing/pompe-wc-entartree": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/pompe-wc-manuelle-seaflo": {
    "vu_le": 1794210486
   },
   "sailing/pont-voilier-cp-epoxy": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/port-leucate-quel-tirant-dair": {
    "vu_le": 1795445335
@@ -4157,7 +4356,7 @@
    "vu_le": 1794210486
   },
   "sailing/position-faisceau-dans-echangeur-md-2030": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/position-waterlock": {
    "vu_le": 1794210486
@@ -4175,7 +4374,7 @@
    "vu_le": 1794210486
   },
   "sailing/previsions-meteo-et-climatiques-et-ia": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/primaire-epoxy-a-nu": {
    "vu_le": 1794210486
@@ -4196,7 +4395,7 @@
    "vu_le": 1794833521
   },
   "sailing/prix-carburants-antigua": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/prix-pour-faire-refaire-la-peinture-du-pont-dun-voilier-alu": {
    "vu_le": 1794210486
@@ -4217,7 +4416,7 @@
    "vu_le": 1794210486
   },
   "sailing/probleme-pilote-auto-raymarine-sea-talk-nmea": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/probleme-pilote-automatique-raymarine": {
    "vu_le": 1794210486
@@ -4232,10 +4431,10 @@
    "vu_le": 1794210486
   },
   "sailing/proprietaires-atao-2": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/protection-de-sonde-desaffleurante-sondeur-nasa-clipper": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/protection-feu-de-hune": {
    "vu_le": 1794210486
@@ -4249,8 +4448,11 @@
   "sailing/puces-mille-sabords-2026": {
    "vu_le": 1794833521
   },
+  "sailing/puissance-du-moteur-du-kelt-707": {
+   "vu_le": 1796053076
+  },
   "sailing/purge-moteur-volvo-md22": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/pynav-telecommande-pypilot-et-centrale-nmea": {
    "vu_le": 1794833521
@@ -4259,7 +4461,7 @@
    "vu_le": 1794210486
   },
   "sailing/qtvlm-logiciel-de-cartographie-meteo-et-routage-21": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/qualite-cristal-capote-de-descente-1": {
    "vu_le": 1794210486
@@ -4274,16 +4476,19 @@
    "vu_le": 1795445335
   },
   "sailing/que-peut-apporter-lia-dans-le-domaine-de-la-navigation-point-point-point": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/que-se-passe-t-il-avec-zygrib-slash-xygrib": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/quel-avenir-pour-iridium-go-face-a-starlink": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/quel-bateau-est-ce-voile-aviron-550": {
    "vu_le": 1794833521
+  },
+  "sailing/quel-bms-pour-2-lifepo4-12v-314ah": {
+   "vu_le": 1796053076
   },
   "sailing/quel-est-ce-bateau-52": {
    "vu_le": 1794210486
@@ -4292,7 +4497,7 @@
    "vu_le": 1794210486
   },
   "sailing/quel-gilet-pour-le-voile-aviron": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/quel-materiel-pour-ais": {
    "vu_le": 1794210486
@@ -4301,7 +4506,7 @@
    "vu_le": 1794210486
   },
   "sailing/quel-site-de-vente-pour-batteries-lithium-pas-cheres": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/quel-type-de-chauffage-choisir-pour-mon-voilier": {
    "vu_le": 1794833521
@@ -4322,7 +4527,7 @@
    "vu_le": 1794210486
   },
   "sailing/quelle-manille-textile-pour-ma-drisse-de-gv": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/quelquun-connait-les-chargeurs-et-stations-electriques-ecoflow": {
    "vu_le": 1794210486
@@ -4334,7 +4539,7 @@
    "vu_le": 1794210486
   },
   "sailing/queue-de-mistral-pour-la-corse": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/qui-a-deja-realise-une-courbe-de-deviation-magnetique": {
    "vu_le": 1794210486
@@ -4352,7 +4557,7 @@
    "vu_le": 1795445335
   },
   "sailing/qui-est-proprietaire-dun-trimaran-drop-26-challenge-30-ou-autre": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/qui-est-proprietaire-dun-trimaran-drop-26-ou-challenge-30": {
    "vu_le": 1794833521
@@ -4361,10 +4566,10 @@
    "vu_le": 1794210486
   },
   "sailing/raccord-inox-316-sur-circuit-refroidissement-moteur": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/raccorder-une-vhf-navicom-a-un-gps-furuno": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/rassemblement-de-fisher-25-les-fishers-du-leman": {
    "vu_le": 1794210486
@@ -4373,7 +4578,7 @@
    "vu_le": 1794210486
   },
   "sailing/raymarine-gyroplus-2": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/raymarine-smartpilot-x10-avec-ecran-st70-slash-angle-de-barre": {
    "vu_le": 1794210486
@@ -4381,8 +4586,11 @@
   "sailing/rc8d-defaut-de-compression": {
    "vu_le": 1795445335
   },
+  "sailing/re-varanguage-dun-westerly-konsort-biquille": {
+   "vu_le": 1796053076
+  },
   "sailing/rea-chariot-amiot": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/realisation-bande-molle": {
    "vu_le": 1795445335
@@ -4391,16 +4599,16 @@
    "vu_le": 1795445335
   },
   "sailing/reas-kelt-620-et-707": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/recensement-des-pouvreau-en-alumium": {
    "vu_le": 1794210486
   },
   "sailing/recensement-des-romanee": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/recharge-iridium-quel-fournisseur": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/recherche-2-safrans-type-mini-6-point-50-ou-equivalent-point-point-point": {
    "vu_le": 1794210486
@@ -4427,19 +4635,22 @@
    "vu_le": 1794210486
   },
   "sailing/recherche-de-voiliers": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/recherche-first-27-point-7-qr": {
    "vu_le": 1794210486
   },
   "sailing/recherche-girouette-pour-autohelm-2000": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/recherche-infos": {
    "vu_le": 1794210486
   },
   "sailing/recherche-manuel-du-proprietaire-pour-un-garcia-passoa-debut-2000": {
    "vu_le": 1794210486
+  },
+  "sailing/recherche-manuel-proprietaire-dufour-35-classic": {
+   "vu_le": 1796053076
   },
   "sailing/recherche-retour-dexperience-site-internet-la-bonne-voile": {
    "vu_le": 1795445335
@@ -4454,10 +4665,10 @@
    "vu_le": 1795445335
   },
   "sailing/recit-dune-navigation-dans-le-pacifique": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/recommandation-dune-voilerie-sellerie-sur-le-cap-dagde": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/refaire-des-bloqueurs-constrictor": {
    "vu_le": 1794210486
@@ -4501,20 +4712,26 @@
   "sailing/regulateur-dallure-atoms-17": {
    "vu_le": 1795445335
   },
+  "sailing/regulateur-dallure-et-voiliers-actuels": {
+   "vu_le": 1796053076
+  },
   "sailing/relais-de-solenoid-darret-moteur": {
    "vu_le": 1794210486
   },
   "sailing/remise-en-etat-dun-dufour-2800": {
    "vu_le": 1794833521
   },
+  "sailing/remise-en-fonction-debimetre-gin": {
+   "vu_le": 1796053076
+  },
   "sailing/remorque-surprise-pour-m-gwin-ruz": {
    "vu_le": 1794210486
   },
   "sailing/remotoriser-un-trisbal-36": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/remplacement-coupe-circuit-moteur-sur-voilier-bavaria-32": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/remplacement-des-varangues-sur-un-sangria-gte-gibert-suivi": {
    "vu_le": 1794210486
@@ -4544,22 +4761,25 @@
    "vu_le": 1794210486
   },
   "sailing/remplir-les-vaches-a-eau-lhiver": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/renforcement-du-bout-dehors-dun-dufour-382-gl-pour-linstallation-dun-emmagasineur-de-code-d": {
    "vu_le": 1794210486
   },
   "sailing/renovation-du-plancher-dun-sharki-amel": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/renovation-dun-arpege-mk1-de-1974": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/renovation-dun-sangria-gte": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/renovation-micro": {
    "vu_le": 1794210486
+  },
+  "sailing/renseignement-moteur-honda-23-cv": {
+   "vu_le": 1796053076
   },
   "sailing/renseignements-sur-penichette-renaud-10-point-50": {
    "vu_le": 1794210486
@@ -4575,6 +4795,9 @@
   },
   "sailing/reparation-echangeur-volvo-md-2030": {
    "vu_le": 1794210486
+  },
+  "sailing/reparation-electronique-pilote-automatique-at-50-plastimo": {
+   "vu_le": 1796053076
   },
   "sailing/reparation-hublot": {
    "vu_le": 1794210486
@@ -4596,6 +4819,9 @@
   },
   "sailing/ressort-emerillon-profurl-2-point-5": {
    "vu_le": 1794210486
+  },
+  "sailing/restauration-figaro-5-herbulot": {
+   "vu_le": 1796053076
   },
   "sailing/restratification-pied-de-mat": {
    "vu_le": 1795445335
@@ -4622,7 +4848,7 @@
    "vu_le": 1794210486
   },
   "sailing/retours-dexperiences-sur-lusage-davalon-offshore-2": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/revision-injecteurs-perkins-4-point-108": {
    "vu_le": 1794210486
@@ -4637,7 +4863,7 @@
    "vu_le": 1794210486
   },
   "sailing/rincage-de-la-chaine-et-lancre": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/rio-1200-plan-tortarolo": {
    "vu_le": 1794210486
@@ -4649,7 +4875,7 @@
    "vu_le": 1794210486
   },
   "sailing/roues-pour-annexe-highfield-ultralite": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/rouet-de-pompe-qui-sabime-rapidement": {
    "vu_le": 1794210486
@@ -4661,13 +4887,13 @@
    "vu_le": 1795445335
   },
   "sailing/routage-en-ligne": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/route-du-rhum-2026-suivre-la-course-2": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/route-du-rhum-2026-suivre-la-course-3": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/route-du-rhum-2026-visite-du-trimaran-trilogik": {
    "vu_le": 1794210486
@@ -4680,6 +4906,9 @@
   },
   "sailing/route-du-rhum-roland-jourdain": {
    "vu_le": 1794210486
+  },
+  "sailing/route-planner-sur-windy-comment-y-acceder-point": {
+   "vu_le": 1796053076
   },
   "sailing/rs-232-vs-422-connexion": {
    "vu_le": 1794210486
@@ -4736,7 +4965,7 @@
    "vu_le": 1794210486
   },
   "sailing/securisation-du-circuit-gaz": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/securite-dans-le-secteur-du-venezuela-et-du-sud-de-larc-antillais": {
    "vu_le": 1794833521
@@ -4754,7 +4983,7 @@
    "vu_le": 1794210486
   },
   "sailing/silent-blocks-ellebogen": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/similitudes-entre-les-volvo-md2b-et-md11c": {
    "vu_le": 1794210486
@@ -4778,7 +5007,7 @@
    "vu_le": 1794210486
   },
   "sailing/sole-diesel-mini-44-ballon-eau-chaude-et-alternateur": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/solidarite-maritime-suite-a-naufrage-a-monastir-nuit-du-30-aout": {
    "vu_le": 1794210486
@@ -4844,7 +5073,7 @@
    "vu_le": 1794210486
   },
   "sailing/sur-locean-quand-allumer-le-moteur": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/systeme-de-direction-first-25-point-7": {
    "vu_le": 1794210486
@@ -4863,6 +5092,9 @@
   },
   "sailing/tarifs-pour-les-grenadines-antille": {
    "vu_le": 1795445335
+  },
+  "sailing/tarifs-pour-les-grenadines-antilles": {
+   "vu_le": 1796053076
   },
   "sailing/telecharger-les-grib-arome": {
    "vu_le": 1794210486
@@ -4883,10 +5115,10 @@
    "vu_le": 1794210486
   },
   "sailing/tisg-bayesian-ca-sent-le-sapin": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/tissu-voile-tyra-tec-thinner-lighter-stronger": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/tohatsu-5cv-contre-enduro-8-yamaha": {
    "vu_le": 1794210486
@@ -4901,16 +5133,16 @@
    "vu_le": 1794210486
   },
   "sailing/traitement-osmose-qui-nadhere-plus": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/transatlantique-passer-par-le-cap-vert-ou-pas": {
    "vu_le": 1794210486
   },
   "sailing/transformation-coque-egal-proprietaire-sur-catamaran": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/travaux-sous-la-ligne-de-flottaison": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/traversee-de-la-manche-depuis-portsmouth": {
    "vu_le": 1794210486
@@ -4924,11 +5156,14 @@
   "sailing/tricat-liste-des-modeles-a-actualiser": {
    "vu_le": 1794210486
   },
+  "sailing/trimaran-de-21-pieds-slash-23-pieds": {
+   "vu_le": 1796053076
+  },
   "sailing/trombe-pres-dhyeres-cet-apres-midi": {
    "vu_le": 1794210486
   },
   "sailing/trousse-de-matelotage": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/u-et-i-couplage-plomb-et-lifepo4": {
    "vu_le": 1794210486
@@ -4961,7 +5196,7 @@
    "vu_le": 1794210486
   },
   "sailing/un-voilier-de-grand-voyage-dessine-par-balta-a-vendre": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/une-alternative-au-rail-decoute-de-grand-voile": {
    "vu_le": 1795445335
@@ -4985,13 +5220,13 @@
    "vu_le": 1794210486
   },
   "sailing/vaigrage-cabine-ar-first-345-2-cabines": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/vaigrages-a-refaire-cabine-arriere-dehler-31-de-1986": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/varangues-ecume-de-mer": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/vdo-logic-jai-un-probleme-sur-laererien-plus-precisement-la-girouette-qui-est-devenue-folle-apres-un-orage": {
    "vu_le": 1794833521
@@ -5021,7 +5256,7 @@
    "vu_le": 1794210486
   },
   "sailing/vhf-portable-icom-ic-m91d-changement-de-mmsi": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/vhf-radio-ocean-ro-1355mk4-mmsi": {
    "vu_le": 1794210486
@@ -5039,19 +5274,19 @@
    "vu_le": 1794210486
   },
   "sailing/viendrez-vous-au-nautic-de-paris-cette-annee": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/virvoile-simulateur-experimental-de-voilier-et-de-navigation-la-v2-point-0-est-dispo": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/vis-pointeau-inox-m8-bloquee-dans-le-tourteau-daccouplement": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/vit-de-mulet-casse-2": {
    "vu_le": 1794210486
   },
   "sailing/vit-de-mulet-solution-alternative-pour-first-32-mature-isomat-etsurtout-a-pas-cher": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/voile-first-class-8": {
    "vu_le": 1794210486
@@ -5069,7 +5304,7 @@
    "vu_le": 1794833521
   },
   "sailing/voilier-albin-82ms-qui-connait": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/voilier-detruit-a-lanzarote": {
    "vu_le": 1794210486
@@ -5086,6 +5321,9 @@
   "sailing/voilier-pour-habiter-35-mois-vers-cagnes-sur-mer": {
    "vu_le": 1794210486
   },
+  "sailing/voilier-sadler-32": {
+   "vu_le": 1796053076
+  },
   "sailing/voilier-tao-et-dessalinisateur": {
    "vu_le": 1794210486
   },
@@ -5099,13 +5337,13 @@
    "vu_le": 1794210486
   },
   "sailing/vous-avez-un-gib-sea-77-point-point-point": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/vous-avez-un-shoutherly-28-ou-en-avez-eu-un-ou-vous-le-connaissez-bien": {
    "vu_le": 1794833521
   },
   "sailing/vous-avez-un-southerly-28-ou-en-avez-eu-un-ou-vous-le-connaissez-bien": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/voyage-en-ecosse": {
    "vu_le": 1794210486
@@ -5113,17 +5351,20 @@
   "sailing/westerly-konsort-biquille-avis": {
    "vu_le": 1795445335
   },
+  "sailing/x-35-de-x-yacht": {
+   "vu_le": 1796053076
+  },
   "sailing/x40-ou-garder-mon-40-point-7": {
    "vu_le": 1794210486
   },
   "sailing/ya-pas-le-feu-au-lac-nouveau-heo-et-a-la-recherche-de-conseils": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/yanmar-2gm20-foutu": {
    "vu_le": 1794210486
   },
   "sailing/yann-quenet-est-reparti-pour-un-tdm-sur-son-baluchon-3": {
-   "vu_le": 1795445335
+   "vu_le": 1796053076
   },
   "sailing/zoufri-9-m-di-archi-s-point-langevin": {
    "vu_le": 1794210486

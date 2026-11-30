@@ -1,49 +1,49 @@
 {
  "curseurs": {
-  "Anthropic youtube|comment": 1795445335,
-  "Anthropic youtube|story": 1795445335,
-  "Anthropic youtu|comment": 1795445335,
-  "Anthropic youtu|story": 1795445335,
-  "Claude youtube|comment": 1795445335,
-  "Claude youtube|story": 1795445335,
-  "Claude youtu|comment": 1795445335,
-  "Claude youtu|story": 1795445335,
-  "LLM youtube|comment": 1795445335,
-  "LLM youtube|story": 1795445335,
-  "LLM youtu|comment": 1795445335,
-  "LLM youtu|story": 1795445335,
-  "MCP youtube|comment": 1795445335,
-  "MCP youtube|story": 1795445335,
-  "MCP youtu|comment": 1795445335,
-  "MCP youtu|story": 1795445335,
-  "RAG youtube|comment": 1795445335,
-  "RAG youtube|story": 1795445335,
-  "RAG youtu|comment": 1795445335,
-  "RAG youtu|story": 1795445335,
-  "agent youtube|comment": 1795445335,
-  "agent youtube|story": 1795445335,
-  "agent youtu|comment": 1795445335,
-  "agent youtu|story": 1795445335,
-  "agentic youtube|comment": 1795445335,
-  "agentic youtube|story": 1795445335,
-  "agentic youtu|comment": 1795445335,
-  "agentic youtu|story": 1795445335,
-  "agents youtube|comment": 1795445335,
-  "agents youtube|story": 1795445335,
-  "agents youtu|comment": 1795445335,
-  "agents youtu|story": 1795445335,
-  "automation youtube|comment": 1795445335,
-  "automation youtube|story": 1795445335,
-  "automation youtu|comment": 1795445335,
-  "automation youtu|story": 1795445335,
-  "n8n youtube|comment": 1795445335,
-  "n8n youtube|story": 1795445335,
-  "n8n youtu|comment": 1795445335,
-  "n8n youtu|story": 1795445335,
-  "prompt youtube|comment": 1795445335,
-  "prompt youtube|story": 1795445335,
-  "prompt youtu|comment": 1795445335,
-  "prompt youtu|story": 1795445335
+  "Anthropic youtube|comment": 1796053076,
+  "Anthropic youtube|story": 1796053076,
+  "Anthropic youtu|comment": 1796053076,
+  "Anthropic youtu|story": 1796053076,
+  "Claude youtube|comment": 1796053076,
+  "Claude youtube|story": 1796053076,
+  "Claude youtu|comment": 1796053076,
+  "Claude youtu|story": 1796053076,
+  "LLM youtube|comment": 1796053076,
+  "LLM youtube|story": 1796053076,
+  "LLM youtu|comment": 1796053076,
+  "LLM youtu|story": 1796053076,
+  "MCP youtube|comment": 1796053076,
+  "MCP youtube|story": 1796053076,
+  "MCP youtu|comment": 1796053076,
+  "MCP youtu|story": 1796053076,
+  "RAG youtube|comment": 1796053076,
+  "RAG youtube|story": 1796053076,
+  "RAG youtu|comment": 1796053076,
+  "RAG youtu|story": 1796053076,
+  "agent youtube|comment": 1796053076,
+  "agent youtube|story": 1796053076,
+  "agent youtu|comment": 1796053076,
+  "agent youtu|story": 1796053076,
+  "agentic youtube|comment": 1796053076,
+  "agentic youtube|story": 1796053076,
+  "agentic youtu|comment": 1796053076,
+  "agentic youtu|story": 1796053076,
+  "agents youtube|comment": 1796053076,
+  "agents youtube|story": 1796053076,
+  "agents youtu|comment": 1796053076,
+  "agents youtu|story": 1796053076,
+  "automation youtube|comment": 1796053076,
+  "automation youtube|story": 1796053076,
+  "automation youtu|comment": 1796053076,
+  "automation youtu|story": 1796053076,
+  "n8n youtube|comment": 1796053076,
+  "n8n youtube|story": 1796053076,
+  "n8n youtu|comment": 1796053076,
+  "n8n youtu|story": 1796053076,
+  "prompt youtube|comment": 1796053076,
+  "prompt youtube|story": 1796053076,
+  "prompt youtu|comment": 1796053076,
+  "prompt youtu|story": 1796053076
  },
  "elements": {
   "34210819": {
@@ -87744,6 +87744,668 @@
    "type": "article",
    "videos": [
     "EB_Oj5euJEY"
+   ]
+  },
+  "50614327": {
+   "auteur": "nadis",
+   "date": 1795450631,
+   "fil": "50614327",
+   "id": "50614327",
+   "mots": [
+    "MCP",
+    "agent",
+    "agents"
+   ],
+   "texte": "Show HN: A free creative suite, built in Rust, for AI collaboration",
+   "titre_fil": "Show HN: A free creative suite, built in Rust, for AI collaboration",
+   "type": "article",
+   "videos": [
+    "NbA28Pshxyo"
+   ]
+  },
+  "50618572": {
+   "auteur": "atmosx",
+   "date": 1795465026,
+   "fil": "50611576",
+   "id": "50618572",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Okay, I understand now. Makes sense I suppose. My confusion stems from the fact that I don't consider left-leaning one or the other party. Not by a long shot.\n\nLV Gave explains what I think is happening right now: https://www.youtube.com/watch?v=IiWsLKTC11w&t=11s\n\nHe and I might be wrong ofc.\n\nps. The part that I'm particularly interested though is a sub-issue: I just want accessible open-weight models. I think they're more important to society than NVIDIA, China vs US, etc. It so happens that most of them are Chinese right now, but there could very well be European or American open models anytime soon. Assuming we don't get \"regulation\" where the regulatory body (as proposed by Amodei) is effectively managed by OpenAI, Anthropic and Alfabet creating a \"natural\" monopoly, where any small US, EU or Chinese player is out because of \"compliance requirements\". On this end Jensens has been the most powerful and vocal supporter of open-weight models for obvious, selfish reasons.",
+   "titre_fil": "Nvidia Reinstates Jensen Huang as CEO",
+   "type": "commentaire",
+   "videos": [
+    "IiWsLKTC11w"
+   ]
+  },
+  "50619170": {
+   "auteur": "Trieste_app",
+   "date": 1795467466,
+   "fil": "50619163",
+   "id": "50619170",
+   "mots": [
+    "Claude",
+    "agent",
+    "agents"
+   ],
+   "texte": "Hi! I'm a solo French developer. Over the past few years, I've been trying to change the way I code with AI, and I was fairly dissatisfied with how work was organized in the standard tools, which I found suboptimal and mentally exhausting. So I built my own interface, which I'm now making available to the public. I believe it offers an original approach. I'll let you be the judge.\n\nThe core idea: common tools usually offer monolithic, disposable conversations with coding agents. When one fills up or you close it, you have to re-explain everything to the next one, or put together complicated, fragile Markdown docs (automatic compaction slowly destroys the context... it's the same problem). So I wanted to tie each agent to a persistent context, which I call a \"nest\".\n\nTechnically, a nest is just a folder of Markdown files in your project, with a required structure and a few generic instructions automatically injected into the context of the agent in charge of it. The agent keeps the docs, pending decisions, the plan, etc. up to date there; after the conversation is compacted or regenerated, the next agent picks up the work by loading only the relevant context.\n\nEach nest is represented by an avatar on a canvas, and the nests can communicate with each other. The result is like a small company coming to life before your eyes, which lets you follow the work.\n\nThe app plugs into the official CLIs of Claude Code, Codex, OpenCode and Antigravity, on macOS, Windows and Linux. It's pai […]",
+   "titre_fil": "Show HN: Trieste – A desktop app to organize work and code with multiple agents",
+   "type": "commentaire",
+   "videos": [
+    "ItkgQVCnxNI"
+   ]
+  },
+  "50620086": {
+   "auteur": "_pdp_",
+   "date": 1795471631,
+   "fil": "50620086",
+   "id": "50620086",
+   "mots": [
+    "agentic"
+   ],
+   "texte": "Shirudo: BPF live-patching infra for the agentic era [video]",
+   "titre_fil": "Shirudo: BPF live-patching infra for the agentic era [video]",
+   "type": "article",
+   "videos": [
+    "4v2xA_NJHt0"
+   ]
+  },
+  "50625486": {
+   "auteur": "averynicepen",
+   "date": 1795509916,
+   "fil": "50620706",
+   "id": "50625486",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "TL;DR - bending torque and shear force inside a beam is what transfers the forces between you, the pivot, and the elephant. Pedantic definitions about statics, dynamics, and \"moment of force\" are probably why you were confused.\n\nOne of the necessary shortcomings of introductory physics courses is that they frequently handwave away the first principles explanation of why something is the way it is, generally to make the concepts either easier to memorize or easier to apply. The true explanation to your question comes from a few courses down the road, in engineering statics.\n\nFirst off, there are two fields of engineering mechanics, the study of forces and motion - statics (object is not moving) and dynamics (object is moving). We use them for different reasons, but to understand why a lever allows you to lift an elephant, you should be doing a statics analysis.\n\nStatics is concerned with the forces and (bending) torque inside an object that is not accelerating (colloquially, \"at rest\"). If the object is not accelerating, then the forces and torque/moments on the object sum to zero. We call this \"static equilibrium\", which is derived from Newton's 3rd law, F=ma, as a special case where a=0.\n\nWhen you perform beam bending analysis, you'll find that there is a resulting shear force and a bending torque inside the beam itself that, in sum, is acting equal and opposite to the forces acting on the beam in order to fulfill static equilibrium. The shear force and bending torque is wha […]",
+   "titre_fil": "I Never Understood Levers",
+   "type": "commentaire",
+   "videos": [
+    "C-FEVzI8oe8"
+   ]
+  },
+  "50625605": {
+   "auteur": "leoloso",
+   "date": 1795510773,
+   "fil": "50625605",
+   "id": "50625605",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Do You Still Need a WordPress Translation Plugin? (Claude Code Tested) [video]",
+   "titre_fil": "Do You Still Need a WordPress Translation Plugin? (Claude Code Tested) [video]",
+   "type": "article",
+   "videos": [
+    "pxJaWZg56d0"
+   ]
+  },
+  "50626584": {
+   "auteur": "ktokarev",
+   "date": 1795518896,
+   "fil": "50626552",
+   "id": "50626584",
+   "mots": [
+    "Anthropic",
+    "Claude"
+   ],
+   "texte": "Hi! I'm Konstantin, builder of maverickbuilds.app.\n\nPlanning, analytics and data management apps have been locked inside enterprise suites for decades with license fees from tens of thousands to millions. Now it's time for them to be community-driven, free to use, free to share.\n\nFor developers, modelers and analysts: Test the platform on the Playground or install it on your server, Mac, Windows machine. Import a model from https://github.com/Mavericka-SARL/maverick-builds-app/discussions/categories/models to get hands-on and look through the Developer and other guides, available by default in the \"Getting started\" model. I also recommend the How-to playlist to see what the platform can do: https://youtube.com/playlist?list=PLSoGh3jV9_5Q&si=GoMb8203g1jregim\n\nTry AI Developer to create new models from spreadsheets or requirements descriptions, validate data and results, adjust and improve existing models. It runs directly on your own AI key (OpenAI, Anthropic, Google, Mistral or DeepSeek) with no markup. AI developer demo: https://youtu.be/MjgeowqY6E0?si=8fzVZMTCnQSnKpUO\n\nFor business users: Try the interactive dashboards and workflows, work with records and transactions. Besides dashboards, I recommend using ChatGPT or Claude to analyze your business data and manage inputs. See how: https://youtu.be/P0M72MyN6QE?si=Y7yccFzb0GJNzgne\n\nLet us know what's missing and any issues you run into: https://github.com/Mavericka-SARL/maverick-builds-app/issues\n\nFor integrators, solution pr […]",
+   "titre_fil": "Show HN: Build planning, analytics and data apps with AI, no license fees",
+   "type": "commentaire",
+   "videos": [
+    "MjgeowqY6E0",
+    "P0M72MyN6QE"
+   ]
+  },
+  "50626741": {
+   "auteur": "DonHopkins",
+   "date": 1795520159,
+   "fil": "50624497",
+   "id": "50626741",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Mitch Bradley retired and didn't want to ever write a Forth implementation again (after a long line of them like CForth and OpenFirmware) but I talked him into using Claude to write one for the PDP-7, which he went to bed skeptical of, woke up at 7am with some ideas, and finished implementing by noon. Including a turtle graphics library for the Type 340 vector graphics display -- itself an assembler for 340 intructions, written in Forth running on PDP-7 instructions!\n\nHe really enjoyed doing it, I enjoyed building on top of what he did, and it's one of the most elegant implementions of Forth I've seen, as if for decades the PDP-7 has always had a fast lean mean Forth screaming to get out, thanks to its ideal instruction set.\n\nNow thanks to JavaScript's efficient VMs inspired by Self, and Dave Ungar's subsequent ideas about Korz, it runs ridiculously fast on a Korz PDP-7 emulator implemented in TypeScript with a PDP-7 instruction to JavaScript JIT. So does the Korz Apple ][ emulator. Now I'm working on reincarnating my Apple ][ ProDOS 6502 Forth 83 system.\n\nhttps://github.com/SimHacker/moollm/tree/main/designs/korz\n\nForth Day Talks: Mitch Bradley, PDP-7 Forth, Don Hopkins, PDP-7 and Apple ][ Emulator\n\nhttps://www.youtube.com/watch?v=k2pwJ294r8o\n\nhttps://en.wikipedia.org/wiki/Open_Firmware\n\nhttps://en.wikipedia.org/wiki/OpenBIOS\n\nhttps://github.com/mitchbradley\n\nForth Day notes:\n\nhttps://github.com/SimHacker/WillWrightShowForFood/blob/main/packages/cabinet/FORTH-DAY.md\n\nForth U […]",
+   "titre_fil": "2035 came early",
+   "type": "commentaire",
+   "videos": [
+    "k2pwJ294r8o"
+   ]
+  },
+  "50627384": {
+   "auteur": "thewildestmanin",
+   "date": 1795524309,
+   "fil": "50627383",
+   "id": "50627384",
+   "mots": [
+    "MCP"
+   ],
+   "texte": "Read your car's fault codes through a USB cable directly on your laptop/android. With the AI-MCP connection you can help contributing and analyzing your specific car to help others connect easier. Everything is read only by default so nothing is overwritten.\nhttps://youtube.com/shorts/9gQsrP0UwnE",
+   "titre_fil": "Free, open source car fault code reader in browser or via MCP",
+   "type": "commentaire",
+   "videos": [
+    "9gQsrP0UwnE"
+   ]
+  },
+  "50629476": {
+   "auteur": "martincmartin",
+   "date": 1795533556,
+   "fil": "50599458",
+   "id": "50629476",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Short sentences and plain language are my style, I'm kind of allergic to business speak, using long, impressive sounding words when short, common ones will do, or inserting extra words to sound more official.  Like the George Carlin sketch about airline announcements.  [1]\n\nWhen I was a teaching assistant, I remember a student saying \"Our professor must be really smart, I don't understand anything he says, but I understand you!\"\n\nI find AI generated text to be verbose.  It's interesting that, when people see a style that's consistently different than that, they assume it's an AI which has been prompted to not sound like an AI.\n\nThe semicolon is probably a left over Claude-ism I should have gotten rid of, but \"The board's rest shape is a straight line, while the hairspring's is a spiral\" sounds like something I'd say.\n\n[1] https://www.youtube.com/watch?v=G1kK-_o_-tY",
+   "titre_fil": "How a Mechanical Watch Keeps Time (Interactive 3D)",
+   "type": "commentaire",
+   "videos": [
+    "G1kK-_o_-tY"
+   ]
+  },
+  "50630216": {
+   "auteur": "HanClinto",
+   "date": 1795536441,
+   "fil": "50627340",
+   "id": "50630216",
+   "mots": [
+    "Anthropic",
+    "Claude"
+   ],
+   "texte": "Two weeks ago I encountered a situation similar to the author's. Claude refused to do something that it acknowledged was permitted by the publishers, but due to its own \"internal rules\" against copying content verbatim, it refused to do what I asked.\n\nMy son has been wanting to learn Korean lately, so I asked Claude to build out a spaced repetition app on our family intranet server for him to practice a bit every day. Found some really great curriculum published by the Sejong Institute [0] that they publish for free to try and help people from a variety of native languages to learn Korean. They publish vocabulary, workbooks, audio clips, etc.\n\nAnyways, I asked Claude to build the tool for me, and it gave me a very interesting refusal vector that I hadn't seen before. It permitted itself to build a Duo Lingo style clone application, and it let me use the vocabulary words (at least the nouns) from the Sejong Institute curriculum, but it refused to use the example sentences and native-speaker audio that the Sejong Institute publishes. It would not use the example insisted on writing its own from scratch (but unverified from native speakers), and using text-to-speech models to generate its own audio (with questionable pronunciation / intonation) for the word audio (even for standalone words -- not just the sentences). It was very difficult to work with it.\n\nAt one point, Claude told me that it knew that what I was asking for was legal according to the terms that the Institute pub […]",
+   "titre_fil": "LLM agents work for their parent companies, not for you",
+   "type": "commentaire",
+   "videos": [
+    "Z6_ENp_fO_Y"
+   ]
+  },
+  "50634426": {
+   "auteur": "harshithl1777",
+   "date": 1795553055,
+   "fil": "50634426",
+   "id": "50634426",
+   "mots": [
+    "Claude",
+    "MCP",
+    "agent",
+    "agents"
+   ],
+   "texte": "Launch HN: Versine (YC F26) – MCP to send and receive money",
+   "titre_fil": "Launch HN: Versine (YC F26) – MCP to send and receive money",
+   "type": "article",
+   "videos": [
+    "Q9X7zioEqi0"
+   ]
+  },
+  "50635382": {
+   "auteur": "pcthrowaway",
+   "date": 1795557599,
+   "fil": "50630309",
+   "id": "50635382",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "I listen to \"this kind of music\" (I'd compare the opening to Opiuo or Griz) but the vocals are kind of trash and overall the song isn't that compelling\n\nI have also been listening to a lot of AI music though, as a guilty pleasure, because I like a very specific type of repetitive chilled out electronic vocal-free music for working to, and listening to human music has me constantly looking up the artist.\n\nThis channel[1] was suggested to me by the Youtube algorithm and I don't know of any human artist that puts out hours of any similar content. Solar Fields is the only one that comes to mind, and even his music has more dramatic builds and releases that I find more distracting.\n\nIf I had a playlist of human-made music of this quality that went for hours and stuck with the same artist for 2-hours-plus at a time I'd definitely prefer that. Open to recommendations.\n\nOtherwise, the ability to just let the music fade into the background is something I appreciate; it's different from active listening.\n\nPlus my agents say they work better to the music of their people :P\n\n[1]: https://www.youtube.com/watch?v=6M_Ye35rY7c&t=1219s",
+   "titre_fil": "Tidal bans AI-generated music",
+   "type": "commentaire",
+   "videos": [
+    "6M_Ye35rY7c"
+   ]
+  },
+  "50638405": {
+   "auteur": "outworlder",
+   "date": 1795580200,
+   "fil": "50637874",
+   "id": "50638405",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "This text has similar vibes to this (claude-generated) song:\n\nhttps://www.youtube.com/watch?v=zONGVaONKe8",
+   "titre_fil": "I've been drinking wine in my kitchen",
+   "type": "commentaire",
+   "videos": [
+    "zONGVaONKe8"
+   ]
+  },
+  "50640193": {
+   "auteur": "matt_d",
+   "date": 1795597914,
+   "fil": "50640193",
+   "id": "50640193",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Ship Your Interpreters: Validating LLM-Written Semantics Against the Binary [video]",
+   "titre_fil": "Ship Your Interpreters: Validating LLM-Written Semantics Against the Binary [video]",
+   "type": "article",
+   "videos": [
+    "f0lPx4pln4c"
+   ]
+  },
+  "50641227": {
+   "auteur": "ben_w",
+   "date": 1795607019,
+   "fil": "50637686",
+   "id": "50641227",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "1. https://www.youtube.com/watch?v=l6DKRf-fAAM\n\n2. Saying \"not X\" isn't enough; pre-LLM AI were often not next token predictors, even pre-LLM-Transformers were not next token predictors. And in reverse, humans are reasonably good at predicting the next word in a sequence: even if I start randomly saying waffle potato cucumber ostrich fandango, this is way less surprising to a fellow human than if I'd actually picked at random from a dictionary using dice or something, as is the fact I stopped with as few as five items in that string of nonsense.\n\nWhat positive thing is required to be present, for something to be sentient?\n\nAlso, whatever that is, is its presence sufficient for sentience? e.g. if you require it to be a living biological system, OK, but the grass in my garden is that, vanishingly few people would call lawn grass sentient.",
+   "titre_fil": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+   "type": "commentaire",
+   "videos": [
+    "l6DKRf-fAAM"
+   ]
+  },
+  "50641520": {
+   "auteur": "vignesh_warar",
+   "date": 1795609709,
+   "fil": "50641520",
+   "id": "50641520",
+   "mots": [
+    "automation"
+   ],
+   "texte": "Show HN: Clary reads iOS notifications in the sender's voice and keeps a history",
+   "titre_fil": "Show HN: Clary reads iOS notifications in the sender's voice and keeps a history",
+   "type": "article",
+   "videos": [
+    "HKzNUla1D-Q"
+   ]
+  },
+  "50643447": {
+   "auteur": "luka598",
+   "date": 1795621193,
+   "fil": "50643447",
+   "id": "50643447",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Cleaning the house with LLMs (llm2real) [video]",
+   "titre_fil": "Cleaning the house with LLMs (llm2real) [video]",
+   "type": "article",
+   "videos": [
+    "DIernxr0JQQ"
+   ]
+  },
+  "50646161": {
+   "auteur": "theptip",
+   "date": 1795634220,
+   "fil": "50644817",
+   "id": "50646161",
+   "mots": [
+    "Claude",
+    "LLM",
+    "agent"
+   ],
+   "texte": "Curious if you’ve leaned into lint / hooks to try to enforce the invariants you seek?\n\nA recent talk from Poteto sketched some ideas here: https://m.youtube.com/watch?v=O_zcc6Xl12g\n\nThe importance of verification is well understood, but some of the ideas around API design were novel to me -\n\n1) ban comments, they usually mean nuance was required, instead just force the LLM to make the APIs more explicit. (Lints to ban comments at pre-commit and tell the LLM what to do instead.)\n\n2) ban sketchy / confusing APIs from your language/framework.\n\nI’m sure you’ve tried a bunch of this so I’d be interested in any concrete examples you can share, but it does sound like you’ve been trying to make Capabilities and strong typed APIs work, which is the right direction IMO.\n\nI would have thought Claude hooks could prevent modifying particular bits of code though, from your list of issues above. And anything you can put in a lint will be resurfaced at the time the invariant is broken, rather than requiring the agent to remember CLAUDE.md line 336.\n\nFor any serious project I like the Hexagonal pattern of having CLI and API being two UI layers atop the same underlying Application layer, and then you can ban special-case scripting logic. I always found this architecture a bit too boilerplatey to use in small-to-medium projects but LLMs can do it well (and you can enforce the layer interfaces deterministically too).",
+   "titre_fil": "1Password Security Incident",
+   "type": "commentaire",
+   "videos": [
+    "O_zcc6Xl12g"
+   ]
+  },
+  "50647519": {
+   "auteur": "jacquesm",
+   "date": 1795640669,
+   "fil": "50646662",
+   "id": "50647519",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "I remember watching a piece by two musicians who were absolutely amazed at the slow but steady degradation of skill. They named a particular - very successful - band and said 'we don't get it, no skill at all'. But the public loved it and bought it anyway. Classical musicians would have probably said the same thing about them. So this is the end stage: not only is there no requirement for skill in playing an actual instrument, there now also is no longer a requirement for being a composer. You just toss some ill defined ideas at an LLM and call it a day.\n\nIf you look back at the past and the art that endured then the filter of time is a pretty harsh one. I predict that absolutely nothing of this AI generated 'art' is going to survive in the long run.\n\nedit: so, flaky memory, but mostly correct, this was the interview: https://www.youtube.com/watch?v=kdCLnwIkkps it took a while to find it.",
+   "titre_fil": "Spending 35B Opus 5.5 Tokens to Write a Symphony",
+   "type": "commentaire",
+   "videos": [
+    "kdCLnwIkkps"
+   ]
+  },
+  "50649202": {
+   "auteur": "chr15m",
+   "date": 1795649433,
+   "fil": "50642939",
+   "id": "50649202",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "It is a match made in heaven.\n\n- Idiomatic Clojure code has less defects whether written by humans or by LLMs.\n\n- Less code (more expressive).\n\n- LLMs can use the REPL to explore and modify the program in real time, and functional code makes this safe.\n\nDon't be sad. You can disagree with the creator of a technology and still use the technology.\n\n[What tipped the scales for Closure]\nhttps://www.youtube.com/watch?v=tzzg8CVkl2A\n\nhttps://mccormick.cx/news/entries/advantages-of-generating-clojure-with-llms",
+   "titre_fil": "I checked Clojure's core with Lean and found unreported bugs",
+   "type": "commentaire",
+   "videos": [
+    "tzzg8CVkl2A"
+   ]
+  },
+  "50650051": {
+   "auteur": "Choad_20261104",
+   "date": 1795655274,
+   "fil": "50639698",
+   "id": "50650051",
+   "mots": [
+    "LLM"
+   ],
+   "texte": ">engineering skills are no longer needed in this future with AI\n\nThat is one very interesting proposal. Collab, or slave/master or child/student....\n\nso many possibilities.\n\nwhat does a 'hard day at the office' look like if you are the caretaker of some special purpose LLM? ...some needy software tool that is getting down thumbs from users that your job description says is your entire purpose.\n\npoopy diaper LLM? teach it to change itself or go in the loo.\n\netc.\n\ncould be interesting for some people who have that kind of caretaker personality, but maybe an absolute hell if you don't like it AND you need the money.\n\nremember in BTTF2 where Marty got fired?\nhttps://youtu.be/Facvq_Lei8Q?t=217",
+   "titre_fil": "Smart people who give a shit use tools",
+   "type": "commentaire",
+   "videos": [
+    "Facvq_Lei8Q"
+   ]
+  },
+  "50650533": {
+   "auteur": "num42",
+   "date": 1795659002,
+   "fil": "50650533",
+   "id": "50650533",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Andrew Sutherland,mathematician Who Verified Claude’s Riemann Proof[video]",
+   "titre_fil": "Andrew Sutherland,mathematician Who Verified Claude’s Riemann Proof[video]",
+   "type": "article",
+   "videos": [
+    "DHNFtd0yfds"
+   ]
+  },
+  "50652531": {
+   "auteur": "pegasus",
+   "date": 1795678413,
+   "fil": "50639698",
+   "id": "50652531",
+   "mots": [
+    "LLM",
+    "prompt"
+   ],
+   "texte": "> the kind of thing the AI will do based on a prompt can be easily predicted\n\nSure, in the same way \"the kind of thing\" a dice will do when you throw it can be easily predicted.  You are trying to tease out subtle details that don't actually exist. 'Predictable' is perfectly fine.  So is 'deterministic'. People will get your gist, according to the depth of their understanding of the subject, as is the case always.\n\nAFAIK there are a couple of sources of indeterminism in modern LLMs.  One has its source in the nitty-gritty of computation pipelines in servers.  This one can be avoided by paying a price in resources (time and memory).  Then there's 'temperature', which is a purposefully introduced (pseudo-)randomness, which helps the net avoid getting stuck in local minima.  This can be set to zero, which degrades the model's general usefulness/accuracy but removes some of the unpredictability.\n\nBut the main source of indeterminism is accumulated during training.  This is the one people miss, because they are thinking of the model as a completed artifact.  But because we use these models with a new input pretty much every time, we are always encountering this last form of indeterminism.  I think this is why people get confused about the right word to describe what's happening.\n\nSabine Hossenfelder put out a video a few days ago on just this subject, it's worth a watch: https://www.youtube.com/watch?v=-MiM5xfAe2c (and yeah, she's using those stodgy old words without complaint: 'p […]",
+   "titre_fil": "Smart people who give a shit use tools",
+   "type": "commentaire",
+   "videos": [
+    "-MiM5xfAe2c"
+   ]
+  },
+  "50652540": {
+   "auteur": "jrmann100",
+   "date": 1795678492,
+   "fil": "50598636",
+   "id": "50652540",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Tibees produced a great discussion of this work in the context of modern LLMs - see \"The Author Who Saw AI Coming, Somehow\" on YouTube:\n\nhttps://www.youtube.com/watch?v=xe4nUZqX9Ec",
+   "titre_fil": "The Great Automatic Grammatizator (By Roald Dahl), 1954 [pdf]",
+   "type": "commentaire",
+   "videos": [
+    "xe4nUZqX9Ec"
+   ]
+  },
+  "50655468": {
+   "auteur": "mistersquid",
+   "date": 1795702119,
+   "fil": "50655468",
+   "id": "50655468",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Anthropic Just Killed 1k Startups – Everything You Need to Know [video]",
+   "titre_fil": "Anthropic Just Killed 1k Startups – Everything You Need to Know [video]",
+   "type": "article",
+   "videos": [
+    "0A3OMo4radM"
+   ]
+  },
+  "50657303": {
+   "auteur": "charliercrvta",
+   "date": 1795713370,
+   "fil": "50657303",
+   "id": "50657303",
+   "mots": [
+    "agent"
+   ],
+   "texte": "Independent reviews catches coding agent wrong assumptions [video]",
+   "titre_fil": "Independent reviews catches coding agent wrong assumptions [video]",
+   "type": "article",
+   "videos": [
+    "Y2xs7ZLtxJE"
+   ]
+  },
+  "50664573": {
+   "auteur": "atzeus",
+   "date": 1795770086,
+   "fil": "50664573",
+   "id": "50664573",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Critical Line – Levent Alpöge, Riemann, Claude – A Claudia Song [video]",
+   "titre_fil": "Critical Line – Levent Alpöge, Riemann, Claude – A Claudia Song [video]",
+   "type": "article",
+   "videos": [
+    "NprdjBAITFI"
+   ]
+  },
+  "50664842": {
+   "auteur": "nyc111",
+   "date": 1795772326,
+   "fil": "50664842",
+   "id": "50664842",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Why Claude's Riemann proof comes down to a coin toss",
+   "titre_fil": "Why Claude's Riemann proof comes down to a coin toss",
+   "type": "article",
+   "videos": [
+    "-z0RKi30iSY"
+   ]
+  },
+  "50668436": {
+   "auteur": "jicea",
+   "date": 1795795652,
+   "fil": "50668436",
+   "id": "50668436",
+   "mots": [
+    "agentic"
+   ],
+   "texte": "Vibe Coding vs. Agentic Coding: Which Should You Use?",
+   "titre_fil": "Vibe Coding vs. Agentic Coding: Which Should You Use?",
+   "type": "article",
+   "videos": [
+    "h4tHDFCPmQE"
+   ]
+  },
+  "50669324": {
+   "auteur": "taherchhabra",
+   "date": 1795800327,
+   "fil": "50669324",
+   "id": "50669324",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Show HN: Emelyn – Social Media Assistant",
+   "titre_fil": "Show HN: Emelyn – Social Media Assistant",
+   "type": "article",
+   "videos": [
+    "lE-I_ZMTaq4"
+   ]
+  },
+  "50670468": {
+   "auteur": "iliashad",
+   "date": 1795806121,
+   "fil": "50670468",
+   "id": "50670468",
+   "mots": [
+    "MCP"
+   ],
+   "texte": "Show HN: A local-first AI memory for your video footage",
+   "titre_fil": "Show HN: A local-first AI memory for your video footage",
+   "type": "article",
+   "videos": [
+    "9uUZrayDEgs"
+   ]
+  },
+  "50672125": {
+   "auteur": "reverseblade2",
+   "date": 1795817010,
+   "fil": "50672125",
+   "id": "50672125",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Show HN: I ran an LLM written in F# on a Commodore 64 [video]",
+   "titre_fil": "Show HN: I ran an LLM written in F# on a Commodore 64 [video]",
+   "type": "article",
+   "videos": [
+    "2zufRUcZeuc"
+   ]
+  },
+  "50675112": {
+   "auteur": "bfbsoundetch",
+   "date": 1795845284,
+   "fil": "50673688",
+   "id": "50675112",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "I say give the community time to adjust without accusing them of backwardness. A big part of it was about enjoying the process of hacking these games together. Having an award winner just say \"I asked Claude to do it\" would totally change, and arguably ruin, the atmosphere.\n\nThe award host still streams new games pretty frequently on his Twitch[1]. And as he mentioned in the post, he hosted a big discussion with the Atari homebrew community on AI the other week[2]. It goes way beyond knee-jerk Luddism.\n\n[1] https://www.twitch.tv/zeropagehomebrew\n[2] https://www.youtube.com/watch?v=q3eJ6m5B94s",
+   "titre_fil": "Atari Homebrew Awards Cancelled",
+   "type": "commentaire",
+   "videos": [
+    "q3eJ6m5B94s"
+   ]
+  },
+  "50677601": {
+   "auteur": "voidworldlet",
+   "date": 1795873568,
+   "fil": "50677601",
+   "id": "50677601",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Four frontier LLMs audit each other's \"safety\" hypocrisy [video]",
+   "titre_fil": "Four frontier LLMs audit each other's \"safety\" hypocrisy [video]",
+   "type": "article",
+   "videos": [
+    "xysaflmyi4E"
+   ]
+  },
+  "50680396": {
+   "auteur": "hsnewman",
+   "date": 1795889793,
+   "fil": "50680396",
+   "id": "50680396",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Backdoored LLMs Hack All Systems and Cannot Be Detected [video]",
+   "titre_fil": "Backdoored LLMs Hack All Systems and Cannot Be Detected [video]",
+   "type": "article",
+   "videos": [
+    "q9cUzlMgGgk"
+   ]
+  },
+  "50683722": {
+   "auteur": "Joel_Mckay",
+   "date": 1795912282,
+   "fil": "50681474",
+   "id": "50683722",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "I would recommend 3Blue1Brown for an introduction to what people mean by the word \"compression\":\n\nhttps://www.youtube.com/watch?v=l6DKRf-fAAM&list=PLQjjvQ4fxJo8&index=3\n\nAnd the book:\n\n\"Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control\" (Steven L. Brunton, J. Nathan Kutz)\n\nhttps://www.amazon.com/dp/1009098489/\n\nThe physics informed models are actually more interesting, and accessible to regular academics.\n\n\"Intelligence\"  is an imprecise definition, and an LLM does not need to clear some arbitrary threshold to help users or cause actual harm. Best of luck =3",
+   "titre_fil": "Language Modeling Is Compression [pdf]",
+   "type": "commentaire",
+   "videos": [
+    "l6DKRf-fAAM"
+   ]
+  },
+  "50692998": {
+   "auteur": "lucidrains",
+   "date": 1795991205,
+   "fil": "50692592",
+   "id": "50692998",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Sentdex has recently demonstrated some success with a local LLM on his channel https://youtu.be/DIernxr0JQQ",
+   "titre_fil": "The End of Robot Learning and the Last Research Agenda",
+   "type": "commentaire",
+   "videos": [
+    "DIernxr0JQQ"
+   ]
+  },
+  "50694644": {
+   "auteur": "eskibars",
+   "date": 1796002740,
+   "fil": "50694644",
+   "id": "50694644",
+   "mots": [
+    "MCP",
+    "agent",
+    "agents"
+   ],
+   "texte": "Show HN: Teaching agents your secure development practices over MCP",
+   "titre_fil": "Show HN: Teaching agents your secure development practices over MCP",
+   "type": "article",
+   "videos": [
+    "_QJznt6nsKc"
+   ]
+  },
+  "50694875": {
+   "auteur": "gmmachine",
+   "date": 1796004643,
+   "fil": "50691466",
+   "id": "50694875",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "I agree with you, the signal to noise is harder and harder to discern each year, until reality becomes a paracosm of itself.\n\nSome of those same MIT professors', on the review board noted in the article posted, colleagues believe (Mis)Anthropic is trying to overthrow humanity itself:\n\nhttps://www.youtube.com/watch?v=J9WpNdQYYoo\n\nOr maybe they're just on the Anthropic payroll as part of their hype cycle?",
+   "titre_fil": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "type": "commentaire",
+   "videos": [
+    "J9WpNdQYYoo"
+   ]
+  },
+  "50695409": {
+   "auteur": "pokstad",
+   "date": 1796009216,
+   "fil": "50693649",
+   "id": "50695409",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "David Kipping of Cool Worlds recently did a video on Claude finding exoplanets: https://youtu.be/U-RBNbr5TYA",
+   "titre_fil": "Claude and I found a dwarf planet candidate",
+   "type": "commentaire",
+   "videos": [
+    "U-RBNbr5TYA"
+   ]
+  },
+  "50698523": {
+   "auteur": "rtmkrptn",
+   "date": 1796037847,
+   "fil": "50698523",
+   "id": "50698523",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "The Claude sabotage drama is getting weird [video]",
+   "titre_fil": "The Claude sabotage drama is getting weird [video]",
+   "type": "article",
+   "videos": [
+    "ZzGKnMD-rTs"
+   ]
+  },
+  "50700601": {
+   "auteur": "gmmachine",
+   "date": 1796050485,
+   "fil": "50691466",
+   "id": "50700601",
+   "mots": [
+    "Anthropic",
+    "Claude"
+   ],
+   "texte": "Did you use Claude code to analyze my comment history? Sorry, I could not pass up the chance irony, hah.\n\nHowever, I guess my opinion on Anthropic was shaped by a YouTube user:\n\nhttps://www.youtube.com/watch?v=-xwU6Tgp8Tk\n\nIn this video Anthropic is a cult on a commune, great watch!",
+   "titre_fil": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "type": "commentaire",
+   "videos": [
+    "-xwU6Tgp8Tk"
    ]
   }
  }
