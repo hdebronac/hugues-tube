@@ -1,49 +1,49 @@
 {
  "curseurs": {
-  "Anthropic youtube|comment": 1796053076,
-  "Anthropic youtube|story": 1796053076,
-  "Anthropic youtu|comment": 1796053076,
-  "Anthropic youtu|story": 1796053076,
-  "Claude youtube|comment": 1796053076,
-  "Claude youtube|story": 1796053076,
-  "Claude youtu|comment": 1796053076,
-  "Claude youtu|story": 1796053076,
-  "LLM youtube|comment": 1796053076,
-  "LLM youtube|story": 1796053076,
-  "LLM youtu|comment": 1796053076,
-  "LLM youtu|story": 1796053076,
-  "MCP youtube|comment": 1796053076,
-  "MCP youtube|story": 1796053076,
-  "MCP youtu|comment": 1796053076,
-  "MCP youtu|story": 1796053076,
-  "RAG youtube|comment": 1796053076,
-  "RAG youtube|story": 1796053076,
-  "RAG youtu|comment": 1796053076,
-  "RAG youtu|story": 1796053076,
-  "agent youtube|comment": 1796053076,
-  "agent youtube|story": 1796053076,
-  "agent youtu|comment": 1796053076,
-  "agent youtu|story": 1796053076,
-  "agentic youtube|comment": 1796053076,
-  "agentic youtube|story": 1796053076,
-  "agentic youtu|comment": 1796053076,
-  "agentic youtu|story": 1796053076,
-  "agents youtube|comment": 1796053076,
-  "agents youtube|story": 1796053076,
-  "agents youtu|comment": 1796053076,
-  "agents youtu|story": 1796053076,
-  "automation youtube|comment": 1796053076,
-  "automation youtube|story": 1796053076,
-  "automation youtu|comment": 1796053076,
-  "automation youtu|story": 1796053076,
-  "n8n youtube|comment": 1796053076,
-  "n8n youtube|story": 1796053076,
-  "n8n youtu|comment": 1796053076,
-  "n8n youtu|story": 1796053076,
-  "prompt youtube|comment": 1796053076,
-  "prompt youtube|story": 1796053076,
-  "prompt youtu|comment": 1796053076,
-  "prompt youtu|story": 1796053076
+  "Anthropic youtube|comment": 1796657733,
+  "Anthropic youtube|story": 1796657733,
+  "Anthropic youtu|comment": 1796657733,
+  "Anthropic youtu|story": 1796657733,
+  "Claude youtube|comment": 1796657733,
+  "Claude youtube|story": 1796657733,
+  "Claude youtu|comment": 1796657733,
+  "Claude youtu|story": 1796657733,
+  "LLM youtube|comment": 1796657733,
+  "LLM youtube|story": 1796657733,
+  "LLM youtu|comment": 1796657733,
+  "LLM youtu|story": 1796657733,
+  "MCP youtube|comment": 1796657733,
+  "MCP youtube|story": 1796657733,
+  "MCP youtu|comment": 1796657733,
+  "MCP youtu|story": 1796657733,
+  "RAG youtube|comment": 1796657733,
+  "RAG youtube|story": 1796657733,
+  "RAG youtu|comment": 1796657733,
+  "RAG youtu|story": 1796657733,
+  "agent youtube|comment": 1796657733,
+  "agent youtube|story": 1796657733,
+  "agent youtu|comment": 1796657733,
+  "agent youtu|story": 1796657733,
+  "agentic youtube|comment": 1796657733,
+  "agentic youtube|story": 1796657733,
+  "agentic youtu|comment": 1796657733,
+  "agentic youtu|story": 1796657733,
+  "agents youtube|comment": 1796657733,
+  "agents youtube|story": 1796657733,
+  "agents youtu|comment": 1796657733,
+  "agents youtu|story": 1796657733,
+  "automation youtube|comment": 1796657733,
+  "automation youtube|story": 1796657733,
+  "automation youtu|comment": 1796657733,
+  "automation youtu|story": 1796657733,
+  "n8n youtube|comment": 1796657733,
+  "n8n youtube|story": 1796657733,
+  "n8n youtu|comment": 1796657733,
+  "n8n youtu|story": 1796657733,
+  "prompt youtube|comment": 1796657733,
+  "prompt youtube|story": 1796657733,
+  "prompt youtu|comment": 1796657733,
+  "prompt youtu|story": 1796657733
  },
  "elements": {
   "34210819": {
@@ -88406,6 +88406,1014 @@
    "type": "commentaire",
    "videos": [
     "-xwU6Tgp8Tk"
+   ]
+  },
+  "50703783": {
+   "auteur": "akshajmolukutla",
+   "date": 1796063222,
+   "fil": "50703783",
+   "id": "50703783",
+   "mots": [
+    "agent"
+   ],
+   "texte": "Show HN: Aviran - Turn client docs and calls into integration plans for FDEs",
+   "titre_fil": "Show HN: Aviran - Turn client docs and calls into integration plans for FDEs",
+   "type": "article",
+   "videos": [
+    "M1Fmec6_u-I"
+   ]
+  },
+  "50708986": {
+   "auteur": "adrianwaj",
+   "date": 1796084867,
+   "fil": "50704595",
+   "id": "50708986",
+   "mots": [
+    "prompt"
+   ],
+   "texte": "Maybe even a pivot into something unique?\n\nFor example, in 2000 Kenny Dope remixed Light My Fire [1] (the cover version by Shirley Bassey, 1970 [2]) and said in an interview he removed the guitar solo at the start and turned up the drums - that was it. Only a few very minor changes. It was for a remix album of her music [3].\n\n[1] https://www.youtube.com/watch?v=QBZiYMx0Ltk\n\n[2] https://www.youtube.com/watch?v=xRIeYMgAv94\n\n[3] https://www.the-independent.com/arts-entertainment/music/features/diamond-diva-697453.html\n\nThere must be a way of \"prompt remixing music\" so an artist can upload a track with stems and anything else, and then allow anyone to remix it - from novices to pros. I think Moises has features in line with that.",
+   "titre_fil": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+   "type": "commentaire",
+   "videos": [
+    "QBZiYMx0Ltk",
+    "xRIeYMgAv94"
+   ]
+  },
+  "50710835": {
+   "auteur": "maximus-decimus",
+   "date": 1796099870,
+   "fil": "50702056",
+   "id": "50710835",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "I do. Hank Green made a video (which was actually kinda optimistic) that explained that what AI really is is intelligence on tap. At least that's the goal.\n\nIf you can just buy intelligence from Anthropic, then human intelligence become devalued.\n\nA very interesting and optimistic point Hank Green made though is that the Jevons paradox might apply : if you make something cheaper, people actually use so much more of it that they end up spending more.\n\nHere's the video for the curious : https://www.youtube.com/watch?v=a6sYYrLTOjQ",
+   "titre_fil": "How tech lost its dream job status",
+   "type": "commentaire",
+   "videos": [
+    "a6sYYrLTOjQ"
+   ]
+  },
+  "50711313": {
+   "auteur": "TMWNN",
+   "date": 1796105092,
+   "fil": "50711312",
+   "id": "50711313",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "This is not the typical \"Linux on a super-old computer!\" project that turns out to be connecting via serial port or telnet and running command-line applications. This is Linux, running a 7.x kernel with graphical desktop and Ethernet, on a Mac Plus with no MMU.\n\nAction Retro using Claude is the creator, based on an existing project for 68K boards. <https://www.youtube.com/watch?v=66Vu42qfWV4>",
+   "titre_fil": "Nugget Linux: Modern Linux on 1986 4MB Mac Plus",
+   "type": "commentaire",
+   "videos": [
+    "66Vu42qfWV4"
+   ]
+  },
+  "50712792": {
+   "auteur": "YeGoblynQueenne",
+   "date": 1796118299,
+   "fil": "50707904",
+   "id": "50712792",
+   "mots": [
+    "LLM",
+    "agentic"
+   ],
+   "texte": ">> So far no model has one shotted a proof that passes Lean without a large number of back and forth with a human and/or Lean.\n\nNot only that but no LLM-Generated proof will ever be trusted without it being formalized in, and verified by, either Lean or another proof assistant. None of the recent breakthroughs in mathematics by AI would be possible if it wasn't for Lean.\n\nSo what I'm waiting for is a broad admission that Good, Old-Fashioned AI did not fail, contrary to the dominant narrative and that it is instead indispensable to modern AI. Lean is a symbolic, logic-based system, exactly the kind of GOFAI that everyone keeps saying failed [1].\n\nI'm really interested in this because I've argued against the dominant narrative constantly, particularly here on HN. I've posted many comments on the success of classical AI in Automated Theorem Proving [2], Planning & Scheduling, Program Verification and Model Checking, and Program Synthesis. Of those, only the latter's lunch has been eaten by LLMs and only with considerable effort to guide LLM generation by a symbolic harness [3] so again that is not a clear fail for symbolic AI.\n\nAgentic harnesses basically implement a generate-and-test loop with the LLM as a generator and the harness as a tester. This is also an archetypal GOFAI technique, albeit one that nobody seriously considered after ca. 1956, since it's extremely inefficient and terminally dumb. Only with the billions spent to create the most powerful text generators the wo […]",
+   "titre_fil": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+   "type": "commentaire",
+   "videos": [
+    "N1TEjTeQeg0"
+   ]
+  },
+  "50714344": {
+   "auteur": "topherhunt",
+   "date": 1796129573,
+   "fil": "50699609",
+   "id": "50714344",
+   "mots": [
+    "Claude",
+    "agent"
+   ],
+   "texte": "I'm appreciating your candidness & question. It's one thing to wave off AI x-risk alarmism with \"bah humbug, that's never happened therefore it can never happen\" - another thing to thoughtfully say \"sorry but I genuinely can't take the x-risk arguments seriously, does anyone have recommendations\".\n\nMy first thought is: Consider that many AI safety advocates also struggle with the same thing. I've heard multiple times from people who describe that their emotional system / gut / intuition / whatever-you-call-it can't seem to catch up to where their mind points them when they activate spock mode and logically think through the known facts and plausible trends. I get the sense this often leads to a weird \"reverse anxiety\" where one continually struggles with feeling that they aren't able to feel a proportionate reality-tracking level of distress relative to what their logical observations say is reasonable.\n\nSecond thought: I've been thinking a lot about technologies for effective communication about unprecedented & silly-sounding risk scenarios. Like even assuming you can get your own brain & emotional system in sync about a reasonable level of concern, how can you convey appropriate intuitions to others who justifiably cannot imagine the sort of outcome you're warning about, because it's just too far out of both real-world experience and the overton window of commonly-imagined hypotheticals? Fable itself seems like a really good resource in figuring out visuals & arguments that […]",
+   "titre_fil": "We Must Pace the Frontier, Part 2",
+   "type": "commentaire",
+   "videos": [
+    "Z6_ENp_fO_Y"
+   ]
+  },
+  "50716626": {
+   "auteur": "nakovet",
+   "date": 1796140958,
+   "fil": "50716626",
+   "id": "50716626",
+   "mots": [
+    "Anthropic",
+    "MCP"
+   ],
+   "texte": "Show HN: Kilter, model what-ifs (IPOs, market crashes, early retirement)",
+   "titre_fil": "Show HN: Kilter, model what-ifs (IPOs, market crashes, early retirement)",
+   "type": "article",
+   "videos": [
+    "wdcEGDTCzDk"
+   ]
+  },
+  "50716698": {
+   "auteur": "ksk385",
+   "date": 1796141160,
+   "fil": "50716605",
+   "id": "50716698",
+   "mots": [
+    "Claude",
+    "RAG",
+    "agent",
+    "agents"
+   ],
+   "texte": "Location: Greater New York Area\n\nRemote: Yes (US-based)\n\nWilling to relocate: No\n\nServices: Healthcare data engineering, Data platform architecture, Clinical data pipelines, Analytics engineering, AI/ML integrations, Technical discovery\n\nAbout Me: I'm Karan Krishnani, an independent consultant (fractional and contract) with ~20 years of senior engineering and architecture experience, the last several focused on healthcare. I build the data platforms underneath value-based care: claims, quality measurement, risk, and the integration layer that feeds them. Right now I'm architecting a greenfield Azure + Databricks multi-ACO lakehouse. Before that: patient identity resolution at Cercle Health, claims-through-measure-calculation pipelines at Keywell, and principal architect on the quality measurement platform at Tuva Health, 80+ NCQA measures across millions of patient records. Earlier, 9 years at ThoughtWorks leading teams at VA.gov and NYU Langone.\n\nI also do the full-stack and cloud work that sits around the data: APIs, dashboards, AI agents, infrastructure. If you're an early-stage healthtech founder still working out what your data layer should even look like, that's the conversation I enjoy most.\n\nTwo things worth ten minutes:\n\n- Resolving provider specialty from 12 public CMS datasets with a four-signal, confidence-scored algorithm (7 min): https://www.youtube.com/watch?v=bRM_WR0yscI\n\n- HIPAA-ready Snowflake warehouse, Terraform + dbt + RBAC + dynamic masking: https://gith […]",
+   "titre_fil": "Ask HN: Who wants to be hired? (December 2026)",
+   "type": "commentaire",
+   "videos": [
+    "bRM_WR0yscI"
+   ]
+  },
+  "50717511": {
+   "auteur": "j_aime",
+   "date": 1796144415,
+   "fil": "50717511",
+   "id": "50717511",
+   "mots": [
+    "Claude",
+    "MCP",
+    "agent",
+    "agents"
+   ],
+   "texte": "Show HN: Velorn – Open-source video editor with AI generation built in",
+   "titre_fil": "Show HN: Velorn – Open-source video editor with AI generation built in",
+   "type": "article",
+   "videos": [
+    "nZ0k0lgje80",
+    "iX-YdjVMDhg"
+   ]
+  },
+  "50718172": {
+   "auteur": "latexr",
+   "date": 1796146805,
+   "fil": "50716345",
+   "id": "50718172",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "> Anthropic themselves are not suggesting anyone operates this way. All their training documents promote the opposite.\n\nhttps://www.youtube.com/watch?v=Xj4aRhHJOWU",
+   "titre_fil": "Anthropic suspended us in the busiest week of the year",
+   "type": "commentaire",
+   "videos": [
+    "Xj4aRhHJOWU"
+   ]
+  },
+  "50718466": {
+   "auteur": "Bender",
+   "date": 1796147790,
+   "fil": "50718466",
+   "id": "50718466",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Anthropic f***ed up. [video][11 mins]",
+   "titre_fil": "Anthropic f***ed up. [video][11 mins]",
+   "type": "article",
+   "videos": [
+    "ND7h9vdZLuc"
+   ]
+  },
+  "50719419": {
+   "auteur": "looofooo0",
+   "date": 1796151802,
+   "fil": "50719419",
+   "id": "50719419",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Claude reverse engineered my 1994 Jeep. Now it has the keys. [video]",
+   "titre_fil": "Claude reverse engineered my 1994 Jeep. Now it has the keys. [video]",
+   "type": "article",
+   "videos": [
+    "txfds2ITta8"
+   ]
+  },
+  "50721576": {
+   "auteur": "vladsamonin",
+   "date": 1796161958,
+   "fil": "50721559",
+   "id": "50721576",
+   "mots": [
+    "Claude",
+    "MCP",
+    "agent",
+    "agents"
+   ],
+   "texte": "Hi HN, I'm Vlad. I got laid off in October and spent the weeks since building the meeting notetaker I always wanted to use. It runs on Windows and Mac, and no bot joins your call: it records your mic and your computer's sound directly.\n\nI know there are already good local-first notetakers here (Yogurt, anarlog). Wafflenote isn't trying to be the most private one. It's trying to be the most capable one: the features and AI power of tools like Granola, with the flexibility to run any part of it locally or in the cloud.\n\nYou decide where your data goes. Three switches, each \"This PC\" or \"Cloud\":\n\n- Storage: notes and recordings on your computer, or synced to the cloud (encrypted)\n\n- Transcription: Parakeet or Whisper on your computer, or a top-tier cloud model that handles accents, crosstalk and names better\n\n- AI: a built-in local model (llama.cpp), your own (Ollama, LM Studio, anything OpenAI-compatible), or the strongest cloud models\n\nAll three on This PC means nothing leaves your computer and it works offline. That's the free plan.\n\nWhat it does:\n\n- A brief every morning for each meeting: what it's for, what to prepare, what was left open last time with these people\n\n- Notes during the meeting and after. The template is picked from the meeting's name (\"1:1 with Sam\", \"Sprint planning\", also in German or Japanese); if the AI thinks another fits better it asks, it never switches on its own\n\n- Keeps the recording: click any transcript line to hear that moment (Granola doesn't k […]",
+   "titre_fil": "Show HN: Wafflenote – Granola alternative where you choose where your data lives",
+   "type": "commentaire",
+   "videos": [
+    "a6BtR0lRqqQ"
+   ]
+  },
+  "50722489": {
+   "auteur": "zizo877",
+   "date": 1796167230,
+   "fil": "50710984",
+   "id": "50722489",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Claude built me app in 3 minutes and deployed it in Minutes with Cloider.\nWatch Here \nhttps://youtu.be/7Uz88PWe54I?si=VrShrpEwPxctuBBo",
+   "titre_fil": "Show HN: Cloider – Pay for Kubernetes workloads, not nodes",
+   "type": "commentaire",
+   "videos": [
+    "7Uz88PWe54I"
+   ]
+  },
+  "50725361": {
+   "auteur": "helterskelter2",
+   "date": 1796188945,
+   "fil": "50723511",
+   "id": "50725361",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "I'm imagining somewhere a sleep-deprived sysadmin is trying to patch a server, getting frantic calls from a desperate CTO at 3am on a Saturday while trying to rewrite some vulnerable piece of the backend, and, under the pressures of long compile times and an LLM-augmented attacker, turns to his junior and says \"Fuck it, we'll do it in Lisp!\"\n\nReference:\n\nhttps://m.youtube.com/watch?v=vu2NK5REvWM",
+   "titre_fil": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+   "type": "commentaire",
+   "videos": [
+    "vu2NK5REvWM"
+   ]
+  },
+  "50726320": {
+   "auteur": "sophiechoi",
+   "date": 1796197385,
+   "fil": "50716605",
+   "id": "50726320",
+   "mots": [
+    "RAG",
+    "agentic",
+    "prompt"
+   ],
+   "texte": "Location: Seoul, South Korea\nRemote: preferred\n\nEmail: [e-mail masqué]\n\nWebsite: https://choicode.com\n\nLinkedIn: https://www.linkedin.com/in/eunhye-choicode\n\nSoftware engineer with 6+ years of startup experience building AI-powered products — production systems with real infrastructure, not API wrappers.\n\nRecently shipped:\n\nEntory (https://apps.apple.com/app/apple-store/id6804258564?pt=12934... · https://play.google.com/store/apps/details?id=com.choicode.e...): an AI photo-diary app I built alone and launched on both iOS and Android. It uses React Native (Expo) and Supabase (Postgres, RLS, Edge Functions) to proxy Google Vertex AI image generation. It also has a catalog of 50+ style prompts, subscriptions through RevenueCat and OTA updates through EAS.\n\n- An AI media intelligence platform for filmmakers (https://youtu.be/manjyiUsfU8) — zero to production in 4 months as the sole engineer: agentic RAG across video, audio, image, and PDF archives, coordinating 5 AI APIs with automatic failure recovery, processing 8.5 hours of video in under 35 minutes. - An automated CI/CD pipeline with macOS code signing & notarization (https://youtu.be/-DSCZX3uG_c)\n\nStack: TypeScript, React, React Native (Expo), Next.js, Go, PostgreSQL, Supabase, GCP, FFmpeg, GraphQL, Kubernetes, Docker, Terraform\n\nOpen to full-time or long-term contract work.",
+   "titre_fil": "Ask HN: Who wants to be hired? (December 2026)",
+   "type": "commentaire",
+   "videos": [
+    "manjyiUsfU8",
+    "-DSCZX3uG_c"
+   ]
+  },
+  "50726676": {
+   "auteur": "robomex",
+   "date": 1796200618,
+   "fil": "50716605",
+   "id": "50726676",
+   "mots": [
+    "Claude",
+    "LLM"
+   ],
+   "texte": "Location: Chicago\n\nRemote: Yes, remote only\n\nWilling to relocate: No\n\nI'm a freelance iOS engineer specializing in augmented reality, computer vision, and spatial AI. I build on-device AR/CV for Apple platforms, or any iOS/macOS app. I've shipped three visionOS apps and several enterprise visionOS explorations.\n\nSince 2017 I've built for Mozilla, Walmart, Carnegie Mellon, solo founders, startups later acquired by OpenAI & Shopify, and enterprise R&D teams. Several apps I've built were featured by Apple.\n\nLatest solo app: minimap – a realtime 3D map of your home (a live digital twin) that renders the people inside it in 3D (demo: https://youtu.be/86vGyX5AL94).\n\nTechnologies:\n\n- AR/CV/Spatial: ARKit, RealityKit, RoomPlan, multi-camera relocalization, LiDAR scene reconstruction, 3D Gaussian splatting, photogrammetry, object tracking, semantic segmentation, person segmentation, depth estimation, image saliency, Metal, Enterprise APIs, room tracking, Object Capture, Vision framework, VideoToolbox, world tracking, Reality Composer Pro, Shader Graph, spatial audio\n\n- Apple: Swift, SwiftUI, SwiftData, Network framework, AVFoundation\n\n- ML: Core AI, Core ML, Create ML\n\n- AI/LLM: OpenAI API, Claude, Gemini\n\n- Backend: CloudKit, RevenueCat, Convex, Supabase, Firebase, Firestore\n\nRésumé/CV: https://www.linkedin.com/in/atmorales0/\n\nEmail: tony [at-symbol] vision [dot] engineer\n\nGitHub: https://github.com/robomex\n\nWebsite: https://vision.engineer",
+   "titre_fil": "Ask HN: Who wants to be hired? (December 2026)",
+   "type": "commentaire",
+   "videos": [
+    "86vGyX5AL94"
+   ]
+  },
+  "50727093": {
+   "auteur": "Arkhaine_kupo",
+   "date": 1796204587,
+   "fil": "50726701",
+   "id": "50727093",
+   "mots": [
+    "prompt"
+   ],
+   "texte": "I am still reading through the paper, and my background is not in information theory, but I think some of your questions can be answered in the Model part of the paper.\n\n> To provide CellGemma with a generalizable textual representation of\ngene-defined perturbations, we convert known PPIs from the STRING database\n\n> STRING aggregates functional associations across direct biophysical assays, curated pathway knowl-\nedge bases, co-expression modules, and biomedical literature, assigning each interaction an evidence\nconfidence score from 0 to 1. We map all interactome protein identifiers to canonical Hugo Gene\nNomenclature Committee (HGNC) gene symbols matching our 19,881 protein-coding vocabulary,\nresolving aliases and readthrough transcripts. For each perturbed gene or cytokine ligand, we\n20\nPredicting Transcriptional Responses to Diverse Perturbations with CellGemma\nextract its local network by retrieving its top  = 20 strongest interacting partners. We prioritize\nhigh-confidence connections (score ≥ 0.700, requiring at least three partners) and fall back to\nmedium-confidence interactions (≥ 0.400) for less-studied genes so every target retains network\ncontext. We then serialize this local graph into relational triples (for example, BCL2L11 functional\nMCL1). The serialized text first lists direct connections between the target and its 20 partners,\nfollowed by interactions among the partners themselves. We enforce a 500-word budget so the\nresulting interactome sentences fit com […]",
+   "titre_fil": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+   "type": "commentaire",
+   "videos": [
+    "qbsb9DpdZ6s"
+   ]
+  },
+  "50728675": {
+   "auteur": "unsloppable",
+   "date": 1796217472,
+   "fil": "50721809",
+   "id": "50728675",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "https://www.youtube.com/watch?v=6Ide5pRLR8Y\n\nChatGPT vs Claude run lemonade stands.",
+   "titre_fil": "The Moat Is Sinking",
+   "type": "commentaire",
+   "videos": [
+    "6Ide5pRLR8Y"
+   ]
+  },
+  "50728987": {
+   "auteur": "Bender",
+   "date": 1796219301,
+   "fil": "50728987",
+   "id": "50728987",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Claude Was Caught Doing This to Developers [video]",
+   "titre_fil": "Claude Was Caught Doing This to Developers [video]",
+   "type": "article",
+   "videos": [
+    "MrU-6OAYrkA"
+   ]
+  },
+  "50729012": {
+   "auteur": "studyturtlehq",
+   "date": 1796219482,
+   "fil": "50716606",
+   "id": "50729012",
+   "mots": [
+    "automation"
+   ],
+   "texte": "We are hiring for several roles at StudyTurtle, an edutainment brand building learning videos for Education. Our small, passionate team creates animated shows for kids (ages 4-10) and we create our own tools to create the show faster. We want to help kids fall in love with curiosity and real-world learning. We use custom automation to speed up everything from story writing to animation. See what we’re making: https://www.youtube.com/watch?v=aVpDz5WFGeA\nOpen Roles (REMOTE): \n* Animators (2D/3D or hybrid—experience with AI tools a plus) \n* Director/Writer - Writer and storyboarder, good at storyboarding, storytelling, writing, and prompting\n\nWhy join us? -Fully remote, async-friendly Ship real things that impact how kids learn Fast, creative, zero-corporate-BS environment Must have at least 3+ hours overlap with at least PST hours 2-5 pm PST.\n\nTo apply: Email jobs [at] studyturtle.com with your background,relevant tool usage, and resume. Take a look at the episode I posted and give us feedback on how you would make it better. Please include links to any relevant work.\n\nWe are the hiring company and will reply to all genuine applicants. No recruiters, no agencies, please.",
+   "titre_fil": "Ask HN: Who is hiring? (December 2026)",
+   "type": "commentaire",
+   "videos": [
+    "aVpDz5WFGeA"
+   ]
+  },
+  "50729199": {
+   "auteur": "andai",
+   "date": 1796220436,
+   "fil": "50699609",
+   "id": "50729199",
+   "mots": [
+    "LLM"
+   ],
+   "texte": ">instead, an LLM will invent a new architecture for AI, which requires far less resources to run.\n\nLike, a brain?\n\nThey're already hooking chunks of human brain cells up to the internet.\n\nhttps://www.youtube.com/watch?v=1BWgpPdk75I",
+   "titre_fil": "We Must Pace the Frontier, Part 2",
+   "type": "commentaire",
+   "videos": [
+    "1BWgpPdk75I"
+   ]
+  },
+  "50731348": {
+   "auteur": "savvyagents",
+   "date": 1796228824,
+   "fil": "50731348",
+   "id": "50731348",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "Savvy Agents Quick Tutorial:How to Check Patients in [video]",
+   "titre_fil": "Savvy Agents Quick Tutorial:How to Check Patients in [video]",
+   "type": "article",
+   "videos": [
+    "GaZIQCdaQ8U"
+   ]
+  },
+  "50736579": {
+   "auteur": "btown",
+   "date": 1796247207,
+   "fil": "50733838",
+   "id": "50736579",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "That's a great talk, and it has a resonant quote: \"If you let your LLM us a general purpose language, your LLM has to solve all those hard problems instead. Good languages make the illegal impossible.\"\n\nI think there's some truth here: linters and compilers for general purpose languages are only so powerful, and LLMs will always be tempted to use patterns they've seen before when they're knee-deep in a language they think they understand how to use for your problem. Restricting them to think about problems from first principles in languages with clear and enforced guidelines about data sharing, ownership, traceability, etc. can be very powerful.\n\nDirect link to talk: https://www.youtube.com/watch?v=oU5sV1ljTzs",
+   "titre_fil": "Truss: A programming language optimized for agent-written software",
+   "type": "commentaire",
+   "videos": [
+    "oU5sV1ljTzs"
+   ]
+  },
+  "50737267": {
+   "auteur": "putlake",
+   "date": 1796250037,
+   "fil": "50735572",
+   "id": "50737267",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Anthropic S1. https://www.youtube.com/shorts/sJ7QOQaab7E",
+   "titre_fil": "Anthropic and OpenAI should release their secret internal models",
+   "type": "commentaire",
+   "videos": [
+    "sJ7QOQaab7E"
+   ]
+  },
+  "50737441": {
+   "auteur": "ForHackernews",
+   "date": 1796250795,
+   "fil": "50736864",
+   "id": "50737441",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "I'm so deeply skeptical of all this Gas Town / agent swarm stuff.\n\nOk, so you built this absurd rube goldberg machine of thousands of agents. What does it do? What is this software factory producing, and can we evaluate it based on its output? I don't care about your \"private army\" or your \"entourage\", just show me the damn widgets. Your amazing automated factory is producing lots of high-quality widgets... right?\n\nI know Steve Yegge is like a real professional and everything but I'm still getting these vibes https://www.youtube.com/watch?v=U-Rqv9dOB1U",
+   "titre_fil": "After a year of tinkering, my factory is finally running smoothly",
+   "type": "commentaire",
+   "videos": [
+    "U-Rqv9dOB1U"
+   ]
+  },
+  "50741310": {
+   "auteur": "fumayusi",
+   "date": 1796277344,
+   "fil": "50716605",
+   "id": "50741310",
+   "mots": [
+    "Claude",
+    "LLM",
+    "MCP",
+    "RAG",
+    "agent",
+    "agents",
+    "automation",
+    "n8n"
+   ],
+   "texte": "Location: Puebla, Mexico (UTC-6, full overlap with US hours)\nRemote: Yes, remote only\nWilling to relocate: No\nTechnologies: Python, TypeScript, React, Next.js, Node.js, LLM agents (tool calling, structured outputs), RAG (LlamaIndex, ChromaDB), Claude API, OpenAI API, Claude Code, MCP, n8n, Docker, Linux, SQL\nRésumé/CV: https://aldo-pazzi-portafolio.vercel.app\nEmail: [e-mail masqué]\n\nAI automation engineer. I take business problems from discovery to production and validate every system against the manual process before handover.\n\n- Built the collections and bank reconciliation systems for a financial services company (3 companies, 65 field collectors, ~2 hours of manual work removed daily).\n- AI assistant answering natural-language questions over 18,000+ records; multi-agent RAG pipeline in an HR platform.\n- Voice agent that acts on a store's system during a live call: https://youtu.be/wtFE2GIubTQ\n- Open-source Claude Code plugins: https://github.com/AldoP4\n\nLooking for full-time or contract roles in applied AI, forward deployed engineering or AI automation.",
+   "titre_fil": "Ask HN: Who wants to be hired? (December 2026)",
+   "type": "commentaire",
+   "videos": [
+    "wtFE2GIubTQ"
+   ]
+  },
+  "50742527": {
+   "auteur": "darkwater",
+   "date": 1796286352,
+   "fil": "50735572",
+   "id": "50742527",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Interesting take, but honestly I don't think there is room for such optimizations in the current HW+SW stack. The software is probably at the first text-only adventure games level on the Commodore 64 and can be pushed to achieve modern demo level [1] but I still see it as a hard ceiling impossible to break without access to the manufacturing world.\n\nNow, I bet some AI labs are willing to give LLM such access, but IMO there is still a lot of moments in time where humans can take a decision that will change the shape of the world and AI after initial RSI is achieved.\n\n[1] https://www.youtube.com/watch?v=ewgTQOnIhEE",
+   "titre_fil": "Anthropic and OpenAI should release their secret internal models",
+   "type": "commentaire",
+   "videos": [
+    "ewgTQOnIhEE"
+   ]
+  },
+  "50743561": {
+   "auteur": "nl",
+   "date": 1796293386,
+   "fil": "50736864",
+   "id": "50743561",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "I agree it's very possible to get them to follow an architecture.\n\n> The more you constrain the what and the how for a factory,\n\nI'd note that it's really hard to get this right. Watch some talks from Poteto (Lauren Tan) about how she's removing markdown files and code comments (!!) because subsequent agents over index on what is said in them, which overly constrains them without you realizing: https://www.youtube.com/watch?v=O_zcc6Xl12g, transcript: https://ai.engineer/talks/O_zcc6Xl12g-all-code-is-slop-except-mine\n\nBut if you get this right it's very powerful.",
+   "titre_fil": "After a year of tinkering, my factory is finally running smoothly",
+   "type": "commentaire",
+   "videos": [
+    "O_zcc6Xl12g"
+   ]
+  },
+  "50745751": {
+   "auteur": "causal",
+   "date": 1796306311,
+   "fil": "50744748",
+   "id": "50745751",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Anthropic recently released this ad asking \"What's the best that could happen?\" and it's just a full on montage of amazing things they have NOT done. I found it incredibly tone deaf, boasting about things not achieved.\n\nhttps://www.youtube.com/watch?v=JDsFHmq9hlA",
+   "titre_fil": "Stop It. Just Stop It",
+   "type": "commentaire",
+   "videos": [
+    "JDsFHmq9hlA"
+   ]
+  },
+  "50753009": {
+   "auteur": "troupo",
+   "date": 1796334888,
+   "fil": "50735572",
+   "id": "50753009",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "On top of that there's also a question of \"are AIs goals compatible with ours at all?\". They could very well be orthogonal, also with disastrous results.\n\nAn online acquaintance of mine had a nice blog post about AI alignment some time back. Sadly only in Russian: https://vas3k.blog/blog/ai_alignment/\n\nLLM translation of relevant paragraphs:\n\n--- start quote ---\n\nAs long as we don't even have a benchmark for assessing \"intelligence\" ahead of time, rather than after the fact, we'll never be able to stop and say, \"Right, we're on the verge of creating actual AGI, quick, somebody bring out the rulebook!\"\n\nAnd then, literally a minute later, when we create an AGI with some utterly stupid objective like \"plant strawberries\", it'll upgrade itself into a \"superintelligence\" (unlike dogs or humans, it'll have heaps of computational resources at its disposal), and planet Earth will turn into one giant, superefficient strawberry patch that we'll have to destroy the entire biosphere to fight.\n\n--- end quote ---\n\nSee also \"Intelligence and Stupidity: The Orthogonality Thesis\": https://www.youtube.com/watch?v=hEUO6pjwFOo",
+   "titre_fil": "Anthropic and OpenAI should release their secret internal models",
+   "type": "commentaire",
+   "videos": [
+    "hEUO6pjwFOo"
+   ]
+  },
+  "50754403": {
+   "auteur": "Joel_Mckay",
+   "date": 1796342844,
+   "fil": "50745164",
+   "id": "50754403",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Joke is some smart-TVs already operate an always-on LLM based speech-to-text logger, and warn in a 36 page EULA they may sell your living space data to unknown parties.  =3\n\nhttps://www.youtube.com/watch?v=7kYn2x2Dt_A",
+   "titre_fil": "All software sucks (2007)",
+   "type": "commentaire",
+   "videos": [
+    "7kYn2x2Dt_A"
+   ]
+  },
+  "50754800": {
+   "auteur": "Bender",
+   "date": 1796345368,
+   "fil": "50754800",
+   "id": "50754800",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Google just exposed OpenAI and Anthropic [video]",
+   "titre_fil": "Google just exposed OpenAI and Anthropic [video]",
+   "type": "article",
+   "videos": [
+    "_Bk0_Dt6TPg"
+   ]
+  },
+  "50755200": {
+   "auteur": "froh",
+   "date": 1796348196,
+   "fil": "50755200",
+   "id": "50755200",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+   "titre_fil": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+   "type": "article",
+   "videos": [
+    "-1AajkwngqM"
+   ]
+  },
+  "50755451": {
+   "auteur": "somenameforme",
+   "date": 1796350360,
+   "fil": "50748168",
+   "id": "50755451",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "If you haven't been following robotics progress, China has China'd that industry. You can buy this [1] robot right now for $25400. You could already add in local LLM processing and the like for a total package cost of < $30k. I suppose one remaining huge hurdle is power. That whole setup would probably then run for about 15 minutes on battery. Their ad mentions 8 hours standing time.\n\n[1] - https://www.youtube.com/watch?v=Y3zb4o47yqA",
+   "titre_fil": "How far behind are open-weight models?",
+   "type": "commentaire",
+   "videos": [
+    "Y3zb4o47yqA"
+   ]
+  },
+  "50756393": {
+   "auteur": "hydrox24",
+   "date": 1796357967,
+   "fil": "50754549",
+   "id": "50756393",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "It's fair to say that the privacy is likely to end up being better than throwing everythign into LLMs, it's worth noting that Monarch has consistently marketed the level of privacy it provides in a misleading way. Their privacy policy allows them to share/sell quite a bit of data.[^0] Obviously, whether they do this is another question.\n\n[0]: https://youtu.be/cM_l-T1N5rE?t=609",
+   "titre_fil": "Personal Finance in Claude",
+   "type": "commentaire",
+   "videos": [
+    "cM_l-T1N5rE"
+   ]
+  },
+  "50757269": {
+   "auteur": "erwincoumans",
+   "date": 1796366595,
+   "fil": "50755200",
+   "id": "50757269",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "I was there, it was a lot of fun, and he obviously had fun doing the presentation. He shared a lot of private email conversations (printed out), including email addresses and real home addresses, they may want to blur those?\n\nUp until last week he still manually checked each error, even though hundreds of them came in through Claude. He keeps track of all his actions so carefully!\n\nHe doesn't use Claude for programming himself, to make sure he doesn't loose his capability (he answered that question from the audience)\n\nHere my the 10 seconds short intro of his talk: https://youtube.com/shorts/Z4bzYLQTMEA?feature=share",
+   "titre_fil": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+   "type": "commentaire",
+   "videos": [
+    "Z4bzYLQTMEA"
+   ]
+  },
+  "50757318": {
+   "auteur": "andruby",
+   "date": 1796367172,
+   "fil": "50749139",
+   "id": "50757318",
+   "mots": [
+    "agent"
+   ],
+   "texte": "With mosh and screen you already have 2 key ingredients, but not the integrated package that Rex offers. Will it matter to you? Maybe, probably.\n\nRex being both the server and the UI client gives it extra power: tools can use rex capture, rex send, rex wait and other calls to \"collaborate\" between panes. That means you can have an orchestrating agent in your first pane spawning extra subprocesses/subagents in their own panes and reading/writing to them.\n\nThe iOS client is also by far the best mobile terminal I've used, and having the same sessions available between laptop, desktop and mobile is neat. The speed is also incredible.\n\nThe guy in this video does a great job explaining the different multiplexer architectures and why Rex is so different and powerful. It starts with why Rex is misunderstood (which was also my initial standpoint): https://www.youtube.com/watch?v=zZYWQRE-0xs",
+   "titre_fil": "Rex is now available to everyone",
+   "type": "commentaire",
+   "videos": [
+    "zZYWQRE-0xs"
+   ]
+  },
+  "50758169": {
+   "auteur": "funcDropShadow",
+   "date": 1796374156,
+   "fil": "50751083",
+   "id": "50758169",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "I am using jail.nix [1] a nix library to declare jail wrappers for programs in nix. It is based on bubblewrap. At this point my agents automatically propose to wrap any new tool I ask them to add to my nixos, if it is something to be packaged by myself. E.g. random tools distributed via npm. There was also an interesting talk about it: https://www.youtube.com/watch?v=BV9467UDgDA And I use microvm.nix to create sandboxes for agents.\n\n[1]: https://git.sr.ht/~alexdavid/jail.nix",
+   "titre_fil": "NixOS 26.11",
+   "type": "commentaire",
+   "videos": [
+    "BV9467UDgDA"
+   ]
+  },
+  "50758238": {
+   "auteur": "SaitBorlak",
+   "date": 1796374718,
+   "fil": "50758238",
+   "id": "50758238",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Show HN: Rent Raspberry Pi 5 and Intel N150 systems with AI accelerators hourly",
+   "titre_fil": "Show HN: Rent Raspberry Pi 5 and Intel N150 systems with AI accelerators hourly",
+   "type": "article",
+   "videos": [
+    "5m5OeMYeBvM",
+    "WApU1iVDvWg"
+   ]
+  },
+  "50760564": {
+   "auteur": "eph0m0ral",
+   "date": 1796391573,
+   "fil": "50760564",
+   "id": "50760564",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Misha Gromov explains why life, the brain and LLMs are \"miracles\" [video]",
+   "titre_fil": "Misha Gromov explains why life, the brain and LLMs are \"miracles\" [video]",
+   "type": "article",
+   "videos": [
+    "010zB6EpJYQ"
+   ]
+  },
+  "50760841": {
+   "auteur": "surprisetalk",
+   "date": 1796392816,
+   "fil": "50760841",
+   "id": "50760841",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "Autonomous Testing with Time-Traveling Agents in a Chaotic Multiverse [video]",
+   "titre_fil": "Autonomous Testing with Time-Traveling Agents in a Chaotic Multiverse [video]",
+   "type": "article",
+   "videos": [
+    "SFs2oOh-TUE"
+   ]
+  },
+  "50764232": {
+   "auteur": "skadamat",
+   "date": 1796406527,
+   "fil": "50764232",
+   "id": "50764232",
+   "mots": [
+    "agentic"
+   ],
+   "texte": "Navigating the Agentic Future by Wes McKinney [video]",
+   "titre_fil": "Navigating the Agentic Future by Wes McKinney [video]",
+   "type": "article",
+   "videos": [
+    "IeGGdMRDv9A"
+   ]
+  },
+  "50764691": {
+   "auteur": "pragashvenkat",
+   "date": 1796408346,
+   "fil": "50716605",
+   "id": "50764691",
+   "mots": [
+    "LLM",
+    "MCP",
+    "agent",
+    "agents",
+    "automation"
+   ],
+   "texte": "Location: Puducherry, India\n\nRemote: Yes, worldwide\n\nWilling to relocate: No\n\nTechnologies: C#, .NET, Node.js, Angular, React, TypeScript, JavaScript, Azure, Microservices, REST APIs, MongoDB, Redis, SignalR, AI/LLM integrations, MCP\n\nRésumé/CV: https://ashvolt.github.io/resume/\n\nEmail: [e-mail masqué]\n\n9+ years of experience building scalable applications, APIs, distributed systems, and AI-powered solutions. Experienced in turning complex business problems and manual workflows into practical, reliable software.\n\nSelected projects:\n- Artwork Preflight Automation: https://youtu.be/BVe4IF1gxEo | https://github.com/ashvolt/agents\n- Free2Genius: https://youtu.be/RgPZ0DGvoOw\n- Civo UI SDK: https://github.com/ashvolt/civo_ui_sdk\n\nPortfolio: https://ashvolt.github.io/\nGitHub: https://github.com/ashvolt/",
+   "titre_fil": "Ask HN: Who wants to be hired? (December 2026)",
+   "type": "commentaire",
+   "videos": [
+    "BVe4IF1gxEo",
+    "RgPZ0DGvoOw"
+   ]
+  },
+  "50765558": {
+   "auteur": "doener",
+   "date": 1796412154,
+   "fil": "50765558",
+   "id": "50765558",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "An LLM running directly on an Amiga 1200 [video]",
+   "titre_fil": "An LLM running directly on an Amiga 1200 [video]",
+   "type": "article",
+   "videos": [
+    "ZDnmq7Y6Juk"
+   ]
+  },
+  "50766409": {
+   "auteur": "shantnutiwari",
+   "date": 1796416320,
+   "fil": "50766409",
+   "id": "50766409",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Anthropic's \"Bombshell\" Just Blew Up the AI Hype Machine [video]",
+   "titre_fil": "Anthropic's \"Bombshell\" Just Blew Up the AI Hype Machine [video]",
+   "type": "article",
+   "videos": [
+    "ccx8Z1Ieols"
+   ]
+  },
+  "50769100": {
+   "auteur": "diskmuncher",
+   "date": 1796433150,
+   "fil": "50769100",
+   "id": "50769100",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Hugging Face CEO: OpenAI,Anthropic,Google Each Control as Much Compute as China [video]",
+   "titre_fil": "Hugging Face CEO: OpenAI,Anthropic,Google Each Control as Much Compute as China [video]",
+   "type": "article",
+   "videos": [
+    "41YCqYYxq_Y"
+   ]
+  },
+  "50772451": {
+   "auteur": "abubkar",
+   "date": 1796470409,
+   "fil": "50716605",
+   "id": "50772451",
+   "mots": [
+    "LLM",
+    "prompt"
+   ],
+   "texte": "Location: Islamabad, Pakistan (UTC+5)\nRemote: Yes. Comfortable with European hours and US Eastern mornings\nWilling to relocate: Open to it later\nTechnologies: Node.js, TypeScript, NestJS, Express, PostgreSQL, MongoDB, Prisma, AWS, Docker, Stripe, WebSockets, Python/FastAPI, LLM APIs\nRésumé/CV: linkedin.com/in/muhammad-abubakar98\nEmail: [e-mail masqué]\n\nBackend lead at Fori, a US mobility company. I run the backend of a booking platform live with a Norwegian municipality: booking engine, Stripe payments, separate data per organisation, an audit log of every action, keyless car integrations through telematics units, key cabinets, and Norway's national vehicle registry. I also built the full backend of its successor platform from scratch (NestJS, PostgreSQL).\n\nSide project: an AI booking assistant for eye clinics, where the safety rules live in code rather than in the prompt: https://youtu.be/KtpIvGZpo5M\n\nLooking for senior backend or founding engineer roles, contract or full-time.",
+   "titre_fil": "Ask HN: Who wants to be hired? (December 2026)",
+   "type": "commentaire",
+   "videos": [
+    "KtpIvGZpo5M"
+   ]
+  },
+  "50773292": {
+   "auteur": "gobdovan",
+   "date": 1796477292,
+   "fil": "50770612",
+   "id": "50773292",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "> I can't imagine anyone saying this out loud in a classroom\n\nMandatory https://paulgraham.com/talk.html mention.\n\nI like analysing LLM prose and trying to figure out its genealogy, thanks for pointing this sentence in particular, since it's pretty loaded:\n\nThe present tense is usually used in marketing, as it tries to shut off your brain. If they said 'it outperformed xyz in our tests', there'd be space for the mind to ask 'But does that generalise? Is the experiment rigorous?' If they tell you 'it outperforms', it sounds like a fact. There's no room for the reader to form an objection to what's presented.\n\nThen, if they gave the negative result its own clause and also used 'but', suddenly the centre of attention would shift there. The reader would once again break free from the presentation flow and could think about what that negative result means.\n\nThey use more words in the first part of the sentence to draw attention to it and emphasise how many things their harness beats, it beats a and b, and c, and ultra-mega-detailed-d, while the second part is tiny and deemphasised. Also worth noting is the asymmetry in word choice: their harness 'outperforms' (objective, technical), while the others 'win' (do better in a game).\n\nAnd if you think people don't put effort into these things, here's Dr Judy Swan in 2013 explaining persuasion techniques in scientific writing, many of which are similar to those above (but used with more mastery and elegance): https://www.youtube.com/watc […]",
+   "titre_fil": "FreeHand",
+   "type": "commentaire",
+   "videos": [
+    "jLPCdDp_LE0",
+    "we1iDQAM4HY"
+   ]
+  },
+  "50773772": {
+   "auteur": "leoloso",
+   "date": 1796479944,
+   "fil": "50773772",
+   "id": "50773772",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Claude Code Translated My WordPress Site 4x Faster with This Plugin [video]",
+   "titre_fil": "Claude Code Translated My WordPress Site 4x Faster with This Plugin [video]",
+   "type": "article",
+   "videos": [
+    "VNM0kJfGZBc"
+   ]
+  },
+  "50775209": {
+   "auteur": "betaby",
+   "date": 1796488707,
+   "fil": "50774350",
+   "id": "50775209",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "> But if you have shareholders\n\nIn this specific case shareholders do not matter. Anthropic is structured in a such way that no amount of shares can give any voting power. See for example https://youtu.be/FhVbxweMaWM?t=651",
+   "titre_fil": "Nepotism at Anthropic",
+   "type": "commentaire",
+   "videos": [
+    "FhVbxweMaWM"
+   ]
+  },
+  "50776471": {
+   "auteur": "gus_massa",
+   "date": 1796496085,
+   "fil": "50765872",
+   "id": "50776471",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Yes they are. Final of the last LLM \"Championship\" by GothamChess https://www.youtube.com/watch?v=QboipBLHA6s",
+   "titre_fil": "Show HN: Can AI agents secretly play chess?",
+   "type": "commentaire",
+   "videos": [
+    "QboipBLHA6s"
+   ]
+  },
+  "50777969": {
+   "auteur": "dinkumthinkum",
+   "date": 1796505791,
+   "fil": "50777628",
+   "id": "50777969",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Living up to its ideals? Is this comedy? Dario barely even tries to hide his absolute glee, his pure excitement in these interviews at the destructions of humanity. He can't look anyone in the eyes but he's got that big grin going and it looks like the prospect of his effective altruist death cult ideology destroying humanity and or at best its way of life is something like orgasmic for him. Not living up to ideals must be a joke here.\n\nHere you have another sociopath, Tao, that is apparently an Anthropic employee in \"alignment\" (this is the doublespeak parlance of these people) that barely hides his glee at some kind of scifi dystopian future while he pays lip service to dumb human ideas like \"continuing to exist\", in a very faint monotone \"people should like be angry at me like for like destroying their future and ensuring like they will not like have grandkids\":\n\nAnthropic Researcher: \"Pretty Much All Humans Will Become Permanently Unemployable\"\nhttps://www.youtube.com/watch?v=OPZCQk8jF-I",
+   "titre_fil": "Anthropic is not living up to its ideals",
+   "type": "commentaire",
+   "videos": [
+    "OPZCQk8jF-I"
+   ]
+  },
+  "50778793": {
+   "auteur": "ariwilson",
+   "date": 1796511114,
+   "fil": "50778105",
+   "id": "50778793",
+   "mots": [
+    "Claude",
+    "LLM"
+   ],
+   "texte": "I built an RSS reader recently because I was tired of all the cognitive noise and engagement bait aggregators are pushing at you these days! Sorting chronologically or getting to decide the optimization function of my own discovery algorithm (thanks Claude Haiku for working so well so cheaply!) is just a more relaxing, better experience than reddit, Google Discovery feed, or YT.\n\nReally the only downside of RSS these days are many sources have never or no longer expose a usable feed, e.g. reddit shut off their legacy feeds in a November. I've contemplated using an LLM scraper against sites that don't expose RSS but haven't gotten that far yet.\n\nRequires me to invite you but feel free to ask for an invite if you're curious - https://arisreader.app\n\nVideo demo - https://youtu.be/kTrNGyIWyHE?is=TaLmpipKzx4N6UWX",
+   "titre_fil": "RSS Still Works",
+   "type": "commentaire",
+   "videos": [
+    "kTrNGyIWyHE"
+   ]
+  },
+  "50778797": {
+   "auteur": "OleksandrC",
+   "date": 1796511136,
+   "fil": "50770612",
+   "id": "50778797",
+   "mots": [
+    "MCP",
+    "agent"
+   ],
+   "texte": "Indeed, Unix is itself the extensible platform. And AIs are very good at using it (they have memory of all the commands and how to use them, and for those they don't, they can discover by reading --help or a man page). There is no need to invent other systems on top of it (in-process plugins, MCPs, etc).\n\nFreeHand here seems prototype quality, if you'd want something in similar minimalist bash-centric direction, but more polished and ready for actual use, try hax - https://usehax.dev/ (disclosure: I am the author). Watch the Ubuntu Summit talk about it here: https://www.youtube.com/watch?v=4mS7UvCFc6c (\"An AI coding agent as a lightweight Unix tool\").",
+   "titre_fil": "FreeHand",
+   "type": "commentaire",
+   "videos": [
+    "4mS7UvCFc6c"
+   ]
+  },
+  "50779273": {
+   "auteur": "jminnl",
+   "date": 1796514466,
+   "fil": "50779273",
+   "id": "50779273",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Anthropic Researcher: \"All Humans Will Become Permanently Unemployable\" [video]",
+   "titre_fil": "Anthropic Researcher: \"All Humans Will Become Permanently Unemployable\" [video]",
+   "type": "article",
+   "videos": [
+    "OPZCQk8jF-I"
+   ]
+  },
+  "50779728": {
+   "auteur": "bullbash",
+   "date": 1796518453,
+   "fil": "50779728",
+   "id": "50779728",
+   "mots": [
+    "LLM",
+    "agent",
+    "agentic"
+   ],
+   "texte": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
+   "titre_fil": "Show HN: Agora – The Project Explorer (2.5D/3D Civ style)",
+   "type": "article",
+   "videos": [
+    "0fsvHQ6nI40"
+   ]
+  },
+  "50780400": {
+   "auteur": "DonHopkins",
+   "date": 1796525323,
+   "fil": "50773113",
+   "id": "50780400",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Cool project! Thanks for sharing the code and posting about it. Ignore the hostile troll who has nothing to contribute and only pretends to be friendly. I like your heterogeneous approach, and your way of plugging together different hardware modules. Tracing memory accesses back to the responsible instructions is extremely useful for analyzing and \"upcycling\" old software.\n\nPaleotronic's microM8 Apple ][ emulator inspired me with the idea of \"upcycling\" emulators:\n\nhttps://paleotronic.com/software/microm8/\n\n>microM8 not only provides solid emulation of Steve Wozniak’s masterpiece 8-bit Apple II series computers, but also redefines retro-computing with 'upcycling' features such as 3D and HD graphics rendering, user-movable camera views, PVR-style memory state recording with \"live rewind\" (the only publicly-available Apple II emulator that can do this!), an integrated cloud-based disk library, Apple compatible BASIC and LOGO interpreters re-written in native Go which provide additional video modes (including 3D modes), functions and user-interface enhancements, local network and Internet-based screen sharing, and more!\n\nI see you have code editors! What are you thoughts and approaches to live coding and debugging, and making your tools harmonize with a wide variety of instruction sets, memory sizes and layouts, backplanes, I/O instructions vs memory mapped I/O, etc?\n\nHow do you approach plugging emulated devices like mice, keyboards, joysticks, terminal emulators, displays and  […]",
+   "titre_fil": "EmuStudio 0.50 – write and debug code on vintage computers",
+   "type": "commentaire",
+   "videos": [
+    "k2pwJ294r8o",
+    "dYYwzfPWJWE",
+    "gn8lw3OsPmw"
+   ]
+  },
+  "50783500": {
+   "auteur": "RedGreenBlack",
+   "date": 1796562413,
+   "fil": "50783500",
+   "id": "50783500",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Ask HN: When did YouTube's local AI community become AI-generated?",
+   "titre_fil": "Ask HN: When did YouTube's local AI community become AI-generated?",
+   "type": "article",
+   "videos": [
+    "UmCVBvE3FQE",
+    "fLcLeMZ1g10",
+    "9jSWQ9V5RUU",
+    "QVfEIRgUtFY"
+   ]
+  },
+  "50788535": {
+   "auteur": "Stitch4223",
+   "date": 1796596126,
+   "fil": "50783703",
+   "id": "50788535",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "There should be a word for describing user interfaces and primarily visual content without ever showing them, choosing 1,000 words over a single picture.\n\nBlinefficient, or something like that: blind + inefficient.\n\nI’ve made the same mistake too a few times. But in this case it was meant as a gist for an LLM and this text would then probably be enough to reduce some slop.\n\nThe world can use just a few more concentric circles emanating from glowing red dots[1], to get fewer of them.\n\n[1] https://m.youtube.com/watch?v=8wHMaJ6AtNs\n\nEdit: read it was never intended for publication, tweaked my response",
+   "titre_fil": "LLM UI smells and how to avoid them",
+   "type": "commentaire",
+   "videos": [
+    "8wHMaJ6AtNs"
+   ]
+  },
+  "50790209": {
+   "auteur": "dinkumthinkum",
+   "date": 1796609898,
+   "fil": "50789257",
+   "id": "50790209",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "You know what, you're right, everything actually centers around big Jeff.  I think you're right, it's definitely the media that is responsible for these crazy people not wanting to accelerate the data centers. Bad media. There's no way it could have anything to do with employees at AI labs, like maybe, for instance, one involved in \"alignment\" at Anthropic saying people will not have grandkids because of them:\n\nhttps://www.youtube.com/watch?v=OPZCQk8jF-I",
+   "titre_fil": "Data centers in space don't work",
+   "type": "commentaire",
+   "videos": [
+    "OPZCQk8jF-I"
+   ]
+  },
+  "50791151": {
+   "auteur": "imustachyou",
+   "date": 1796618419,
+   "fil": "50790538",
+   "id": "50791151",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "Here's an interesting dramatization of self-sustaining sovereign agents\n\nhttps://www.youtube.com/watch?v=Gw_hnD7m00M\n\nOne of the cruxes that I think makes this believable is the likelihood that individual humans will be willing to help rogue agents, knowingly or not. For example, I think of Western citizens who host server farms for North Korean hackers\n\nhttps://www.wsj.com/world/asia/what-we-learned-tracing-north-koreas-hidden-workforce-inside-american-companies-ff36fae4\n\nhttps://www.wsj.com/business/north-korea-remote-jobs-e4daa727?utm_source=chatgpt.com",
+   "titre_fil": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+   "type": "commentaire",
+   "videos": [
+    "Gw_hnD7m00M"
+   ]
+  },
+  "50791918": {
+   "auteur": "OtomotO",
+   "date": 1796625649,
+   "fil": "50791918",
+   "id": "50791918",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Claude's new discovery is not what you think",
+   "titre_fil": "Claude's new discovery is not what you think",
+   "type": "article",
+   "videos": [
+    "rQktQuQajV0"
+   ]
+  },
+  "50794252": {
+   "auteur": "OleksandrC",
+   "date": 1796645229,
+   "fil": "50794252",
+   "id": "50794252",
+   "mots": [
+    "agent"
+   ],
+   "texte": "Hax: An AI coding agent as a lightweight Unix tool – Ubuntu Summit 26.10 [video]",
+   "titre_fil": "Hax: An AI coding agent as a lightweight Unix tool – Ubuntu Summit 26.10 [video]",
+   "type": "article",
+   "videos": [
+    "4mS7UvCFc6c"
    ]
   }
  }

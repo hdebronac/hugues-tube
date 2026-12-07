@@ -1,28 +1,28 @@
 {
  "curseurs": {
   "algotrading|comments": {
-   "plus_ancien": 1782243731,
-   "plus_recent": 1796045509
+   "plus_ancien": 1781783013,
+   "plus_recent": 1796646619
   },
   "algotrading|posts": {
-   "plus_ancien": 1651805127,
-   "plus_recent": 1796048909
+   "plus_ancien": 1650500603,
+   "plus_recent": 1796655044
   },
   "quantfinance|comments": {
-   "plus_ancien": 1789950048,
-   "plus_recent": 1796053430
+   "plus_ancien": 1789100696,
+   "plus_recent": 1796652623
   },
   "quantfinance|posts": {
-   "plus_ancien": 1769398461,
-   "plus_recent": 1796052909
+   "plus_ancien": 1762999277,
+   "plus_recent": 1796659851
   },
   "quant|comments": {
-   "plus_ancien": 1786279644,
-   "plus_recent": 1796044254
+   "plus_ancien": 1785090347,
+   "plus_recent": 1796651878
   },
   "quant|posts": {
-   "plus_ancien": 1697214431,
-   "plus_recent": 1796044254
+   "plus_ancien": 1687170817,
+   "plus_recent": 1796651597
   }
  },
  "elements": {
@@ -1114,6 +1114,22 @@
     "zm0QVutAkYg"
    ]
   },
+  "reddit:14enpuz": {
+   "auteur": "reddit:fabi9911",
+   "communaute": "r/quant",
+   "date": 1687296258,
+   "fil": "reddit:14enpuz",
+   "id": "reddit:14enpuz",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/d3p6ebGd9CE",
+   "titre_fil": "The Future of Cryptocurrency: How It Can Change the World",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/14enpuz/",
+   "videos": [
+    "d3p6ebGd9CE"
+   ]
+  },
   "reddit:14gsx18": {
    "auteur": "reddit:Equivalent-School757",
    "communaute": "r/algotrading",
@@ -1194,6 +1210,38 @@
     "SZA5EyYQH5I"
    ]
   },
+  "reddit:14nw2kr": {
+   "auteur": "reddit:Necessary-Current-57",
+   "communaute": "r/quant",
+   "date": 1688220587,
+   "fil": "reddit:14nw2kr",
+   "id": "reddit:14nw2kr",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/SgLkwAksIaY",
+   "titre_fil": "The Secrets to Warren Buffett's Success: A Deep Dive into His Portfolio",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/14nw2kr/",
+   "videos": [
+    "SgLkwAksIaY"
+   ]
+  },
+  "reddit:14q9hq4": {
+   "auteur": "reddit:4g70",
+   "communaute": "r/quant",
+   "date": 1688460173,
+   "fil": "reddit:14q9hq4",
+   "id": "reddit:14q9hq4",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/14q9hq4/citadels_market_making/\nHi all,\n\nTheses screenshots are from an old documentary that shows Citadel market making activities in action.\n\n[https://www.youtube.com/watch?v=2u007Msq1qo&ab\\_channel=CNN](https://www.youtube.com/watch?v=2u007Msq1qo&ab_channel=CNN)\n\n&#x200B;\n\nAny idea what these screenshots represents? They seem to come back quite a lot.\n\n&#x200B;\n\nhttps://preview.redd.it/2dpmypivuw9b1.png?width=1277&format=png&auto=webp&s=3364d4ad8e9a03d77e21b246fa8848f83bde62dc\n\nhttps://preview.redd.it/a8d6xtivuw9b1.png?width=1757&format=png&auto=webp&s=8dd1daee897b39870d806097ce8d3ae310a60fe4\n\nhttps://preview.redd.it/8fiwlxivuw9b1.png?width=1871&format=png&auto=webp&s=d426edfd3852e2cef388475e77df7e2c2b361ff3",
+   "titre_fil": "Citadel's Market Making",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/14q9hq4/",
+   "videos": [
+    "2u007Msq1qo"
+   ]
+  },
   "reddit:14qqidp": {
    "auteur": "reddit:Hopeful-Fun2963",
    "communaute": "r/algotrading",
@@ -1208,6 +1256,54 @@
    "url": "https://www.reddit.com/r/algotrading/comments/14qqidp/",
    "videos": [
     "efUK_I1wLEk"
+   ]
+  },
+  "reddit:14r6x62": {
+   "auteur": "reddit:raayush871",
+   "communaute": "r/quant",
+   "date": 1688553319,
+   "fil": "reddit:14r6x62",
+   "id": "reddit:14r6x62",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/14r6x62/ive_created_an_opensource_algorithmic_trading/\nI wanted to share a new algo trading product that we've developed - [AlphaLab](https://quanturf-products.gitbook.io/alphalab/). While there are some excellent trading packages available like QuantConnect and amazing packages such as Vectorbt, we decided to create our own solution that offers unique advantages. Let's delve into the key features that set:\n\n1. Few simple steps to strategy creation and deployment: The strategy development process is too time-consuming. With AlphaLab you can create and deploy your trading strategies in just a few simple steps. Both experienced traders and beginners can easily define their logic and get their strategies up and running quickly.\n2. One-Step Deployment on Premise/Own Cloud: AlphaLab offers a seamless one-step deployment process, allowing you to choose between running your strategies on-premise or in your own cloud environment.\n3. Easily Downloadable Boilerplate Algo-Trading Strategy Code: Coding a trading strategy from scratch can be challenging. That's why we provide an extensive library of easily downloadable boilerplate code to give you a head start in strategy development and customize them to match your trading preferences.\n4. Get Ready-to-Use Data for 10,000+ Instruments: Getting data for backtesting is one of the most challenging tasks in algo-trading. With AlphaLab, you'll have access to ready-to-use data for over 10,000 instruments  […]",
+   "titre_fil": "I've created an open-source Algorithmic Trading Solution to create and deploy trading strategies with ready-to-use data and sample code.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/14r6x62/",
+   "videos": [
+    "pfpwRouAuVg"
+   ]
+  },
+  "reddit:14rjj1x": {
+   "auteur": "reddit:AdTrick8608",
+   "communaute": "r/quant",
+   "date": 1688582706,
+   "fil": "reddit:14rjj1x",
+   "id": "reddit:14rjj1x",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/CNUWlDEK5B8?feature=share",
+   "titre_fil": "Found a Worldquant short and seems like video is coming soon",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/14rjj1x/",
+   "videos": [
+    "CNUWlDEK5B8"
+   ]
+  },
+  "reddit:14rjkci": {
+   "auteur": "reddit:AdTrick8608",
+   "communaute": "r/quant",
+   "date": 1688582778,
+   "fil": "reddit:14rjkci",
+   "id": "reddit:14rjkci",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/CNUWlDEK5B8?feature=share",
+   "titre_fil": "Found a WorldQuant video, video seems to be coming soon",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/14rjkci/",
+   "videos": [
+    "CNUWlDEK5B8"
    ]
   },
   "reddit:14vvzhn": {
@@ -1240,6 +1336,22 @@
    "url": "https://www.reddit.com/r/algotrading/comments/15167rs/",
    "videos": [
     "xADfU2jxobQ"
+   ]
+  },
+  "reddit:151bco9": {
+   "auteur": "reddit:0101100010",
+   "communaute": "r/quant",
+   "date": 1689526842,
+   "fil": "reddit:151bco9",
+   "id": "reddit:151bco9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/151bco9/a_cool_video_about_hft_that_i_found_on_yt/\n[High-frequency trading - YouTube](https://youtu.be/z4nCTdQlH8w)\n\nThis video explains what high frequency trading is, how it affects the financial markets, what negative impact it has and how to regulate it.\n\nIf you are interested, there is a drama film called *The Hummingbird Project* that follows 2 cousins who build a high-speed fiber-optic cable line spanning the United States to gain a millisecond advantage in high-frequency stock trading.",
+   "titre_fil": "A cool video about HFT that I found on YT",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/151bco9/",
+   "videos": [
+    "z4nCTdQlH8w"
    ]
   },
   "reddit:153pec0": {
@@ -1354,6 +1466,22 @@
     "DiM7F32PdZE"
    ]
   },
+  "reddit:161bziu": {
+   "auteur": "reddit:0101100010",
+   "communaute": "r/quant",
+   "date": 1692999364,
+   "fil": "reddit:161bziu",
+   "id": "reddit:161bziu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/161bziu/iron_ore_production_from_shipping_channel_radio/\nThe guy in the video gives an example of datasets that measure the production of iron ore from companies like BHP and Rio Tinto based on the number of radio waves sent from port locations, thus predicting company performance.  \n\n[Quandl's Tammer Kamel Finds Secret Data Sets And Sells Them To Hedge Funds | CNBC - YouTube](https://www.youtube.com/watch?v=oUHLO4XmkkM)\n\nDo quantitative firms have dedicated teams to harvest their own alternative data? Also, the video mentions some cool datasets, whats the most unique alternative data source you've come across?",
+   "titre_fil": "Iron ore production from shipping channel radio waves",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/161bziu/",
+   "videos": [
+    "oUHLO4XmkkM"
+   ]
+  },
   "reddit:162q53e": {
    "auteur": "reddit:squadus",
    "communaute": "r/algotrading",
@@ -1384,6 +1512,22 @@
    "url": "https://www.reddit.com/r/algotrading/comments/164l75j/",
    "videos": [
     "FGIJaiGCzWw"
+   ]
+  },
+  "reddit:16518in": {
+   "auteur": "reddit:MostSquirrel3493",
+   "communaute": "r/quant",
+   "date": 1693359717,
+   "fil": "reddit:16518in",
+   "id": "reddit:16518in",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/16518in/black_scholes_video/\nHey recently learned Black-Scholes and made a video about it inspired by 3b1b #some.Its kind of long but would be grateful for any feedback or mistakes I made as not an expert at all.\n\n[https://www.youtube.com/watch?v=WL1K2DkKwfw](https://www.youtube.com/watch?v=WL1K2DkKwfw)",
+   "titre_fil": "Black Scholes Video",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/16518in/",
+   "videos": [
+    "WL1K2DkKwfw"
    ]
   },
   "reddit:165aa1a": {
@@ -1512,6 +1656,22 @@
    "url": "https://www.reddit.com/r/algotrading/comments/16ou0fs/",
    "videos": [
     "lW-jE_VSIgo"
+   ]
+  },
+  "reddit:16rsehr": {
+   "auteur": "reddit:YouHoneyDev",
+   "communaute": "r/quant",
+   "date": 1695649175,
+   "fil": "reddit:16rsehr",
+   "id": "reddit:16rsehr",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/JaslxUgfeuA\nI used to use R back in university and at my first job and recently read/learnt about modern portfolio theory so decided to refresh my memory by creating this tutorial for anyone interested in the topic or getting started with R.\n\nAny feedback or future tutorial ideas are welcome!",
+   "titre_fil": "Optimize A Portfolio with R",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/16rsehr/",
+   "videos": [
+    "JaslxUgfeuA"
    ]
   },
   "reddit:16t5v4k": {
@@ -2617,6 +2777,22 @@
    "url": "https://www.reddit.com/r/algotrading/comments/1y6uhiq/_/19ta1dmtee742/",
    "videos": [
     "GfI6bm7fozY"
+   ]
+  },
+  "reddit:19tf3br3vv681": {
+   "auteur": "reddit:Cheap_Scientist6984",
+   "communaute": "r/quant",
+   "date": 1796046171,
+   "fil": "reddit:1y832ua",
+   "id": "reddit:19tf3br3vv681",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/3-hkuSDQlEY?is=uKeYJjDaBhaOSY3b\n\nAdding this skit which kind of pokes fun at the racism.  Comedy ca. Get at it better than I can at discussing it.",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/quant/comments/1y832ua/_/19tf3br3vv681/",
+   "videos": [
+    "3-hkuSDQlEY"
    ]
   },
   "reddit:1acmm9u": {
@@ -6190,6 +6366,38 @@
     "YNjcPAsTV2U"
    ]
   },
+  "reddit:1ozydb3": {
+   "auteur": "reddit:Such_Aioli8632",
+   "communaute": "r/quantfinance",
+   "date": 1763428213,
+   "fil": "reddit:1ozydb3",
+   "id": "reddit:1ozydb3",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/XvPUkJUWlKk?si=CtZUiYidlswVXNr7\nHi All,\n\nIf you’d like to demonstrate analytical/trading experience to help you land a quant role I would strongly recommend looking into arbitrage sports betting. \n\nI’ve personally made more than $20,000 with this strategy and recently made a video explaining how it all works, common challenges, and methods to overcome these challenges.\n\nFeel free to ping me if you have any questions.",
+   "titre_fil": "Boost Your Resume With Arbitrage Sports Betting",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1ozydb3/",
+   "videos": [
+    "XvPUkJUWlKk"
+   ]
+  },
+  "reddit:1p4llyu": {
+   "auteur": "reddit:fridary",
+   "communaute": "r/quantfinance",
+   "date": 1763901144,
+   "fil": "reddit:1p4llyu",
+   "id": "reddit:1p4llyu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://i.redd.it/ejgpg6qo303g1.png\nHey everyone\n\nI just finished backtesting a strategy that uses ADX DMI and OBV together to see how well it can filter real trends. ADX measures the strength of the move. DMI shows which side controls momentum. OBV confirms if volume is actually supporting the price direction. The strategy enters only when all three line up and exits when momentum or volume weakens.\n\nHere is the video  \n[https://www.youtube.com/watch?v=f30GA8PJFjk](https://www.youtube.com/watch?v=f30GA8PJFjk)\n\nI tested it on crypto across multiple timeframes and the results were not the same everywhere. Here are the most interesting numbers from the tests. Initial balance: 10k$.\n\n* On the daily timeframe crypto lost -1321$ with 164 trades and a win rate of 21 percent.\n* On the four hour timeframe it lost -704$ across more than 1300 trades.\n* On the one hour timeframe the loss was -1531$ with more than 3700 trades.\n* On the thirty minute timeframe the loss was -1351$ across almost 6000 trades.\n* The only positive result came from the fifteen minute timeframe with a profit of +930$ and a strong Sharpe value of 9.33.\n\nThe pattern is clear. The strategy struggled when trends were weak or choppy. Lower timeframes like one hour and thirty minutes had too much noise for ADX and DMI to stay consistent. The fifteen minute timeframe had the cleanest behavior and OBV helped filter out a lot of false moves there. Higher timeframes had cleaner trends but trade frequency was too low and l […]",
+   "titre_fil": "I Tested ADX + DMI + OBV on Crypto, Stocks, Forex, Futures: Here Are Results",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1p4llyu/",
+   "videos": [
+    "f30GA8PJFjk"
+   ]
+  },
   "reddit:1p86vub": {
    "auteur": "reddit:alice_bob",
    "communaute": "r/algotrading",
@@ -6204,6 +6412,54 @@
    "url": "https://www.reddit.com/r/algotrading/comments/1p86vub/",
    "videos": [
     "y9dGtHLEBp8"
+   ]
+  },
+  "reddit:1p8wm2g": {
+   "auteur": "reddit:fridary",
+   "communaute": "r/quantfinance",
+   "date": 1764341204,
+   "fil": "reddit:1p8wm2g",
+   "id": "reddit:1p8wm2g",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://i.redd.it/zgb4utg6g04g1.png\nHey everyone!\n\nI just finished backtesting a Supertrend based strategy that also uses DEMA and Fibonacci Bollinger Bands. The goal was to see how well this combination can capture trends across different markets and timeframes. Supertrend gives the direction flips, DEMA helps confirm structure, and the FBB bands give volatility based exits. The system enters after a flip when price agrees with DEMA and closes when the trend weakens or price stretches too far.\n\n👉 Here is the video [https://youtu.be/qf2moN0UhlI](https://youtu.be/qf2moN0UhlI)\n\n**The strategy enters long when Supertrend flips to bullish and price is above DEMA. Short entries happen when Supertrend flips to bearish and price moves below DEMA.**\n\nThe initial balance for every test was 10k$. I tested crypto US stocks CME futures and major forex pairs. Here is a summary of the best and worst results for each market.\n\nCrypto\n\n* Best result was on the 4h timeframe with a profit of +1,808$ and 4035 trades.\n* Worst result was on the three 1m timeframe with a loss of -9,271$ and almost 119k trades.\n\nUS Stocks\n\n* Best result was on the daily timeframe 1d with a gain of +263$ and 355 trades.\n* Worst result was on the 15m timeframe with a loss of -1,457$ and more than 7k trades.\n\nCME Futures\n\n* Best result was on the 1d chart with a gain of +309$.\n* Worst result was on the 15m timeframe with a loss of -545$.\n\nForex\n\n* Best result was on the 1d timeframe with a gain of +629$.\n* Worst result […]",
+   "titre_fil": "The Truth About Supertrend After 10 Million Candles Tested: All Markets Tested",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1p8wm2g/",
+   "videos": [
+    "qf2moN0UhlI"
+   ]
+  },
+  "reddit:1p9349c": {
+   "auteur": "reddit:Ghostdean",
+   "communaute": "r/quantfinance",
+   "date": 1764356599,
+   "fil": "reddit:1p9349c",
+   "id": "reddit:1p9349c",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1p9349c/regression_analysis_of_the_vix_vxx_etf_and_the_sp/\nThe following short video contains a regression analysis of the VIX (VXX) and S&P 500 (SPY).  It also compares two months of non-equity ETFs correlations with SPY and a full year.  The data ranges are 11/21/24 to 11/21/25 and 9/22/25 to 11/21/25:  [https://www.youtube.com/watch?v=0RUCHf5o1\\_Q](https://www.youtube.com/watch?v=0RUCHf5o1_Q)",
+   "titre_fil": "Regression analysis of the VIX (VXX ETF) and the S&P 500 (SPY)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1p9349c/",
+   "videos": [
+    "0RUCHf5o1_Q"
+   ]
+  },
+  "reddit:1p9ry69": {
+   "auteur": "reddit:Ghostdean",
+   "communaute": "r/quantfinance",
+   "date": 1764430846,
+   "fil": "reddit:1p9ry69",
+   "id": "reddit:1p9ry69",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1p9ry69/multiple_regression_formula_for_predicting_the_sp/\nThe following short video contains the multiple regression formula for predicting the S&P 500, as measured by the SPY exchange traded fund (ETF) using non-equity ETFs.  The data set is from 9/29/25 through 11/28/25:  [https://www.youtube.com/watch?v=Nk9XI4tvUU8](https://www.youtube.com/watch?v=Nk9XI4tvUU8)",
+   "titre_fil": "Multiple Regression Formula for Predicting the S&P 500 (SPY) from 9/29/25 through 11/28/25",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1p9ry69/",
+   "videos": [
+    "Nk9XI4tvUU8"
    ]
   },
   "reddit:1p9za85": {
@@ -6222,6 +6478,38 @@
     "9CuC1ljBhWM"
    ]
   },
+  "reddit:1palyrw": {
+   "auteur": "reddit:Ghostdean",
+   "communaute": "r/quantfinance",
+   "date": 1764518933,
+   "fil": "reddit:1palyrw",
+   "id": "reddit:1palyrw",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1palyrw/which_major_currency_has_the_strongest/\nThe following [video](https://www.youtube.com/watch?v=2t3z2WJaQg4) contains the correlations of various exchange traded funds (ETFs) that track currencies and their relationships with Bitcoin, as measured by the IBIT ETF.",
+   "titre_fil": "Which major currency has the strongest correlation with Bitcoin?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1palyrw/",
+   "videos": [
+    "2t3z2WJaQg4"
+   ]
+  },
+  "reddit:1pd0wgl": {
+   "auteur": "reddit:Wonderful-Hotel4054",
+   "communaute": "r/quantfinance",
+   "date": 1764758432,
+   "fil": "reddit:1pd0wgl",
+   "id": "reddit:1pd0wgl",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1pd0wgl/feedback_wanted_visual_math_explainer_on_the_2008/\nHey everyone,\n\n \n\nI’m fairly new to this community and also pretty new to posting my own stuff on Reddit, so I hope this is okay – if not, I’m happy to delete the post.\n\nI’ve been working on a YouTube channel where I try to explain quantitative finance concepts with **visual stickman  / Manim-style animations** (think 3Blue1Brown but focused on finance).\n\n \n\nMy latest video is about **how the crash of 2008 really worked**, with a focus on correlation, CDO and tranche risk. I’d really love **honest feedback**, especially on:\n\n* Is the **math explanation** clear enough (given the target audience: quant/finance-interested people, not complete beginners)?\n* Do the **visuals** actually help the intuition, or are they distracting / too slow / too fast?\n* Anything you feel is **wrong, misleading, or oversimplified** from a quant/credit perspective.\n\n Here’s the video:\n\n[https://www.youtube.com/watch?v=j6ui0O\\_e6Qs](https://www.youtube.com/watch?v=j6ui0O_e6Qs)\n\n \n\nI’m not trying to farm views here – what I really want is to improve the way I explain these topics, so that future videos on correlation, Monte Carlo, options, etc. are more useful for people in this field.\n\nIf posts like this aren’t welcome here, please let me know and I’ll remove it.\n\nOtherwise, any critique (even harsh) is very much appreciated.\n\n Thanks a lot in advance!",
+   "titre_fil": "Feedback wanted: visual math explainer on the 2008 CDO collapse",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1pd0wgl/",
+   "videos": [
+    "j6ui0O_e6Qs"
+   ]
+  },
   "reddit:1pe19lu": {
    "auteur": "reddit:shock_and_awful",
    "communaute": "r/algotrading",
@@ -6236,6 +6524,71 @@
    "url": "https://www.reddit.com/r/algotrading/comments/1pe19lu/",
    "videos": [
     "fbPfoH_Iiug"
+   ]
+  },
+  "reddit:1petpzv": {
+   "auteur": "reddit:fridary",
+   "communaute": "r/quantfinance",
+   "date": 1764937404,
+   "fil": "reddit:1petpzv",
+   "id": "reddit:1petpzv",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://i.redd.it/nx2uhtvwod5g1.png\nHey everyone,\n\nI just finished a full backtest on the London Session Breakout Strategy that the big YouTube creator Jooviers Gems promotes to his 765k subscribers. His video has over 140k views which is basically an entire city of people watching the same setup that promises easy profit using a simple breakout of the London high or low.\n\n👉 Here is his original video\n\n[https://www.youtube.com/watch?v=cxhIEtGNHhk](https://www.youtube.com/watch?v=cxhIEtGNHhk)\n\n👉 And here is my full test with real data\n\n[https://www.youtube.com/watch?v=K18iaIlkA\\_w](https://www.youtube.com/watch?v=K18iaIlkA_w)\n\n🔥 **I put table results image in comments below.**\n\nSo I wrote the strategy exactly the way he describes it. Same rules. Same timings. Same entry conditions. I tested it across:\n\n\\- crypto (binance futures top 100 assets)\n\n\\- US stocks (most liquid top 100 stocks)\n\n\\- CME futures (\\~30 assets)\n\n\\- forex (\\~50 assets)\n\nI also ran it through ALL timeframes: 1m, 3m, 5m, 15m, 30m, 1h, 2h, 4h, 1d\n\n**The results were nothing close to what he suggests**. Every market and every timeframe produced losses. No hidden edge. No secret session strength. Just a typical breakout trap that fails once you add slippage and real execution behavior. It is crazy how many new traders believe these videos because they look simple and clean on a screenshot.\n\nI am planning a whole series about testing hype strategies and seeing which ones can actually pass a prop firm style evalu […]",
+   "titre_fil": "How YouTube hype traders lie to you (Jooviers Gems benchmark)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1petpzv/",
+   "videos": [
+    "cxhIEtGNHhk",
+    "K18iaIlkA_w"
+   ]
+  },
+  "reddit:1pf7v3g": {
+   "auteur": "reddit:Own_Responsibility84",
+   "communaute": "r/quantfinance",
+   "date": 1764971622,
+   "fil": "reddit:1pf7v3g",
+   "id": "reddit:1pf7v3g",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/ylXNSkn2gy8?si=-ucVcngvNhoEXswF\nA crash course on the quantitative revolution in finance, tracing the industry’s transformation from a traditional, math-averse system into a complex derivatives market during the 1970s and 1980s.",
+   "titre_fil": "Gamblers and Modern Finance",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1pf7v3g/",
+   "videos": [
+    "ylXNSkn2gy8"
+   ]
+  },
+  "reddit:1pgwdtm": {
+   "auteur": "reddit:Wonderful-Hotel4054",
+   "communaute": "r/quantfinance",
+   "date": 1765148507,
+   "fil": "reddit:1pgwdtm",
+   "id": "reddit:1pgwdtm",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1pgwdtm/first_episode_of_my_visual_mathforfinance_series/\nHey everyone,\n\nyesterday I posted here about a YouTube project: visual explanations of financial math topics, in a 3Blue1Brown-inspired style using Manim.\n\nI’ve now finished and uploaded the **first episode** in the planned “stochastics for finance” playlist, and I’d really like to get some honest feedback from people who care about math and/or finance.\n\nThis first video is about **random variables in finance**.\n\nVery basic in terms of definitions, but I tried to make the motivation and visuals as clear as possible:\n\n* starting from dice and coin flips\n* moving to credit defaults (0/1 variables)\n* and then to daily portfolio returns as a more realistic continuous example\n* plus the distinction between **discrete vs. continuous** random variables and why that matters for modeling risk\n\nHere is the video: [https://youtu.be/Yv2GQdfq3cg](https://youtu.be/Yv2GQdfq3cg)\n\nMy goals with the series are still the same:\n\n* short, focused episodes (roughly 8–12 minutes)\n* strong visual intuition, minimal on-screen text\n* enough rigor to be genuinely useful for future quant / risk work\n* but still accessible to a motivated beginner with some calculus background\n\nIf you do check it out, I’d especially appreciate feedback on things like:\n\n* Is the **pacing** too fast, too slow, or okay?\n* Are the **animations** actually helpful, or do they feel like decoration?\n* Is the **level of math**  […]",
+   "titre_fil": "First episode of my visual math-for-finance series is live – would love feedback",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1pgwdtm/",
+   "videos": [
+    "Yv2GQdfq3cg"
+   ]
+  },
+  "reddit:1pj21kb": {
+   "auteur": "reddit:Wonderful-Hotel4054",
+   "communaute": "r/quantfinance",
+   "date": 1765371834,
+   "fil": "reddit:1pj21kb",
+   "id": "reddit:1pj21kb",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1pj21kb/looking_for_ideas_for_my_2nd_video_on_expected/\nHey everyone,\n\nI recently uploaded the first episode of a new YouTube series where I explain financial maths and quantitative finance using visual Manim animations, in a style similar to 3Blue1Brown.\n\nIn the first video, I introduce the idea of **random variables** from a finance perspective – starting with a die and then moving to portfolio returns and default indicators. If you want to get a feel for the style, here is the video:\n\n\n\n👉 [https://youtu.be/Yv2GQdfq3cg](https://youtu.be/Yv2GQdfq3cg)\n\n\n\nNow I am planning the **second video**, which will be all about **expected value / expected return**.\n\nI would love to hear your ideas on:\n\n* What are the most **useful intuitions** for expected value in a *finance* context?\n* Any **simple but powerful examples** you would like to see animated? (e.g. credit defaults, asymmetric payoff profiles, option-like situations, risk–return trade-offs, etc.)\n* Common **misconceptions or pitfalls** around expected value that would be worth addressing?\n* Any **visual metaphors** you like (centre of mass, long-run average, etc.) that work well when teaching this topic?\n\n\n\nThe target audience is:\n\n* finance students and early-career quants,\n* people who understand basic algebra but are new to probability for finance.\n\n\n\nIf you have favourite examples, problems, or ways you wish this had been explained to you when you first learned it, I would r […]",
+   "titre_fil": "Looking for ideas for my 2nd video on expected value (visual finance / Manim series)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1pj21kb/",
+   "videos": [
+    "Yv2GQdfq3cg"
    ]
   },
   "reddit:1pjf0tx": {
@@ -6286,6 +6639,22 @@
     "aQlR_fxrThM"
    ]
   },
+  "reddit:1pjfnos": {
+   "auteur": "reddit:memlabs",
+   "communaute": "r/quantfinance",
+   "date": 1765403375,
+   "fil": "reddit:1pjfnos",
+   "id": "reddit:1pjfnos",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=aQlR_fxrThM",
+   "titre_fil": "Podcast with a ex Tower Research Quant Trader",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1pjfnos/",
+   "videos": [
+    "aQlR_fxrThM"
+   ]
+  },
   "reddit:1pjsb7l": {
    "auteur": "reddit:Phamcanh459",
    "communaute": "r/quant",
@@ -6316,6 +6685,38 @@
    "url": "https://www.reddit.com/r/quant/comments/1pl93wu/",
    "videos": [
     "wLobFDhqfHc"
+   ]
+  },
+  "reddit:1pmsygh": {
+   "auteur": "reddit:Wonderful-Hotel4054",
+   "communaute": "r/quantfinance",
+   "date": 1765756664,
+   "fil": "reddit:1pmsygh",
+   "id": "reddit:1pmsygh",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1pmsygh/feedback_wanted_video_on_expected_value/\nHello everyone, \n\nI recently uploaded a video to YouTube about the expected value of a random variable. I would really appreciate any feedback, especially on whether I should go more in depth or keep the videos light as an introduction to the topic. \n\nAny other feedback and suggestions are also greatly appreciated! \n\nHere is the video: [https://youtu.be/b\\_2FUE\\_\\_mKM](https://youtu.be/b_2FUE__mKM)\n\n  \nThank you in advance!",
+   "titre_fil": "Feedback wanted - video on expected value",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1pmsygh/",
+   "videos": [
+    "b_2FUE__mKM"
+   ]
+  },
+  "reddit:1pmu4i5": {
+   "auteur": "reddit:Flimsy-Pie-3035",
+   "communaute": "r/quantfinance",
+   "date": 1765759960,
+   "fil": "reddit:1pmu4i5",
+   "id": "reddit:1pmu4i5",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quantfinance/comments/1pmu4i5/recruiting_events_101/\n[https://www.youtube.com/watch?v=LjliKhPLxHk](https://www.youtube.com/watch?v=LjliKhPLxHk)",
+   "titre_fil": "Recruiting events 101",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1pmu4i5/",
+   "videos": [
+    "LjliKhPLxHk"
    ]
   },
   "reddit:1po7w8e": {
@@ -9694,6 +10095,22 @@
     "oegSHvz6a8w"
    ]
   },
+  "reddit:1yeir41": {
+   "auteur": "reddit:Portal_awk",
+   "communaute": "r/quant",
+   "date": 1796586120,
+   "fil": "reddit:1yeir41",
+   "id": "reddit:1yeir41",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/1yeir41/some_trading_courses_are_bs/\nTrading courses never worked for me\n\nI’ve been trading for a while, and I’ve had a pretty bad experience with trading courses. I spent a lot of money on them, hoping they would help me become a profitable trader, but they didn’t work for me.  \nEven after some time, I still hadn’t made back the money I spent on those courses.\n\nAnd to be honest, I found it really hard to actually make money by following the strategies taught by YouTubers and influencers selling trading courses.  \nFor me, what has worked better is practicing, making mistakes, discarding what doesn’t work, and repeating the process over and over again.\n\nI got into trading the same way most people do. You’re scrolling through the internet, and then you see an ad featuring someone claiming to make millions from trading, showing off flashy gold chains, diamonds, luxury cars, and expensive trips around the world.  \nAt that moment, I thought trading was easy money.\n\nSo, like many beginners, you go ahead and buy the course, join the academy, and try everything they teach you.  \nThen, after months or even years, you realize that trading is actually one of the hardest ways to make money.  \nOn top of that, I think many of these influencers selling trading courses have given the entire trading industry a bad reputation.\n\nI started questioning how many of these people were actually making money from trading and how many were simply making money by  […]",
+   "titre_fil": "Some trading courses are bs",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1yeir41/",
+   "videos": [
+    "N8y4dgs4QFo"
+   ]
+  },
   "reddit:ouvst1r": {
    "auteur": "reddit:TinyYak8793",
    "communaute": "r/algotrading",
@@ -9998,6 +10415,39 @@
     "wbuMWU-1MUE"
    ]
   },
+  "reddit:p1a8ixx": {
+   "auteur": "reddit:42244224",
+   "communaute": "r/quant",
+   "date": 1785689603,
+   "fil": "reddit:1vdjq0m",
+   "id": "reddit:p1a8ixx",
+   "mots": [],
+   "source": "reddit",
+   "texte": "This might be of interest: https://youtu.be/CechARGinR4?is=F606i54\\_XHeAXhgf",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/quant/comments/1vdjq0m/_/p1a8ixx/",
+   "videos": [
+    "CechARGinR4"
+   ]
+  },
+  "reddit:p20z48t": {
+   "auteur": "reddit:No_Bowler2315",
+   "communaute": "r/quant",
+   "date": 1786008615,
+   "fil": "reddit:1utxrrg",
+   "id": "reddit:p20z48t",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Agreed,\n\nIf CodingJesus is who he claims to be, then IMHO he can easily get a green light to speak or serve on a panel from either Gabriel Dos Reis or Gasper Azman. If you don’t have any publicly verifiable credentials, a credible network of peers, or accredited coursework, you need credible co-signs otherwise, get in line with the folks regurgitating ChatGPT. There’s not even enough public information on the guy to perform basic stylometry checks on present and past work. For me that’s just too many red flags. If you want to publicly claim to be the “premier platform for quant interviews” then you need to get verified. \n\nHe chose one of the most mathematically dense subjects there is, yet no credible mathematician in the field acknowledges him, nor is there a single trace or trail of any accredited math coursework. You can’t just wake up one day and become a quant; there’s an entire tree of knowledge required to make a quant dev.\n\nOtherwise, IMHO, he’s a fraud who studies ChatGPT answers and tries to harvest knowledge from Reddit.\n\nIf he’s really that good, this is the type of content I’d expect from someone of his caliber:\n\nhttps://youtu.be/HjwchoP0HtY?is=4FF9C9eWeEct\\_ORl\n\nhttps://m.youtube.com/watch?v=R9aAu9j67u8&pp=iggUQAFKEGVsb0l4eUVFdXNkWi1QV3M%3D&ra=m\n\nhttps://youtube.com/playlist?list=PLUl4u3cNGP60gb6cVqrZQXQ217r0PwZJg&si=qFMH5R09N1CF0zL3",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/quant/comments/1utxrrg/_/p20z48t/",
+   "videos": [
+    "HjwchoP0HtY",
+    "R9aAu9j67u8"
+   ]
+  },
   "reddit:p2c09oz": {
    "auteur": "reddit:Middle-Appearance-14",
    "communaute": "r/algotrading",
@@ -10108,6 +10558,38 @@
    "url": "https://www.reddit.com/r/quant/comments/1wd4lx6/_/p93n0pc/",
    "videos": [
     "KtACIFEddhM"
+   ]
+  },
+  "reddit:p9iszly": {
+   "auteur": "reddit:Large-Low7340",
+   "communaute": "r/quantfinance",
+   "date": 1789295494,
+   "fil": "reddit:1wf298h",
+   "id": "reddit:p9iszly",
+   "mots": [],
+   "source": "reddit",
+   "texte": "also i did watch a yt vid that rly helped early on\n\nhttps://youtu.be/nTn9gVqRfKY",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1wf298h/_/p9iszly/",
+   "videos": [
+    "nTn9gVqRfKY"
+   ]
+  },
+  "reddit:p9xnv42": {
+   "auteur": "reddit:Local_Ad135",
+   "communaute": "r/quantfinance",
+   "date": 1789470348,
+   "fil": "reddit:1wgx67j",
+   "id": "reddit:p9xnv42",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Full solution here - [https://www.youtube.com/watch?v=YwaszYpmyCA](https://www.youtube.com/watch?v=YwaszYpmyCA)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/quantfinance/comments/1wgx67j/_/p9xnv42/",
+   "videos": [
+    "YwaszYpmyCA"
    ]
   },
   "reddit:pa4apvp": {
@@ -10236,6 +10718,166 @@
    "url": "https://www.reddit.com/r/algotrading/comments/1x9xvmi/_/phpbnzv/",
    "videos": [
     "RvHW36lrBJ4"
+   ]
+  },
+  "reddit:u92edd": {
+   "auteur": "reddit:alvin_30",
+   "communaute": "r/algotrading",
+   "date": 1650589410,
+   "fil": "reddit:u92edd",
+   "id": "reddit:u92edd",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/2bAK1L3PsIs",
+   "titre_fil": "JTB#4 Real Estate Millionaire Secrets For Trades!!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/u92edd/",
+   "videos": [
+    "2bAK1L3PsIs"
+   ]
+  },
+  "reddit:u97y2j": {
+   "auteur": "reddit:Mountain-Kitchen-193",
+   "communaute": "r/algotrading",
+   "date": 1650608617,
+   "fil": "reddit:u97y2j",
+   "id": "reddit:u97y2j",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=spC7Cytua6A&feature=share",
+   "titre_fil": "1BANK https://1bank.tb.ru/ #1BANK УСЛУГИ ДЛЯ ФИЗИЧЕСКИХ И ЮРИДИЧЕСКИХ ЛИЦ",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/u97y2j/",
+   "videos": [
+    "spC7Cytua6A"
+   ]
+  },
+  "reddit:ua85jo": {
+   "auteur": "reddit:Roman1Koyko",
+   "communaute": "r/algotrading",
+   "date": 1650728496,
+   "fil": "reddit:ua85jo",
+   "id": "reddit:ua85jo",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=_gmxSENu-F4",
+   "titre_fil": "Kim Kardashian’s S*x Tape in Court",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/ua85jo/",
+   "videos": [
+    "_gmxSENu-F4"
+   ]
+  },
+  "reddit:uapld6": {
+   "auteur": "reddit:GemGem_2133",
+   "communaute": "r/algotrading",
+   "date": 1650786353,
+   "fil": "reddit:uapld6",
+   "id": "reddit:uapld6",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=HCYx3qkArAE&feature=share",
+   "titre_fil": "✅ 25 Easiest Ways to Earn Money : Online and Offline 👉💰💯🚀",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/uapld6/",
+   "videos": [
+    "HCYx3qkArAE"
+   ]
+  },
+  "reddit:uat37y": {
+   "auteur": "reddit:irshadmahi",
+   "communaute": "r/algotrading",
+   "date": 1650801013,
+   "fil": "reddit:uat37y",
+   "id": "reddit:uat37y",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=tt__mrDEbvY&feature=share",
+   "titre_fil": "क्या Bawaal ki Trick है Yaar 😍😍#Shorts#NsTechnologyIndia",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/uat37y/",
+   "videos": [
+    "tt__mrDEbvY"
+   ]
+  },
+  "reddit:uct3up": {
+   "auteur": "reddit:user_00000000000001",
+   "communaute": "r/algotrading",
+   "date": 1651026336,
+   "fil": "reddit:uct3up",
+   "id": "reddit:uct3up",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/algotrading/comments/uct3up/is_there_any_way_to_use_a_markov_decision_process/\nStuart Dreyfus, who worked with Bellman of the Bellman equation says in [this clip](https://youtu.be/B8I6LIV-c5I?t=930) that the equation is used finance. Used how?",
+   "titre_fil": "Is there any way to use a Markov Decision Process in an algo, or would they all overfit?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/uct3up/",
+   "videos": [
+    "B8I6LIV-c5I"
+   ]
+  },
+  "reddit:uef7kh": {
+   "auteur": "reddit:irshadmahi",
+   "communaute": "r/algotrading",
+   "date": 1651211608,
+   "fil": "reddit:uef7kh",
+   "id": "reddit:uef7kh",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=qg2oVAhXKh0",
+   "titre_fil": "Waah Kya Gajab trick hai Bhaisahab मज आ गया 😍😍 Android Ka #Shorts #tricks #NsTechnologyIndia",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/uef7kh/",
+   "videos": [
+    "qg2oVAhXKh0"
+   ]
+  },
+  "reddit:ui4c4l": {
+   "auteur": "reddit:DrNIki",
+   "communaute": "r/algotrading",
+   "date": 1651663494,
+   "fil": "reddit:ui4c4l",
+   "id": "reddit:ui4c4l",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/Jka-W7zKkVA",
+   "titre_fil": "THE BEST Crypto Scalping Strategy (that i've found)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/ui4c4l/",
+   "videos": [
+    "Jka-W7zKkVA"
+   ]
+  },
+  "reddit:ui9x3p": {
+   "auteur": "reddit:Crypto_Malta",
+   "communaute": "r/algotrading",
+   "date": 1651680123,
+   "fil": "reddit:ui9x3p",
+   "id": "reddit:ui9x3p",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=-Lgt0cIJl0Y&feature=share",
+   "titre_fil": "Bitcoin and Altcoins Price Prediction (SCRT, SHIBA INU, KNC, ALICE, CHR,...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/ui9x3p/",
+   "videos": [
+    "-Lgt0cIJl0Y"
+   ]
+  },
+  "reddit:uj74v2": {
+   "auteur": "reddit:SportsBettorLeggo",
+   "communaute": "r/algotrading",
+   "date": 1651784351,
+   "fil": "reddit:uj74v2",
+   "id": "reddit:uj74v2",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/g_34Aq60120",
+   "titre_fil": "Why Profitable Sports Betting is Exactly like Algo Trading",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/uj74v2/",
+   "videos": [
+    "g_34Aq60120"
    ]
   },
   "reddit:un5l7r": {
