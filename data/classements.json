@@ -5341,6 +5341,12 @@
    "verdict": "neutre"
   }
  },
+ "agents-ia:49116931": {
+  "uJblcC4lKYw": {
+   "type_contenu": "technique",
+   "verdict": "neutre"
+  }
+ },
  "agents-ia:49120682": {
   "kYkIdXwW2AE": {
    "type_contenu": "autre",
@@ -6557,6 +6563,12 @@
    "verdict": "neutre"
   }
  },
+ "agents-ia:50650533": {
+  "DHNFtd0yfds": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
  "agents-ia:50652531": {
   "-MiM5xfAe2c": {
    "type_contenu": "autre",
@@ -6583,6 +6595,12 @@
  },
  "agents-ia:50692998": {
   "DIernxr0JQQ": {
+   "type_contenu": "retour_experience",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:50695409": {
+  "U-RBNbr5TYA": {
    "type_contenu": "retour_experience",
    "verdict": "neutre"
   }
@@ -6691,6 +6709,86 @@
   "Gw_hnD7m00M": {
    "type_contenu": "autre",
    "verdict": "neutre"
+  }
+ },
+ "agents-ia:50828085": {
+  "sWw4bSrriDE": {
+   "type_contenu": "technique",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:50839122": {
+  "pyRG_5dCrfg": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
+ "agents-ia:50851754": {
+  "AnUH-wLTizU": {
+   "type_contenu": "conference",
+   "verdict": "recommande"
+  }
+ },
+ "agents-ia:50854402": {
+  "o37JZt6qj-4": {
+   "type_contenu": "technique",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:50855899": {
+  "kCc8FmEb1nY": {
+   "type_contenu": "technique",
+   "verdict": "recommande"
+  }
+ },
+ "agents-ia:50872292": {
+  "DHNFtd0yfds": {
+   "type_contenu": "autre",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:50885293": {
+  "drOg1MMECHI": {
+   "type_contenu": "autre",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:50885346": {
+  "3Rp3_H5e9RM": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  },
+  "8hroIzBdQQQ": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  },
+  "EXoP18t1tFI": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  },
+  "HUIeuefZvGI": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  },
+  "SllkzpuVhpw": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  },
+  "Z6_ENp_fO_Y": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
+ "agents-ia:50889835": {
+  "drOg1MMECHI": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
+ "agents-ia:50894226": {
+  "uJblcC4lKYw": {
+   "type_contenu": "technique",
+   "verdict": "recommande"
   }
  },
  "agents-ia:reddit:19tnsi0z240g1": {
@@ -7565,6 +7663,12 @@
    "verdict": "hors_sujet"
   }
  },
+ "agents-ia:reddit:1wrzpz0": {
+  "EXoP18t1tFI": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
  "agents-ia:reddit:1ws2qf9": {
   "-Nvne3LzBls": {
    "type_contenu": "autre",
@@ -7785,6 +7889,18 @@
    "verdict": "hors_sujet"
   }
  },
+ "agents-ia:reddit:1xznm7a": {
+  "sWw4bSrriDE": {
+   "type_contenu": "retour_experience",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:reddit:1y22gha": {
+  "sWw4bSrriDE": {
+   "type_contenu": "technique",
+   "verdict": "neutre"
+  }
+ },
  "agents-ia:reddit:1y22tdr": {
   "-MiM5xfAe2c": {
    "type_contenu": "autre",
@@ -7852,6 +7968,52 @@
  "agents-ia:reddit:1ycv4qu": {
   "h0CUYSTkZ7s": {
    "type_contenu": "retour_experience",
+   "verdict": "recommande"
+  }
+ },
+ "agents-ia:reddit:1yf8m2b": {
+  "3TNpOD6bov8": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  },
+  "h5K-Prc-Yjg": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
+ "agents-ia:reddit:1yfeiyn": {
+  "Z6_ENp_fO_Y": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
+ "agents-ia:reddit:1ygeb0n": {
+  "AnUH-wLTizU": {
+   "type_contenu": "technique",
+   "verdict": "recommande"
+  }
+ },
+ "agents-ia:reddit:1yieem9": {
+  "o37JZt6qj-4": {
+   "type_contenu": "technique",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:reddit:1yiloe8": {
+  "Z6_ENp_fO_Y": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
+ "agents-ia:reddit:1yjwgdu": {
+  "U-RBNbr5TYA": {
+   "type_contenu": "autre",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:reddit:ohxedu8": {
+  "AURnISajubk": {
+   "type_contenu": "technique",
    "verdict": "recommande"
   }
  },
@@ -8486,6 +8648,18 @@
  "navigation-hauturiere:heo:6af0da257aaeaff460fdf4a5": {
   "ifEJnQLaMvk": {
    "type_contenu": "autre",
+   "verdict": "neutre"
+  }
+ },
+ "navigation-hauturiere:reddit:18bgp51": {
+  "DhDiuoNVeWY": {
+   "type_contenu": "retour_experience",
+   "verdict": "neutre"
+  }
+ },
+ "navigation-hauturiere:reddit:18bgrvc": {
+  "DhDiuoNVeWY": {
+   "type_contenu": "retour_experience",
    "verdict": "neutre"
   }
  },
@@ -9387,6 +9561,12 @@
    "verdict": "recommande"
   }
  },
+ "trading-claude:21132348": {
+  "TjZBTDzGeGg": {
+   "type_contenu": "conference",
+   "verdict": "hors_sujet"
+  }
+ },
  "trading-claude:23191261": {
   "NH1Tta7purM": {
    "type_contenu": "conference",
@@ -9965,6 +10145,12 @@
    "verdict": "neutre"
   }
  },
+ "trading-claude:35000858": {
+  "USKD3vPD6ZA": {
+   "type_contenu": "autre",
+   "verdict": "neutre"
+  }
+ },
  "trading-claude:35956845": {
   "FoYC_8cutb0": {
    "type_contenu": "autre",
@@ -10093,6 +10279,12 @@
   "IiAiTxlCZrM": {
    "type_contenu": "conference",
    "verdict": "recommande"
+  }
+ },
+ "trading-claude:reddit:19tx0wj3t2xk4": {
+  "TjZBTDzGeGg": {
+   "type_contenu": "conference",
+   "verdict": "hors_sujet"
   }
  },
  "trading-claude:reddit:1b1j55a": {
@@ -10325,6 +10517,12 @@
  },
  "trading-claude:reddit:1urrg54": {
   "_CMNUnn0Lf4": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
+ "trading-claude:reddit:ttluvw": {
+  "USKD3vPD6ZA": {
    "type_contenu": "autre",
    "verdict": "hors_sujet"
   }

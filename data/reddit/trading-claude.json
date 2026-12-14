@@ -1,28 +1,28 @@
 {
  "curseurs": {
   "algotrading|comments": {
-   "plus_ancien": 1781783013,
-   "plus_recent": 1796646619
+   "plus_ancien": 1781631109,
+   "plus_recent": 1797271533
   },
   "algotrading|posts": {
-   "plus_ancien": 1650500603,
-   "plus_recent": 1796655044
+   "plus_ancien": 1645436368,
+   "plus_recent": 1797275740
   },
   "quantfinance|comments": {
    "plus_ancien": 1789100696,
-   "plus_recent": 1796652623
+   "plus_recent": 1796690982
   },
   "quantfinance|posts": {
-   "plus_ancien": 1762999277,
-   "plus_recent": 1796659851
+   "plus_ancien": 1762290650,
+   "plus_recent": 1797282490
   },
   "quant|comments": {
    "plus_ancien": 1785090347,
-   "plus_recent": 1796651878
+   "plus_recent": 1797283455
   },
   "quant|posts": {
-   "plus_ancien": 1687170817,
-   "plus_recent": 1796651597
+   "plus_ancien": 1680350993,
+   "plus_recent": 1797284197
   }
  },
  "elements": {
@@ -698,6 +698,22 @@
     "lpkbvbbK5Wc"
    ]
   },
+  "reddit:12brxe7": {
+   "auteur": "reddit:BarendsCrypto",
+   "communaute": "r/quant",
+   "date": 1680632992,
+   "fil": "reddit:12brxe7",
+   "id": "reddit:12brxe7",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=njgPer5pv6o&feature=share",
+   "titre_fil": "#bitcoin #caspercrypto and #quant analysis with #ai - #btc #cspr #qnt",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/12brxe7/",
+   "videos": [
+    "njgPer5pv6o"
+   ]
+  },
   "reddit:12i0q7h": {
    "auteur": "reddit:Ivyson003",
    "communaute": "r/algotrading",
@@ -744,6 +760,22 @@
    "url": "https://www.reddit.com/r/algotrading/comments/12iohrn/",
    "videos": [
     "sgTVJoW2h78"
+   ]
+  },
+  "reddit:12ixvqj": {
+   "auteur": "reddit:LetsGoRedDevils",
+   "communaute": "r/quant",
+   "date": 1681247584,
+   "fil": "reddit:12ixvqj",
+   "id": "reddit:12ixvqj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=K8gV2ihH-RU&feature=share",
+   "titre_fil": "What if Trump Were Chinese?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/12ixvqj/",
+   "videos": [
+    "K8gV2ihH-RU"
    ]
   },
   "reddit:12ja94x": {
@@ -1016,6 +1048,38 @@
    "url": "https://www.reddit.com/r/algotrading/comments/13waewo/",
    "videos": [
     "j6kuapwQpxQ"
+   ]
+  },
+  "reddit:13wn71y": {
+   "auteur": "reddit:renatavillar",
+   "communaute": "r/quant",
+   "date": 1685541795,
+   "fil": "reddit:13wn71y",
+   "id": "reddit:13wn71y",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/ZI84bUgf1ZI",
+   "titre_fil": "Pricing Derivatives in a More Realistic Way | Implementing the Heston Model",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/13wn71y/",
+   "videos": [
+    "ZI84bUgf1ZI"
+   ]
+  },
+  "reddit:13xb9c3": {
+   "auteur": "reddit:stock__updates",
+   "communaute": "r/quant",
+   "date": 1685605284,
+   "fil": "reddit:13xb9c3",
+   "id": "reddit:13xb9c3",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/kG_lk7ZVi-Q",
+   "titre_fil": "अब AI Predict करेगा Stock Market: Now Select Stocks with AI Analysis",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/13xb9c3/",
+   "videos": [
+    "kG_lk7ZVi-Q"
    ]
   },
   "reddit:148hnvm": {
@@ -2793,6 +2857,38 @@
    "url": "https://www.reddit.com/r/quant/comments/1y832ua/_/19tf3br3vv681/",
    "videos": [
     "3-hkuSDQlEY"
+   ]
+  },
+  "reddit:19tx0wj3t2xk4": {
+   "auteur": "reddit:proverbialbunny",
+   "communaute": "r/quant",
+   "date": 1796914608,
+   "fil": "reddit:1yh89jq",
+   "id": "reddit:19tx0wj3t2xk4",
+   "mots": [],
+   "source": "reddit",
+   "texte": "That's cool it can do that for you.  FYI: MIT's old AI class (pre neural networks, so mid 2000s) basically specialized in how to optimize bigO hard problems by figuring out how to ask the least number of questions.  What Claud did for you is the study of classic AI.  I imagine because it can do it for you it's no big deal now, but if you're curious checkout [MIT 6.034 Artificial Intelligence, Fall 2010](https://www.youtube.com/watch?v=TjZBTDzGeGg&list=PLUl4u3cNGP63gFHB6xb-kVBiQHYe_4hSi).",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/quant/comments/1yh89jq/_/19tx0wj3t2xk4/",
+   "videos": [
+    "TjZBTDzGeGg"
+   ]
+  },
+  "reddit:19tyytci0awbl": {
+   "auteur": "reddit:APIuserNYSE",
+   "communaute": "r/algotrading",
+   "date": 1797008653,
+   "fil": "reddit:1yhgdgp",
+   "id": "reddit:19tyytci0awbl",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Dont get me wrong: For that level of experience you seem to be at, even the last simple video from someone like Sosnoff from yesterday would help to save your account:  \n[https://youtu.be/ojY3oR-ldfI?t=48](https://youtu.be/ojY3oR-ldfI?t=48)\n\nIf you wake up tomorrow morning and you have forgotten everything, then hopefully one thing stays:\n\n\\--> STOP TINKERING ON THAT 1 MIN CHART!!! OK??",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/algotrading/comments/1yhgdgp/_/19tyytci0awbl/",
+   "videos": [
+    "ojY3oR-ldfI"
    ]
   },
   "reddit:1acmm9u": {
@@ -10111,6 +10207,38 @@
     "N8y4dgs4QFo"
    ]
   },
+  "reddit:1yhv424": {
+   "auteur": "reddit:Suthekingg",
+   "communaute": "r/algotrading",
+   "date": 1796940801,
+   "fil": "reddit:1yhv424",
+   "id": "reddit:1yhv424",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=zX5Rl7RfdsM&t=239s\n[removed]",
+   "titre_fil": "Found a strategy that genuinely has edge but small over 14 years data on Nasdaq!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/1yhv424/",
+   "videos": [
+    "zX5Rl7RfdsM"
+   ]
+  },
+  "reddit:1yibz1c": {
+   "auteur": "reddit:Snoo-20788",
+   "communaute": "r/quant",
+   "date": 1796997074,
+   "fil": "reddit:1yibz1c",
+   "id": "reddit:1yibz1c",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/quant/comments/1yibz1c/maybe_ill_get_rich_writing_songs_about_my_life_as/\nCheck this one: [https://youtu.be/Pe5o-qyn1yQ](https://youtu.be/Pe5o-qyn1yQ)\n\n![img](fcvtzucsqx6i1)",
+   "titre_fil": "Maybe I'll get rich writing songs about my life as a quant",
+   "type": "article",
+   "url": "https://www.reddit.com/r/quant/comments/1yibz1c/",
+   "videos": [
+    "Pe5o-qyn1yQ"
+   ]
+  },
   "reddit:ouvst1r": {
    "auteur": "reddit:TinyYak8793",
    "communaute": "r/algotrading",
@@ -10718,6 +10846,502 @@
    "url": "https://www.reddit.com/r/algotrading/comments/1x9xvmi/_/phpbnzv/",
    "videos": [
     "RvHW36lrBJ4"
+   ]
+  },
+  "reddit:sy4ikh": {
+   "auteur": "reddit:BigSpoon2215",
+   "communaute": "r/algotrading",
+   "date": 1645477732,
+   "fil": "reddit:sy4ikh",
+   "id": "reddit:sy4ikh",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=sQYU8_KnLZA",
+   "titre_fil": "The Broadview Price Bottom Suite V5",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/sy4ikh/",
+   "videos": [
+    "sQYU8_KnLZA"
+   ]
+  },
+  "reddit:t2suix": {
+   "auteur": "reddit:CThustle2003",
+   "communaute": "r/algotrading",
+   "date": 1645982118,
+   "fil": "reddit:t2suix",
+   "id": "reddit:t2suix",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=EOZH-e4BosA&feature=share",
+   "titre_fil": "HOW TO MULTIPLY QUICKLY ANY NUMBER BY 11 #SHORT",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/t2suix/",
+   "videos": [
+    "EOZH-e4BosA"
+   ]
+  },
+  "reddit:t4xs4b": {
+   "auteur": "reddit:TheSerialShiller",
+   "communaute": "r/algotrading",
+   "date": 1646219021,
+   "fil": "reddit:t4xs4b",
+   "id": "reddit:t4xs4b",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=MRc7DVq4E1M&feature=share",
+   "titre_fil": "Minotaur Finance along with MMFinance courtesy of cronos defi wallet",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/t4xs4b/",
+   "videos": [
+    "MRc7DVq4E1M"
+   ]
+  },
+  "reddit:t4xsi6": {
+   "auteur": "reddit:TheSerialShiller",
+   "communaute": "r/algotrading",
+   "date": 1646219061,
+   "fil": "reddit:t4xsi6",
+   "id": "reddit:t4xsi6",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=MRc7DVq4E1M&feature=share",
+   "titre_fil": "Minotaur Finance along with MMFinance courtesy of cronos defi wallet",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/t4xsi6/",
+   "videos": [
+    "MRc7DVq4E1M"
+   ]
+  },
+  "reddit:t65gqe": {
+   "auteur": "reddit:KendrickMontero",
+   "communaute": "r/algotrading",
+   "date": 1646352122,
+   "fil": "reddit:t65gqe",
+   "id": "reddit:t65gqe",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=fHRJ6p314uc",
+   "titre_fil": "CEX vs DEX 101",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/t65gqe/",
+   "videos": [
+    "fHRJ6p314uc"
+   ]
+  },
+  "reddit:t678ga": {
+   "auteur": "reddit:Simple_Conclusion_26",
+   "communaute": "r/algotrading",
+   "date": 1646357514,
+   "fil": "reddit:t678ga",
+   "id": "reddit:t678ga",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/_rPZVBjc9k4",
+   "titre_fil": "Swift sanction and crypto prediction",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/t678ga/",
+   "videos": [
+    "_rPZVBjc9k4"
+   ]
+  },
+  "reddit:t6tvpe": {
+   "auteur": "reddit:Former_Rip_5571",
+   "communaute": "r/algotrading",
+   "date": 1646430566,
+   "fil": "reddit:t6tvpe",
+   "id": "reddit:t6tvpe",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/FspAXaQzsdY",
+   "titre_fil": "Warren Buffett invest in crypto : the misleading news",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/t6tvpe/",
+   "videos": [
+    "FspAXaQzsdY"
+   ]
+  },
+  "reddit:t97tum": {
+   "auteur": "reddit:jasonfalan21",
+   "communaute": "r/algotrading",
+   "date": 1646711414,
+   "fil": "reddit:t97tum",
+   "id": "reddit:t97tum",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=x87sDzEWMvU",
+   "titre_fil": "Daily Routine For Successful Traders - DO THIS EVERYDAY! 2022",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/t97tum/",
+   "videos": [
+    "x87sDzEWMvU"
+   ]
+  },
+  "reddit:t9y3ga": {
+   "auteur": "reddit:HeimerSen",
+   "communaute": "r/algotrading",
+   "date": 1646795139,
+   "fil": "reddit:t9y3ga",
+   "id": "reddit:t9y3ga",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=0qgA4zYQZ_E",
+   "titre_fil": "Could you folllow this handsome guy YT, dear :) It will be really helpful",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/t9y3ga/",
+   "videos": [
+    "0qgA4zYQZ_E"
+   ]
+  },
+  "reddit:tb3zbi": {
+   "auteur": "reddit:lakshay-mangal",
+   "communaute": "r/algotrading",
+   "date": 1646933627,
+   "fil": "reddit:tb3zbi",
+   "id": "reddit:tb3zbi",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=0hI1akSAp90&feature=share",
+   "titre_fil": "|Part-3| Organic leads through Instagram| Instagram se lead kaise genera...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/tb3zbi/",
+   "videos": [
+    "0hI1akSAp90"
+   ]
+  },
+  "reddit:tbpdo4": {
+   "auteur": "reddit:alexjohn2001",
+   "communaute": "r/algotrading",
+   "date": 1647002806,
+   "fil": "reddit:tbpdo4",
+   "id": "reddit:tbpdo4",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=ozUWXmE0blc",
+   "titre_fil": "MARKET CRISIS LIVE TRADING 8 MARCH 22",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/tbpdo4/",
+   "videos": [
+    "ozUWXmE0blc"
+   ]
+  },
+  "reddit:te4w51": {
+   "auteur": "reddit:Dry_Employee_8883",
+   "communaute": "r/algotrading",
+   "date": 1647284261,
+   "fil": "reddit:te4w51",
+   "id": "reddit:te4w51",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/D8L2qpH_bSQ",
+   "titre_fil": "Watch \"Elon Musk's Best Quotes Of All Time\" on YouTube",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/te4w51/",
+   "videos": [
+    "D8L2qpH_bSQ"
+   ]
+  },
+  "reddit:tfe18v": {
+   "auteur": "reddit:hockypocky12",
+   "communaute": "r/algotrading",
+   "date": 1647424564,
+   "fil": "reddit:tfe18v",
+   "id": "reddit:tfe18v",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=1KGwkvOAiSM",
+   "titre_fil": "The EASIEST way to start trading with TD Ameritrade API (no messy auth handling)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/tfe18v/",
+   "videos": [
+    "1KGwkvOAiSM"
+   ]
+  },
+  "reddit:tfu1b2": {
+   "auteur": "reddit:CoolVideo4U",
+   "communaute": "r/algotrading",
+   "date": 1647467154,
+   "fil": "reddit:tfu1b2",
+   "id": "reddit:tfu1b2",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/icsxrJcCC0Q",
+   "titre_fil": "Billionaire Charlie Munger on Jim Simons. They did fabulously on the short-term trading. They found little algorithms that worked (which) had predictive value. And as long as they kept working, they just kept doing it as long as the money kept coming in. They got very rich. And very high-grade, BTW.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/tfu1b2/",
+   "videos": [
+    "icsxrJcCC0Q"
+   ]
+  },
+  "reddit:ti3jvy": {
+   "auteur": "reddit:Next_Appointment_347",
+   "communaute": "r/algotrading",
+   "date": 1647720260,
+   "fil": "reddit:ti3jvy",
+   "id": "reddit:ti3jvy",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/1E9jSecj44s",
+   "titre_fil": "Cómo resolver la adicción al teléfono",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/ti3jvy/",
+   "videos": [
+    "1E9jSecj44s"
+   ]
+  },
+  "reddit:tjcqtv": {
+   "auteur": "reddit:Roman1Koyko",
+   "communaute": "r/algotrading",
+   "date": 1647871961,
+   "fil": "reddit:tjcqtv",
+   "id": "reddit:tjcqtv",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=ES8IDxy6lG4",
+   "titre_fil": "RAW Footage of China Eastern Airlines Boeing 737 crash|中国东方航空737客机坠毁画面",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/tjcqtv/",
+   "videos": [
+    "ES8IDxy6lG4"
+   ]
+  },
+  "reddit:tjoeye": {
+   "auteur": "reddit:carloscancab",
+   "communaute": "r/algotrading",
+   "date": 1647903258,
+   "fil": "reddit:tjoeye",
+   "id": "reddit:tjoeye",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/oRe_QXLv6I8",
+   "titre_fil": "Precog Finance is launching an AI-powered crypto futures trading ecosystem that gives away Bitcoin to stakers. Here's the team talking about their unique model.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/tjoeye/",
+   "videos": [
+    "oRe_QXLv6I8"
+   ]
+  },
+  "reddit:tkmjby": {
+   "auteur": "reddit:thecarguy408",
+   "communaute": "r/algotrading",
+   "date": 1648011992,
+   "fil": "reddit:tkmjby",
+   "id": "reddit:tkmjby",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/XWfBfM-htJI",
+   "titre_fil": "Watch \"VEHICLE VIRGINS PARKER GOT CAUGHT UP!😲(HES OUT!)COPS TAKE DOWN CRAZY GUY! LIFE OF PALOS VS DDE & OMI\" on YouTube",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/tkmjby/",
+   "videos": [
+    "XWfBfM-htJI"
+   ]
+  },
+  "reddit:tq5mgg": {
+   "auteur": "reddit:Roman1Koyko",
+   "communaute": "r/algotrading",
+   "date": 1648460588,
+   "fil": "reddit:tq5mgg",
+   "id": "reddit:tq5mgg",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=gQfTVpHQDEo&feature=youtu.be",
+   "titre_fil": "Will Smith punch Chris Rock slow motion",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/tq5mgg/",
+   "videos": [
+    "gQfTVpHQDEo"
+   ]
+  },
+  "reddit:tqjcxj": {
+   "auteur": "reddit:fishdrops",
+   "communaute": "r/algotrading",
+   "date": 1648501481,
+   "fil": "reddit:tqjcxj",
+   "id": "reddit:tqjcxj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=VLysUL7uWso&t=2s",
+   "titre_fil": "Made a trading bot using the dumbest subreddit",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/tqjcxj/",
+   "videos": [
+    "VLysUL7uWso"
+   ]
+  },
+  "reddit:tqs1e8": {
+   "auteur": "reddit:designerfx",
+   "communaute": "r/algotrading",
+   "date": 1648529419,
+   "fil": "reddit:tqs1e8",
+   "id": "reddit:tqs1e8",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/10BrAxSFZfA",
+   "titre_fil": "Pretty good primer/logic on how to not overfit or overcomplicate algos",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/tqs1e8/",
+   "videos": [
+    "10BrAxSFZfA"
+   ]
+  },
+  "reddit:tqtw1l": {
+   "auteur": "reddit:Former_Rip_5571",
+   "communaute": "r/algotrading",
+   "date": 1648537017,
+   "fil": "reddit:tqtw1l",
+   "id": "reddit:tqtw1l",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/aHsrS4ibF5M",
+   "titre_fil": "bitcoin saves OIL and ends war...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/tqtw1l/",
+   "videos": [
+    "aHsrS4ibF5M"
+   ]
+  },
+  "reddit:tsmbk8": {
+   "auteur": "reddit:castillo-juani15",
+   "communaute": "r/algotrading",
+   "date": 1648683093,
+   "fil": "reddit:tsmbk8",
+   "id": "reddit:tsmbk8",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=bd00jch2Khg&t=3s",
+   "titre_fil": "3 errores comunes al invertir y tradear",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/tsmbk8/",
+   "videos": [
+    "bd00jch2Khg"
+   ]
+  },
+  "reddit:ttluvw": {
+   "auteur": "reddit:arbitrageME",
+   "communaute": "r/algotrading",
+   "date": 1648801972,
+   "fil": "reddit:ttluvw",
+   "id": "reddit:ttluvw",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=USKD3vPD6ZA",
+   "titre_fil": "Bio-synthetic algo vs Crowd Sourced netizen sentiment algo GO",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/ttluvw/",
+   "videos": [
+    "USKD3vPD6ZA"
+   ]
+  },
+  "reddit:tvvi76": {
+   "auteur": "reddit:Former_Rip_5571",
+   "communaute": "r/algotrading",
+   "date": 1649054781,
+   "fil": "reddit:tvvi76",
+   "id": "reddit:tvvi76",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/ZXpiZENko2o",
+   "titre_fil": "CRYPTO WILL ROCK !!!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/tvvi76/",
+   "videos": [
+    "ZXpiZENko2o"
+   ]
+  },
+  "reddit:u1uyfd": {
+   "auteur": "reddit:Former_Rip_5571",
+   "communaute": "r/algotrading",
+   "date": 1649755679,
+   "fil": "reddit:u1uyfd",
+   "id": "reddit:u1uyfd",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/SxATVnaoJqY",
+   "titre_fil": "the worst economic recession ever is coming !!! (here is the solution)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/u1uyfd/",
+   "videos": [
+    "SxATVnaoJqY"
+   ]
+  },
+  "reddit:u3xugc": {
+   "auteur": "reddit:johnwilliamca",
+   "communaute": "r/algotrading",
+   "date": 1649989887,
+   "fil": "reddit:u3xugc",
+   "id": "reddit:u3xugc",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/4lRq7X6c5xo",
+   "titre_fil": "toilet and tub plugged",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/u3xugc/",
+   "videos": [
+    "4lRq7X6c5xo"
+   ]
+  },
+  "reddit:u3ynd1": {
+   "auteur": "reddit:SuperUser2112",
+   "communaute": "r/algotrading",
+   "date": 1649992557,
+   "fil": "reddit:u3ynd1",
+   "id": "reddit:u3ynd1",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/5jY2bELY4s0",
+   "titre_fil": "Tokenization algorithm that fits the NLP context | Quick Compare",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/u3ynd1/",
+   "videos": [
+    "5jY2bELY4s0"
+   ]
+  },
+  "reddit:u5kzyb": {
+   "auteur": "reddit:irshadmahi",
+   "communaute": "r/algotrading",
+   "date": 1650194249,
+   "fil": "reddit:u5kzyb",
+   "id": "reddit:u5kzyb",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/ghn1q0z5-F8",
+   "titre_fil": "please please help me subscribe my youtube channel iam very poor boy please help me",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/u5kzyb/",
+   "videos": [
+    "ghn1q0z5-F8"
+   ]
+  },
+  "reddit:u7hxoh": {
+   "auteur": "reddit:IlyaKipnis",
+   "communaute": "r/algotrading",
+   "date": 1650409047,
+   "fil": "reddit:u7hxoh",
+   "id": "reddit:u7hxoh",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=x3WfqZomHH0",
+   "titre_fil": "I gave a lecture on the basics of tactical asset allocation in R in this quick, one hour lecture, covering getting started in R, modeling a 60/40 portfolio in one line, and a basic tactical asset allocation strategy.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/u7hxoh/",
+   "videos": [
+    "x3WfqZomHH0"
+   ]
+  },
+  "reddit:u7sqy3": {
+   "auteur": "reddit:PapaExchange",
+   "communaute": "r/algotrading",
+   "date": 1650447850,
+   "fil": "reddit:u7sqy3",
+   "id": "reddit:u7sqy3",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=l6394P4oi2w&feature=share",
+   "titre_fil": "PapaExchange Token 🚀 Swapping Made Simpler! Multi-Chain! Next PoopCoin, ...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/algotrading/comments/u7sqy3/",
+   "videos": [
+    "l6394P4oi2w"
    ]
   },
   "reddit:u92edd": {

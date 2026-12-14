@@ -1,36 +1,36 @@
 {
  "curseurs": {
   "SailboatCruising|comments": {
-   "plus_ancien": 1618435670,
-   "plus_recent": 1796582786
+   "plus_ancien": 1616953205,
+   "plus_recent": 1797235151
   },
   "SailboatCruising|posts": {
    "plus_ancien": 1167609600,
-   "plus_recent": 1796577521
+   "plus_recent": 1797201839
   },
   "liveaboard|comments": {
-   "plus_ancien": 1727451232,
-   "plus_recent": 1796576505
+   "plus_ancien": 1723855313,
+   "plus_recent": 1797226432
   },
   "liveaboard|posts": {
    "plus_ancien": 1167609600,
-   "plus_recent": 1796602901
+   "plus_recent": 1797263236
   },
   "sailboats|comments": {
-   "plus_ancien": 1354128327,
-   "plus_recent": 1796605064
+   "plus_ancien": 1167609600,
+   "plus_recent": 1797275799
   },
   "sailboats|posts": {
    "plus_ancien": 1167609600,
-   "plus_recent": 1796523622
+   "plus_recent": 1797205988
   },
   "sailing|comments": {
    "plus_ancien": 1788721301,
-   "plus_recent": 1796654409
+   "plus_recent": 1797211452
   },
   "sailing|posts": {
-   "plus_ancien": 1702403378,
-   "plus_recent": 1796656844
+   "plus_ancien": 1700640257,
+   "plus_recent": 1797282081
   }
  },
  "elements": {
@@ -1922,6 +1922,70 @@
     "6nceR19NBw0"
    ]
   },
+  "reddit:1825elf": {
+   "auteur": "reddit:Sad_Plum4195",
+   "communaute": "r/sailing",
+   "date": 1700758170,
+   "fil": "reddit:1825elf",
+   "id": "reddit:1825elf",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/681q4dZcSp0?si=vhkejO0w4asMgYCn",
+   "titre_fil": "😎Home for a Rest #speed",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/1825elf/",
+   "videos": [
+    "681q4dZcSp0"
+   ]
+  },
+  "reddit:1825ner": {
+   "auteur": "reddit:Sad_Plum4195",
+   "communaute": "r/sailing",
+   "date": 1700758838,
+   "fil": "reddit:1825ner",
+   "id": "reddit:1825ner",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/shorts/681q4dZcSp0",
+   "titre_fil": "Home for a rest",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/1825ner/",
+   "videos": [
+    "681q4dZcSp0"
+   ]
+  },
+  "reddit:182ouct": {
+   "auteur": "reddit:mamasemamasamusernam",
+   "communaute": "r/sailing",
+   "date": 1700820130,
+   "fil": "reddit:182ouct",
+   "id": "reddit:182ouct",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/p3sLRoFBQLU",
+   "titre_fil": "Trimaran sailing by the coast of Zadar - Croatia",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/182ouct/",
+   "videos": [
+    "p3sLRoFBQLU"
+   ]
+  },
+  "reddit:184jenp": {
+   "auteur": "reddit:Illustrious_Two_4234",
+   "communaute": "r/sailing",
+   "date": 1701029151,
+   "fil": "reddit:184jenp",
+   "id": "reddit:184jenp",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/CdSsjfg4Z4Y?feature=shared\n[removed]",
+   "titre_fil": "The Final Deadly Voyage of La Seyne: Drowned and Mauled",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/184jenp/",
+   "videos": [
+    "CdSsjfg4Z4Y"
+   ]
+  },
   "reddit:1859rxr": {
    "auteur": "reddit:shahriasarkar",
    "communaute": "r/sailboats",
@@ -1952,6 +2016,22 @@
    "url": "https://www.reddit.com/r/liveaboard/comments/185bhwi/",
    "videos": [
     "Mzkh_vyLxVw"
+   ]
+  },
+  "reddit:185eiak": {
+   "auteur": "reddit:switch8000",
+   "communaute": "r/sailing",
+   "date": 1701121059,
+   "fil": "reddit:185eiak",
+   "id": "reddit:185eiak",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=VfVUj5QiA0g",
+   "titre_fil": "2nd stolen yacht from this summer has been found, \"MISCHIEF\"",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/185eiak/",
+   "videos": [
+    "VfVUj5QiA0g"
    ]
   },
   "reddit:188opn5": {
@@ -1986,6 +2066,102 @@
     "GKylJ6GsfAg"
    ]
   },
+  "reddit:18a9hcv": {
+   "auteur": "reddit:fragglerock",
+   "communaute": "r/sailing",
+   "date": 1701654948,
+   "fil": "reddit:18a9hcv",
+   "id": "reddit:18a9hcv",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=Tv0RYwiQ6VM",
+   "titre_fil": "Mini Transat 2023 - Leg 1 - AUT 980 Mojo",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/18a9hcv/",
+   "videos": [
+    "Tv0RYwiQ6VM"
+   ]
+  },
+  "reddit:18bgp51": {
+   "auteur": "reddit:sk_833",
+   "communaute": "r/sailing",
+   "date": 1701795858,
+   "fil": "reddit:18bgp51",
+   "id": "reddit:18bgp51",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=DhDiuoNVeWY&t=1s",
+   "titre_fil": "Sailing a tall ship 😲",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/18bgp51/",
+   "videos": [
+    "DhDiuoNVeWY"
+   ]
+  },
+  "reddit:18bgrvc": {
+   "auteur": "reddit:Ambitious-Ad1188",
+   "communaute": "r/sailing",
+   "date": 1701796060,
+   "fil": "reddit:18bgrvc",
+   "id": "reddit:18bgrvc",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=DhDiuoNVeWY&t=1s",
+   "titre_fil": "Crossing the Pacific",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/18bgrvc/",
+   "videos": [
+    "DhDiuoNVeWY"
+   ]
+  },
+  "reddit:18bss00": {
+   "auteur": "reddit:YuktaGede",
+   "communaute": "r/sailing",
+   "date": 1701827473,
+   "fil": "reddit:18bss00",
+   "id": "reddit:18bss00",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/IG0oP2_NhMc",
+   "titre_fil": "sailing with hot chic",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/18bss00/",
+   "videos": [
+    "IG0oP2_NhMc"
+   ]
+  },
+  "reddit:18chvg8": {
+   "auteur": "reddit:DKsuperSailor",
+   "communaute": "r/sailing",
+   "date": 1701906366,
+   "fil": "reddit:18chvg8",
+   "id": "reddit:18chvg8",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=-wZVIk-UVPc&feature=shared",
+   "titre_fil": "Salona 40 for sale",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/18chvg8/",
+   "videos": [
+    "-wZVIk-UVPc"
+   ]
+  },
+  "reddit:18d0sa8": {
+   "auteur": "reddit:winkydevil",
+   "communaute": "r/sailing",
+   "date": 1701970379,
+   "fil": "reddit:18d0sa8",
+   "id": "reddit:18d0sa8",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/HG6JWj5wfJA?si=CuoIMZb_bw-Rgxdy&t=952",
+   "titre_fil": "Straight to the bottom of the ocean",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/18d0sa8/",
+   "videos": [
+    "HG6JWj5wfJA"
+   ]
+  },
   "reddit:18dhp9o": {
    "auteur": "reddit:Glad_Distance9422",
    "communaute": "r/liveaboard",
@@ -2000,6 +2176,102 @@
    "url": "https://www.reddit.com/r/liveaboard/comments/18dhp9o/",
    "videos": [
     "yh7KajzyyFA"
+   ]
+  },
+  "reddit:18dq0h6": {
+   "auteur": "reddit:unitoo1",
+   "communaute": "r/sailing",
+   "date": 1702051409,
+   "fil": "reddit:18dq0h6",
+   "id": "reddit:18dq0h6",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=ikASENH53MI&si=gN4wDn4Y-ahpChM6",
+   "titre_fil": "Free 5mm Tennis Bracelet Giveaway! Jewelry Giveaway 10! I would love to sail with this on my wrist",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/18dq0h6/",
+   "videos": [
+    "ikASENH53MI"
+   ]
+  },
+  "reddit:18f1wq2": {
+   "auteur": "reddit:iron82",
+   "communaute": "r/sailing",
+   "date": 1702208824,
+   "fil": "reddit:18f1wq2",
+   "id": "reddit:18f1wq2",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://m.youtube.com/live/CalVs7wy3Eg?si=bL4dhAhKaCLOJ2Gx&t=78m50s\n[removed]",
+   "titre_fil": "SailGP: 3 boat overlap at the final line!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/18f1wq2/",
+   "videos": [
+    "CalVs7wy3Eg"
+   ]
+  },
+  "reddit:18g7z4p": {
+   "auteur": "reddit:SensibleCreeper",
+   "communaute": "r/sailing",
+   "date": 1702338327,
+   "fil": "reddit:18g7z4p",
+   "id": "reddit:18g7z4p",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=WiB7LwIduMg&ab_channel=Manu%26Max",
+   "titre_fil": "New channel actually fun to watch - Manu & Max",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/18g7z4p/",
+   "videos": [
+    "WiB7LwIduMg"
+   ]
+  },
+  "reddit:18gc9up": {
+   "auteur": "reddit:From_Gaming_w_Love",
+   "communaute": "r/sailing",
+   "date": 1702351146,
+   "fil": "reddit:18gc9up",
+   "id": "reddit:18gc9up",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/R70aBtPaPYU?si=LnPVJj5-cAch4sp8\n[deleted]",
+   "titre_fil": "A fun sailing / adventure montage from the west coast of Canada. Whales, waves and a little bit of \"after burner.\"",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/18gc9up/",
+   "videos": [
+    "R70aBtPaPYU"
+   ]
+  },
+  "reddit:18gcamk": {
+   "auteur": "reddit:From_Gaming_w_Love",
+   "communaute": "r/sailing",
+   "date": 1702351218,
+   "fil": "reddit:18gcamk",
+   "id": "reddit:18gcamk",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/R70aBtPaPYU?si=LnPVJj5-cAch4sp8",
+   "titre_fil": "A fun sailing / adventure montage on the west coast of Canada: Waves, whales and of course a little bit of \"afterburner!\"",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/18gcamk/",
+   "videos": [
+    "R70aBtPaPYU"
+   ]
+  },
+  "reddit:18gijr4": {
+   "auteur": "reddit:creativefarhan",
+   "communaute": "r/sailing",
+   "date": 1702375363,
+   "fil": "reddit:18gijr4",
+   "id": "reddit:18gijr4",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=8tp1f8nQwYc",
+   "titre_fil": "Installing a Lowrance Depth Sounder as a GPS in the New Boat!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/18gijr4/",
+   "videos": [
+    "8tp1f8nQwYc"
    ]
   },
   "reddit:18gxoum": {
@@ -2962,6 +3234,70 @@
    "url": "https://www.reddit.com/r/sailing/comments/1yb7gjn/_/19tj26ck58a3m/",
    "videos": [
     "ErwBXJLdJ0I"
+   ]
+  },
+  "reddit:19ttjvrenzqjl": {
+   "auteur": "reddit:-AllStar-",
+   "communaute": "r/sailboats",
+   "date": 1796746428,
+   "fil": "reddit:1yfvmrw",
+   "id": "reddit:19ttjvrenzqjl",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Commentary and camera work along the lines of Awesome Aussie Skiffs.  https://youtu.be/lExYNrpICW0?si=cYJ7sEEWYKkNl3Fv",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/sailboats/comments/1yfvmrw/_/19ttjvrenzqjl/",
+   "videos": [
+    "lExYNrpICW0"
+   ]
+  },
+  "reddit:19twncms7bsbl": {
+   "auteur": "reddit:SVAuspicious",
+   "communaute": "r/sailing",
+   "date": 1796896376,
+   "fil": "reddit:1yh240b",
+   "id": "reddit:19twncms7bsbl",
+   "mots": [],
+   "source": "reddit",
+   "texte": "I've delivered boats with owners including toddlers. It's work. Never ever outside the cabin without a life jacket. No exceptions. Don't leave the sliding door (assuming catamaran) open without the toddler in a life jacket. The kid is going to end up in the water getting in or out of the dinghy at least once. Consider a tether. \n\n[Pets are worse](https://www.youtube.com/watch?v=oR1WIIEQAzw). Dogs are the worst of those. \n\nI made tortellini soup a couple of days ago that came out great. Going straight into the \"working\" section of my personal cookbook. No meat but not vegetarian without subbing the chicken stock with vegetable stock. Going to experiment with bulk sausage next. All completely shelf stable except for sausage. Barilla makes very good dried tortellini. \n\nProvisioning packages from charter companies are generally poor. Online shopping for curbside pickup is the silver lining of COVID. A little time with Google and Google Maps to track down options, sign up for an account, and go to town. This turns a two or three person job for half a day into one person for an hour. \n\nYou can rotate cooking duties or have any other plan you like, but one person needs to be designated purser. Purser makes sure allergies, restrictions, and preferences are accounted for. If someone wants a particular flavor of some bougie chip then get it. Purser is in charge of what is stored where. One person needs to know where everything is. \n\nSmall counters make *mise en place* even more importa […]",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/sailing/comments/1yh240b/_/19twncms7bsbl/",
+   "videos": [
+    "oR1WIIEQAzw"
+   ]
+  },
+  "reddit:19tyr6ghp5twk": {
+   "auteur": "reddit:PermanentRoundFile",
+   "communaute": "r/sailing",
+   "date": 1796998382,
+   "fil": "reddit:1yib3nb",
+   "id": "reddit:19tyr6ghp5twk",
+   "mots": [],
+   "source": "reddit",
+   "texte": "I've thought about this at length because I have AuDHD and one of my special interests is firearms.\n\nSo basically the head sail excludes putting anything on foredeck, so you're pretty much left with waist gunners and maybe an aft gunner like a helicopter.\n\nSo replace your lifeline posts right in front of the cockpit with pintle mounts and get a couple of extra hands and get to work lol. Get an M240 for that modern feel, M60 if you're feeling 'Nam, or an M134 if you want to remind people of a [Navy SWCC boat](https://youtube.com/shorts/4BykU5S3O9M?is=QcT8h3eYtuSkRWvh)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/sailing/comments/1yib3nb/_/19tyr6ghp5twk/",
+   "videos": [
+    "4BykU5S3O9M"
+   ]
+  },
+  "reddit:19tzvh2ipamkg": {
+   "auteur": "reddit:LegitMeatPuppet",
+   "communaute": "r/sailing",
+   "date": 1797052587,
+   "fil": "reddit:1yicc6p",
+   "id": "reddit:19tzvh2ipamkg",
+   "mots": [],
+   "source": "reddit",
+   "texte": "There are tons of other posts like this, I’d start by doing some searches. \n\nSailing and cruising isn’t rocket science but quite expensive and the various skills needed take years to learn. Plus, many people get motion sickness which ends the fantasy very quickly. RVing was way easier and cheaper than living in a boat. You can pull over and just sort out life in a Van or RV, that isn’t the case on the water.\n\nI think this is one of the best and most honest short takes on the reality of cruising if you are not independently wealthy. \n\nhttps://youtube.com/shorts/55OnAFtNhcQ?is=N8tdFOVmOL8Vlwh0",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/sailing/comments/1yicc6p/_/19tzvh2ipamkg/",
+   "videos": [
+    "55OnAFtNhcQ"
    ]
   },
   "reddit:1abn8w6": {
@@ -14996,6 +15332,38 @@
    "url": "https://www.reddit.com/r/sailing/comments/1yenvi8/",
    "videos": [
     "hE1JvvU0MBE"
+   ]
+  },
+  "reddit:1yghonh": {
+   "auteur": "reddit:planeray",
+   "communaute": "r/sailing",
+   "date": 1796791606,
+   "fil": "reddit:1yghonh",
+   "id": "reddit:1yghonh",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/live/rickUw4zE9g?si=2zKNYn6Mo8gPTqza&t=271",
+   "titre_fil": "2026 SOLAS Big Boat Challenge - Maxi's lead up race to Sydney Hobart",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/1yghonh/",
+   "videos": [
+    "rickUw4zE9g"
+   ]
+  },
+  "reddit:1ykr8zk": {
+   "auteur": "reddit:JohnHuffYT",
+   "communaute": "r/sailing",
+   "date": 1797265835,
+   "fil": "reddit:1ykr8zk",
+   "id": "reddit:1ykr8zk",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/qovDjDqMvOQ",
+   "titre_fil": "It turns out that small craft advisories are no joke 😬",
+   "type": "article",
+   "url": "https://www.reddit.com/r/sailing/comments/1ykr8zk/",
+   "videos": [
+    "qovDjDqMvOQ"
    ]
   },
   "reddit:28slfn": {
@@ -28365,6 +28733,38 @@
     "EZ5o4o7WDkA"
    ]
   },
+  "reddit:gt83yxr": {
+   "auteur": "reddit:DavidMcConnor",
+   "communaute": "r/SailboatCruising",
+   "date": 1617434585,
+   "fil": "reddit:miyirj",
+   "id": "reddit:gt83yxr",
+   "mots": [],
+   "source": "reddit",
+   "texte": "[Erik Aanderaa](https://www.youtube.com/watch?v=-GP4pQA9zlM&list=PL8OQtJhPF9u5l7B5tlwpb9Ioci1T5M2uT) is leagues above the rest of the channels I've seen",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/SailboatCruising/comments/miyirj/_/gt83yxr/",
+   "videos": [
+    "-GP4pQA9zlM"
+   ]
+  },
+  "reddit:gtar9oe": {
+   "auteur": "reddit:slimsalmon",
+   "communaute": "r/SailboatCruising",
+   "date": 1617495278,
+   "fil": "reddit:miyirj",
+   "id": "reddit:gtar9oe",
+   "mots": [],
+   "source": "reddit",
+   "texte": "If you like this channel you might also appreciate Ocean Adventures with Sophie and Chris.  Hard to top the production quality of Erik's videos, but it's pure sailing in extreme conditions and their boat is a freaking beast: https://youtu.be/fC8Xj9Wtk-8",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/SailboatCruising/comments/miyirj/_/gtar9oe/",
+   "videos": [
+    "fC8Xj9Wtk-8"
+   ]
+  },
   "reddit:gtnbmm": {
    "auteur": "reddit:VernonDeck",
    "communaute": "r/SailboatCruising",
@@ -28379,6 +28779,38 @@
    "url": "https://www.reddit.com/r/SailboatCruising/comments/gtnbmm/",
    "videos": [
     "UMgeQMEITFE"
+   ]
+  },
+  "reddit:gtyl0ds": {
+   "auteur": "reddit:wlll",
+   "communaute": "r/SailboatCruising",
+   "date": 1617993465,
+   "fil": "reddit:mn3adn",
+   "id": "reddit:gtyl0ds",
+   "mots": [],
+   "source": "reddit",
+   "texte": "You don't put [speed holes](https://www.youtube.com/watch?v=G3ja6Hn8ps4) in it?",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/SailboatCruising/comments/mn3adn/_/gtyl0ds/",
+   "videos": [
+    "G3ja6Hn8ps4"
+   ]
+  },
+  "reddit:gtzm2fg": {
+   "auteur": "reddit:DangerHawk",
+   "communaute": "r/SailboatCruising",
+   "date": 1618011565,
+   "fil": "reddit:mn3adn",
+   "id": "reddit:gtzm2fg",
+   "mots": [],
+   "source": "reddit",
+   "texte": "By Fairing I mean use [this stuff \\(or something similar\\)](https://www.totalboat.com/product/polyester-fairing-compound/). You can sand that to 220, 320 if you're feeling like a perfectionist. Then apply an [epoxy Barrier Coat](https://www.totalboat.com/product/totalprotect/) as a primer, then Antifoul.\n\n[Here's a link to Sail Life and how he fairs](https://www.youtube.com/watch?v=KkTKQmcXDJg). Dude is suuuper knowledgeable.",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/SailboatCruising/comments/mn3adn/_/gtzm2fg/",
+   "videos": [
+    "KkTKQmcXDJg"
    ]
   },
   "reddit:gu0zrm": {
@@ -28411,6 +28843,22 @@
    "url": "https://www.reddit.com/r/SailboatCruising/comments/gu16bf/",
    "videos": [
     "ys6y-9YFssI"
+   ]
+  },
+  "reddit:gu8tz2f": {
+   "auteur": "reddit:Moratamor",
+   "communaute": "r/SailboatCruising",
+   "date": 1618228692,
+   "fil": "reddit:mozgd9",
+   "id": "reddit:gu8tz2f",
+   "mots": [],
+   "source": "reddit",
+   "texte": "I've seen a recent [O'Kelly's](https://www.youtube.com/watch?v=_RbPfndEjR4) video which compares a Neel trimanaran favourably against catamarans for comfort.",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/SailboatCruising/comments/mozgd9/_/gu8tz2f/",
+   "videos": [
+    "_RbPfndEjR4"
    ]
   },
   "reddit:gub2fb": {
@@ -36803,6 +37251,22 @@
     "3VoikE3i34A"
    ]
   },
+  "reddit:lj2qx93": {
+   "auteur": "reddit:LorPorLM",
+   "communaute": "r/liveaboard",
+   "date": 1724176213,
+   "fil": "reddit:1ew6jil",
+   "id": "reddit:lj2qx93",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Check out this video by this couple up in Canada (Blue Moon Life).  They initially installed Reflectix, but later opted for much cheaper floor foam panels (with the puzzle-shaped interlocking edges). They used these panels both on the floor and on the walls of the V-berth. They also bought a small dehumidifier: \n\n[https://www.youtube.com/watch?v=UErpND6wiPY&list=PLMG8gq\\_JlfpskpeDYfA5XmON3tfQXpnTH&index=9&t=173s](https://www.youtube.com/watch?v=UErpND6wiPY&list=PLMG8gq_JlfpskpeDYfA5XmON3tfQXpnTH&index=9&t=173s)\n\nYou can also see their earlier videos on their YouTube channel.",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/liveaboard/comments/1ew6jil/_/lj2qx93/",
+   "videos": [
+    "UErpND6wiPY"
+   ]
+  },
   "reddit:lje2p8": {
    "auteur": "reddit:SailingPivo",
    "communaute": "r/SailboatCruising",
@@ -36881,6 +37345,38 @@
    "url": "https://www.reddit.com/r/SailboatCruising/comments/ljxlq3/",
    "videos": [
     "4XQFZPgDlCw"
+   ]
+  },
+  "reddit:lk2m6q6": {
+   "auteur": "reddit:kdjfsk",
+   "communaute": "r/liveaboard",
+   "date": 1724705319,
+   "fil": "reddit:1f1ynhn",
+   "id": "reddit:lk2m6q6",
+   "mots": [],
+   "source": "reddit",
+   "texte": "here is a relevant youtube, where a couple talks about doing that, the whole process. tl;dr: its doable, but takes a long time, lots of red tape and hassle.\n\nhttps://m.youtube.com/watch?v=T86bgoh2KGE&pp=ygUXYm9hdCBsb2FuIGZvciBjYXRhbWFyYW4%3D",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/liveaboard/comments/1f1ynhn/_/lk2m6q6/",
+   "videos": [
+    "T86bgoh2KGE"
+   ]
+  },
+  "reddit:lk4mov8": {
+   "auteur": "reddit:CMDR_Mal_Reynolds",
+   "communaute": "r/liveaboard",
+   "date": 1724733700,
+   "fil": "reddit:1f27lhj",
+   "id": "reddit:lk4mov8",
+   "mots": [],
+   "source": "reddit",
+   "texte": "It'll help, as would any airtight container, better with desiccant.\n\nIf you want something more robust, have a look at this https://www.youtube.com/watch?v=OPckpjBSAOw Note that it doesn't have to be a massive desktop, just an airtight, water cooled setup, you could just as easily shrink it and stick your laptop in it.",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/liveaboard/comments/1f27lhj/_/lk4mov8/",
+   "videos": [
+    "OPckpjBSAOw"
    ]
   },
   "reddit:lk92ce": {
@@ -37187,6 +37683,22 @@
     "88brhzBxcPE"
    ]
   },
+  "reddit:lo00r3g": {
+   "auteur": "reddit:Janktronic",
+   "communaute": "r/liveaboard",
+   "date": 1726804265,
+   "fil": "reddit:1fk5sy1",
+   "id": "reddit:lo00r3g",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Clark just put out a new video about 5 days ago going over the feature with the new guy running it.  It looks pretty good and they are working on putting out a sled version.\n\nhttps://www.youtube.com/watch?v=w3pjAjWnHg8",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/liveaboard/comments/1fk5sy1/_/lo00r3g/",
+   "videos": [
+    "w3pjAjWnHg8"
+   ]
+  },
   "reddit:lodu2y": {
    "auteur": "reddit:SV_Yemoja",
    "communaute": "r/SailboatCruising",
@@ -37251,6 +37763,38 @@
    "url": "https://www.reddit.com/r/SailboatCruising/comments/1fn3244/_/lofytab/",
    "videos": [
     "mQbh7UNCZdc"
+   ]
+  },
+  "reddit:lohkjiu": {
+   "auteur": "reddit:REEL-MULLINS",
+   "communaute": "r/liveaboard",
+   "date": 1727072501,
+   "fil": "reddit:1fndh1f",
+   "id": "reddit:lohkjiu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Here you go: https://youtu.be/zgUvwcU6P7I?si=4Ytn5TZKJDTV4Ysu",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/liveaboard/comments/1fndh1f/_/lohkjiu/",
+   "videos": [
+    "zgUvwcU6P7I"
+   ]
+  },
+  "reddit:loki1p7": {
+   "auteur": "reddit:SVAuspicious",
+   "communaute": "r/liveaboard",
+   "date": 1727117841,
+   "fil": "reddit:1fnqrig",
+   "id": "reddit:loki1p7",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Then, [there is Roger](https://www.youtube.com/watch?v=oR1WIIEQAzw).",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/liveaboard/comments/1fnqrig/_/loki1p7/",
+   "videos": [
+    "oR1WIIEQAzw"
    ]
   },
   "reddit:lonwbkb": {

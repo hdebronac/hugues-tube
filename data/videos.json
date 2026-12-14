@@ -643,6 +643,13 @@
   "url_chaine": "https://www.youtube.com/@RyanLPeterman",
   "verifie_le": 1794128561
  },
+ "AnUH-wLTizU": {
+  "chaine": "AI Engineer",
+  "etat": "disponible",
+  "titre": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+  "url_chaine": "https://www.youtube.com/@aiDotEngineer",
+  "verifie_le": 1797282157
+ },
  "AoLk2Y-vdqM": {
   "chaine": "voiliertao",
   "etat": "disponible",
@@ -776,6 +783,13 @@
   "url_chaine": "https://www.youtube.com/@aiDotEngineer",
   "verifie_le": 1794128561
  },
+ "DHNFtd0yfds": {
+  "chaine": "Pretrained",
+  "etat": "disponible",
+  "titre": "The MIT Mathematician Who Verified Claude’s Riemann Proof",
+  "url_chaine": "https://www.youtube.com/@pretrainedpod",
+  "verifie_le": 1797282157
+ },
  "DIernxr0JQQ": {
   "chaine": "sentdex",
   "etat": "disponible",
@@ -803,6 +817,13 @@
   "titre": "The ultimate cruising dinghy? - Testing Mary's SCAMP",
   "url_chaine": "https://www.youtube.com/@RogerRoving",
   "verifie_le": 1794217786
+ },
+ "DhDiuoNVeWY": {
+  "chaine": "Malin Kvamme",
+  "etat": "disponible",
+  "titre": "Sailing Across the Pacific",
+  "url_chaine": "https://www.youtube.com/@malinkvamme",
+  "verifie_le": 1797282157
  },
  "Dk36u4NGeSU": {
   "chaine": "bycloud",
@@ -887,6 +908,13 @@
   "titre": "How I use LLMs",
   "url_chaine": "https://www.youtube.com/@AndrejKarpathy",
   "verifie_le": 1794128561
+ },
+ "EXoP18t1tFI": {
+  "chaine": "Bright Mirror",
+  "etat": "disponible",
+  "titre": "Nothing Went Foom!",
+  "url_chaine": "https://www.youtube.com/@brightmirrorofficial",
+  "verifie_le": 1797282157
  },
  "EYDrSSEP0h0": {
   "chaine": "LiveKit",
@@ -1679,6 +1707,13 @@
   "url_chaine": "https://www.youtube.com/@RyanAndMattDataScience",
   "verifie_le": 1796657733
  },
+ "TjZBTDzGeGg": {
+  "chaine": "MIT OpenCourseWare",
+  "etat": "disponible",
+  "titre": "1. Introduction and Scope",
+  "url_chaine": "https://www.youtube.com/@mitocw",
+  "verifie_le": 1797282157
+ },
  "To5nrYqvR44": {
   "chaine": "Claude",
   "etat": "disponible",
@@ -1692,6 +1727,13 @@
   "titre": "The CUDA hour is Late. Also, Who Made the R9700 this fast?",
   "url_chaine": "https://www.youtube.com/@Level1Techs",
   "verifie_le": 1794833521
+ },
+ "U-RBNbr5TYA": {
+  "chaine": "Cool Worlds",
+  "etat": "disponible",
+  "titre": "Claude is Detecting Exoplanets?!",
+  "url_chaine": "https://www.youtube.com/@CoolWorldsLab",
+  "verifie_le": 1797282157
  },
  "U-Rqv9dOB1U": {
   "chaine": "Eric Morrison",
@@ -1713,6 +1755,13 @@
   "titre": "The Morse Code Hack That Made an AI Agent Spend $200,000",
   "url_chaine": "https://www.youtube.com/@DavesGarage",
   "verifie_le": 1794128561
+ },
+ "USKD3vPD6ZA": {
+  "chaine": "Michael Reeves",
+  "etat": "disponible",
+  "titre": "I Gave My Goldfish $50,000 to Trade Stocks",
+  "url_chaine": "https://www.youtube.com/@MichaelReeves",
+  "verifie_le": 1797282157
  },
  "UV1V9-nnaAs": {
   "chaine": "NathanielsCAD",
@@ -2323,6 +2372,13 @@
   "url_chaine": "https://www.youtube.com/@BostonDynamics",
   "verifie_le": 1794128561
  },
+ "drOg1MMECHI": {
+  "chaine": "60 Minutes",
+  "etat": "disponible",
+  "titre": "Extended Interview: Anthropic CEO Dario Amodei",
+  "url_chaine": "https://www.youtube.com/@60minutes",
+  "verifie_le": 1797282157
+ },
  "dutyOc_cAEU": {
   "chaine": "Visual Studio Code",
   "etat": "disponible",
@@ -2834,6 +2890,13 @@
   "url_chaine": "https://www.youtube.com/@IYCvideos",
   "verifie_le": 1794217786
  },
+ "o37JZt6qj-4": {
+  "chaine": "CodeWithCris",
+  "etat": "disponible",
+  "titre": "System Design of Claude Code: How AI Coding Agents Work Under the Hood",
+  "url_chaine": "https://www.youtube.com/@codewithcris",
+  "verifie_le": 1797282157
+ },
  "o4-YnLpLgtk": {
   "chaine": "Kalman Reti",
   "etat": "disponible",
@@ -3086,6 +3149,13 @@
   "url_chaine": "https://www.youtube.com/@ArminRonacher",
   "verifie_le": 1794128561
  },
+ "sWw4bSrriDE": {
+  "chaine": "Raymond Van",
+  "etat": "disponible",
+  "titre": "I Built An AI Companion That Actually Feels Alive. Here's How.",
+  "url_chaine": "https://www.youtube.com/@raymond-van",
+  "verifie_le": 1797282157
+ },
  "smgWTtFuk3U": {
   "chaine": "SV Panope",
   "etat": "disponible",
@@ -3211,6 +3281,13 @@
   "titre": "Introducing A New Mode",
   "url_chaine": "https://www.youtube.com/@mesmertech",
   "verifie_le": 1794128561
+ },
+ "uJblcC4lKYw": {
+  "chaine": "ege e/acc",
+  "etat": "disponible",
+  "titre": "The cure for AI slop is a 1986 aircraft manual",
+  "url_chaine": "https://www.youtube.com/@woosal",
+  "verifie_le": 1797282157
  },
  "uRuLgar5XZw": {
   "chaine": "The Pragmatic Engineer",

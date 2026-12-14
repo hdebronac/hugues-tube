@@ -1,24 +1,24 @@
 {
  "curseurs": {
   "AI_Agents|posts": {
-   "plus_ancien": 1771951339,
-   "plus_recent": 1796657390
+   "plus_ancien": 1771337696,
+   "plus_recent": 1797282349
   },
   "ClaudeAI|posts": {
    "plus_ancien": 1785772582,
-   "plus_recent": 1796657802
+   "plus_recent": 1797281869
   },
   "LocalLLaMA|posts": {
    "plus_ancien": 1776153437,
-   "plus_recent": 1796657736
+   "plus_recent": 1796979897
   },
   "n8n|comments": {
-   "plus_ancien": 1777195369,
-   "plus_recent": 1796658314
+   "plus_ancien": 1776679381,
+   "plus_recent": 1797279959
   },
   "n8n|posts": {
-   "plus_ancien": 1737190096,
-   "plus_recent": 1796655306
+   "plus_ancien": 1701740446,
+   "plus_recent": 1797279958
   }
  },
  "elements": {
@@ -135,6 +135,950 @@
     "7_PeuTsx7UM",
     "DkV7ztrhLh8",
     "TZ43SRdTMs0"
+   ]
+  },
+  "reddit:1dgik58": {
+   "auteur": "reddit:Lets_Automate_it",
+   "communaute": "r/n8n",
+   "date": 1718459855,
+   "fil": "reddit:1dgik58",
+   "id": "reddit:1dgik58",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1dgik58/part_1_of_a_3part_mini_course_on_building_your/\n# The next Let's Automate it video has been posted.\n\n[https://youtu.be/tWrBy-AkbhI](https://youtu.be/tWrBy-AkbhI?fbclid=IwZXh0bgNhZW0CMTAAAR0JJcacljeCrHK2Ze-495NI_6Qu5u-I_3a2NOkerjoC5kUxGuI3o4Jl9tA_aem_ZmFrZWR1bW15MTZieXRlcw)\n\nIn this 3 part course, I'll take you step-by-step through creating a Telegram chat bot that provides the latest weather updates for your city on demand.\n\nThis mini course is perfect for you if:\n\n* You're curious about using automations and AI in your business\n* You want to start an AI and Automation agency\n* You love creating and building cool stuff!\n* You want to create automations to make life and business easier\n\nTogether, we'll build an awesome weather bot that will showcase the basics of n8n.\n\nBy the end of this 3 part series, you'll have a solid understanding of how n8n works, empowering you to create more complex automations in the future.\n\nPart 1 of a 3-part mini course on building your own automations with n8n\n\nThe next Let's Automate it video has been posted.\n\n[https://youtu.be/tWrBy-AkbhI](https://youtu.be/tWrBy-AkbhI?fbclid=IwZXh0bgNhZW0CMTAAAR0JJcacljeCrHK2Ze-495NI_6Qu5u-I_3a2NOkerjoC5kUxGuI3o4Jl9tA_aem_ZmFrZWR1bW15MTZieXRlcw)\n\nIn this 3 part course, we'll take I'll step-by-step through creating a Telegram chat bot that provides the latest weather updates for your city on demand.\n\nThis mini course is perfect for you if:\n\n* You're curious about usin […]",
+   "titre_fil": "Part 1 of a 3-part mini course on building your own automations with n8n",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1dgik58/",
+   "videos": [
+    "tWrBy-AkbhI"
+   ]
+  },
+  "reddit:1dky552": {
+   "auteur": "reddit:SavageImperol",
+   "communaute": "r/n8n",
+   "date": 1718954492,
+   "fil": "reddit:1dky552",
+   "id": "reddit:1dky552",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1dky552/automating_workflow_documentation_using_ai/\n[https://youtu.be/i4CzLdOzlN0?si=U7b06kZbpqyrkXey](https://youtu.be/i4CzLdOzlN0?si=U7b06kZbpqyrkXey)\n\nThis videos shows how you can automatically generate documentation for your n8n workflows",
+   "titre_fil": "Automating workflow documentation using AI",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1dky552/",
+   "videos": [
+    "i4CzLdOzlN0"
+   ]
+  },
+  "reddit:1dn9urf": {
+   "auteur": "reddit:Lets_Automate_it",
+   "communaute": "r/n8n",
+   "date": 1719223291,
+   "fil": "reddit:1dn9urf",
+   "id": "reddit:1dn9urf",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1dn9urf/part_2_of_a_3part_mini_course_on_building_your/\n🌟 n8n Mini Course Part 2: Building a Telegram Weather Bot with n8n 🌟\n\nPart 2 of our exciting 3-part mini course on building your own automation with n8n! 🚀 In this video, we will continue our journey by taking you step-by-step through the creation of a Telegram chat bot that delivers the latest weather updates for your city on demand. 🌦️❄️\n\n[https://www.youtube.com/watch?v=5CeLO-OXdR8](https://www.youtube.com/watch?v=5CeLO-OXdR8)\n\nIn this 3 part course, I'll take you step-by-step through creating a Telegram chat bot that provides the latest weather updates for your city on demand.\n\nThis mini course is perfect for you if:\n\n* You're curious about using automations and AI in your business\n* You want to start an AI and Automation agency\n* You love creating and building cool stuff!\n* You want to create automations to make life and business easier\n\nTogether, we'll build an awesome weather bot that will showcase the basics of n8n.\n\nBy the end of this 3 part series, you'll have a solid understanding of how n8n works, empowering you to create more complex automations in the future.\n\nhttps://preview.redd.it/ej5k8miith8d1.png?width=1280&format=png&auto=webp&s=0c4ac4e3592f661bc6754c4da5311b2a6888ebbb",
+   "titre_fil": "Part 2 of a 3-part mini course on building your own automations with n8n",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1dn9urf/",
+   "videos": [
+    "5CeLO-OXdR8"
+   ]
+  },
+  "reddit:1e28ogk": {
+   "auteur": "reddit:Lets_Automate_it",
+   "communaute": "r/n8n",
+   "date": 1720871806,
+   "fil": "reddit:1e28ogk",
+   "id": "reddit:1e28ogk",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1e28ogk/stepbystep_guide_how_to_post_to_facebook_via_n8n/\nLatest video for Let's Automate It.   \n  \nIt's a prep video for a future video on how to generate and post high quality social media content via automation.  \n  \nThis video tackles the tricky task of getting access credentials for facebook.   \n  \n[https://youtu.be/ljEuuMfbjCc](https://youtu.be/ljEuuMfbjCc)\n\nhttps://preview.redd.it/qvujvwcdz9cd1.jpg?width=1280&format=pjpg&auto=webp&s=46b69c6c4357ba3afe3de22acccd0dfad56d6a0b",
+   "titre_fil": "Step-by-Step Guide: How to post to Facebook via n8n automations",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1e28ogk/",
+   "videos": [
+    "ljEuuMfbjCc"
+   ]
+  },
+  "reddit:1f8qrf9": {
+   "auteur": "reddit:EbbConstant4162",
+   "communaute": "r/n8n",
+   "date": 1725449005,
+   "fil": "reddit:1f8qrf9",
+   "id": "reddit:1f8qrf9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=n8MxjRtaXeQ&list=PLlET0GsrLUL7Ja8Hv6Ra6bdBHENj-ODwF&index=1",
+   "titre_fil": "AI Sprint Day 2: GitHub Profile #AI Analyzer with n8n and WeWeb\n",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1f8qrf9/",
+   "videos": [
+    "n8MxjRtaXeQ"
+   ]
+  },
+  "reddit:1fdej90": {
+   "auteur": "reddit:EbbConstant4162",
+   "communaute": "r/n8n",
+   "date": 1725963877,
+   "fil": "reddit:1fdej90",
+   "id": "reddit:1fdej90",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=B4XEIw-K2Q8",
+   "titre_fil": "AI Sprint Day 8: StarLens Product Hunt launch, Tackling LLM Rate-Limits [Update #04]\n",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1fdej90/",
+   "videos": [
+    "B4XEIw-K2Q8"
+   ]
+  },
+  "reddit:1fg8kfr": {
+   "auteur": "reddit:Fatso_Wombat",
+   "communaute": "r/n8n",
+   "date": 1726269916,
+   "fil": "reddit:1fg8kfr",
+   "id": "reddit:1fg8kfr",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1fg8kfr/best_youtube_channels_and_tutorials/\nI'm coming over from make.com and am building my library of how-to's with the best youtube n8n'ers. \n\nWho are you favourites? \n\nThis bloke is mine: https://www.youtube.com/watch?v=dq9CtjloFAs\n\nI'd appreciate other's recommended YouTubers too.",
+   "titre_fil": "Best youtube channels and tutorials",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1fg8kfr/",
+   "videos": [
+    "dq9CtjloFAs"
+   ]
+  },
+  "reddit:1fidyw9": {
+   "auteur": "reddit:workflowsy",
+   "communaute": "r/n8n",
+   "date": 1726515982,
+   "fil": "reddit:1fidyw9",
+   "id": "reddit:1fidyw9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=TdW3gVkSVtI",
+   "titre_fil": "Creating Landing Page Content with n8n",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1fidyw9/",
+   "videos": [
+    "TdW3gVkSVtI"
+   ]
+  },
+  "reddit:1fmcvz3": {
+   "auteur": "reddit:SavageImperol",
+   "communaute": "r/n8n",
+   "date": 1726952635,
+   "fil": "reddit:1fmcvz3",
+   "id": "reddit:1fmcvz3",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1fmcvz3/showcasing_a_clickup_agent_at_work/\nThis is a video showcasing clickup agents at work\n\n [https://youtu.be/2ehfR493\\_us](https://youtu.be/2ehfR493_us)",
+   "titre_fil": "Showcasing a Clickup agent at work",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1fmcvz3/",
+   "videos": [
+    "2ehfR493_us"
+   ]
+  },
+  "reddit:1foe8xz": {
+   "auteur": "reddit:HaveFunUntil",
+   "communaute": "r/n8n",
+   "date": 1727189138,
+   "fil": "reddit:1foe8xz",
+   "id": "reddit:1foe8xz",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1foe8xz/summarization_quality_difference_between_n8n_and/\nHi, I am a newbie. I used the [Run ALL Your AI Locally in Minutes (LLMs, RAG, and more)](https://www.youtube.com/watch?v=V_0dNE-H2gw&t=302s) video in order to create the workflow for n8n RAG using Google Drive as repository. It referenced the official n8n github project [n8n-io/self-hosted-ai-starter-kit](https://github.com/n8n-io/self-hosted-ai-starter-kit). It all works wonderfully, but the summarization reports I get from the same documents using the same model (Llama 3.1 8B 4K) are great in LM Studio, but they are not nearly as good when I do the same summarization prompt from the starter kit. Is the workflow this person posted bad or do I have to do something I am not aware of due to my lack of knowledge. If anyone can point me to the right direction I would appreciate it.",
+   "titre_fil": "Summarization quality difference between n8n and LM Studio",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1foe8xz/",
+   "videos": [
+    "V_0dNE-H2gw"
+   ]
+  },
+  "reddit:1fqucsq": {
+   "auteur": "reddit:workflowsy",
+   "communaute": "r/n8n",
+   "date": 1727461099,
+   "fil": "reddit:1fqucsq",
+   "id": "reddit:1fqucsq",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/cPh3b6pAOoM",
+   "titre_fil": "Want to share a I built workflow using n8n & v0 for AI-Powered Lead Magnets",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1fqucsq/",
+   "videos": [
+    "cPh3b6pAOoM"
+   ]
+  },
+  "reddit:1fsq253": {
+   "auteur": "reddit:octionic",
+   "communaute": "r/n8n",
+   "date": 1727681870,
+   "fil": "reddit:1fsq253",
+   "id": "reddit:1fsq253",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/qe23D1hgLwY",
+   "titre_fil": "Looking for an intuitive interface for your custom AI Agents?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1fsq253/",
+   "videos": [
+    "qe23D1hgLwY"
+   ]
+  },
+  "reddit:1fw6hw9": {
+   "auteur": "reddit:sojamey_",
+   "communaute": "r/n8n",
+   "date": 1728067288,
+   "fil": "reddit:1fw6hw9",
+   "id": "reddit:1fw6hw9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=DN3vx3U1v-c",
+   "titre_fil": "Built my first workflow tutorial in n8n! How to take a voice note and turn it into a structured journal entry",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1fw6hw9/",
+   "videos": [
+    "DN3vx3U1v-c"
+   ]
+  },
+  "reddit:1g5n90d": {
+   "auteur": "reddit:IversusAI",
+   "communaute": "r/n8n",
+   "date": 1729158872,
+   "fil": "reddit:1g5n90d",
+   "id": "reddit:1g5n90d",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=2g-p8BtsIIk",
+   "titre_fil": "Some of you were curious how I use ChatGPT and Google Gemini for learning n8n and creating workflows. Here's a breakdown.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1g5n90d/",
+   "videos": [
+    "2g-p8BtsIIk"
+   ]
+  },
+  "reddit:1ggkx5r": {
+   "auteur": "reddit:workflowsy",
+   "communaute": "r/n8n",
+   "date": 1730397978,
+   "fil": "reddit:1ggkx5r",
+   "id": "reddit:1ggkx5r",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/tZl_JtlYuCQ",
+   "titre_fil": "Building out AI Email Search using n8n",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1ggkx5r/",
+   "videos": [
+    "tZl_JtlYuCQ"
+   ]
+  },
+  "reddit:1gkh54s": {
+   "auteur": "reddit:workflowsy",
+   "communaute": "r/n8n",
+   "date": 1730840284,
+   "fil": "reddit:1gkh54s",
+   "id": "reddit:1gkh54s",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/FXHIhTLujww",
+   "titre_fil": "An example of using n8n with Serverless Functions (AWS Lambda) for Advanced Automations",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1gkh54s/",
+   "videos": [
+    "FXHIhTLujww"
+   ]
+  },
+  "reddit:1glto2x": {
+   "auteur": "reddit:octionic",
+   "communaute": "r/n8n",
+   "date": 1730994893,
+   "fil": "reddit:1glto2x",
+   "id": "reddit:1glto2x",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/FBTqcFaCR60",
+   "titre_fil": "Never Miss a Beat: Stay Up to Date with the Latest n8n Buzz",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1glto2x/",
+   "videos": [
+    "FBTqcFaCR60"
+   ]
+  },
+  "reddit:1gm9ygw": {
+   "auteur": "reddit:rajatrocks",
+   "communaute": "r/n8n",
+   "date": 1731038833,
+   "fil": "reddit:1gm9ygw",
+   "id": "reddit:1gm9ygw",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1gm9ygw/build_solutions_that_your_users_can_use_in_the/\nHi all -\n\nI built a Chrome extension [https://asksteve.to](https://asksteve.to/) that unlocks access to LLMs and APIs “in the flow of work” and have been having a lot of fun combining it with the power of n8n (which is amazing!) to build solutions for people.\n\nI recorded a demo video here: [https://www.youtube.com/watch?v=5MiO7WDKBSg](https://www.youtube.com/watch?v=5MiO7WDKBSg) and there are links to all the templates in the video description.\n\nIt does require an Ask Steve Premium account, but there is a free, no credit-card required 30 day free trial so you can try it out and see if it’s useful.\n\nHappy to answer any questions, and I’d love feedback if you have any!\n\nthanks! - rajat",
+   "titre_fil": "Build solutions that your users can use “in the flow of work” with n8n and Ask Steve",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1gm9ygw/",
+   "videos": [
+    "5MiO7WDKBSg"
+   ]
+  },
+  "reddit:1gop1dh": {
+   "auteur": "reddit:SavageImperol",
+   "communaute": "r/n8n",
+   "date": 1731320174,
+   "fil": "reddit:1gop1dh",
+   "id": "reddit:1gop1dh",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1gop1dh/created_an_n8n_tutorial_for_creating_ai_agents/\n[https://www.youtube.com/watch?v=RhUWYnQRe\\_U&ab\\_channel=Effibotics](https://www.youtube.com/watch?v=RhUWYnQRe_U&ab_channel=Effibotics)",
+   "titre_fil": "Created an N8N tutorial for creating AI agents with n8n ",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1gop1dh/",
+   "videos": [
+    "RhUWYnQRe_U"
+   ]
+  },
+  "reddit:1gq9aym": {
+   "auteur": "reddit:digispruce",
+   "communaute": "r/n8n",
+   "date": 1731490997,
+   "fil": "reddit:1gq9aym",
+   "id": "reddit:1gq9aym",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1gq9aym/tutorial_for_installing_and_connecting_local/\nI made video on how you can install Postgres locally via Docker and connect set it up with n8n for using it as an AI Chat Memory and other things.\n\n[https://youtu.be/MAD8mG78Aiw](https://youtu.be/MAD8mG78Aiw)",
+   "titre_fil": "Tutorial for Installing and Connecting Local Postgres to N8N",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1gq9aym/",
+   "videos": [
+    "MAD8mG78Aiw"
+   ]
+  },
+  "reddit:1gqc9ho": {
+   "auteur": "reddit:IversusAI",
+   "communaute": "r/n8n",
+   "date": 1731502643,
+   "fil": "reddit:1gqc9ho",
+   "id": "reddit:1gqc9ho",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1gqc9ho/for_those_of_you_who_wanted_a_video_on_how_i_used/\nHey all, [many of you asked](https://www.reddit.com/r/n8n/comments/1gllhgg/i_created_an_automation_that_takes_a_yt_video/) for more details on how I created this YouTube transcript automation - which also works for Twitter, TikTok, Vimeo and Dailymotion*, I created a video for you, here: https://www.youtube.com/watch?v=B6kP8vdGP1M\n\nIt breaks down what I did in each node and how I use the note in Obsidian, also shows several prompting tricks I used in the prompt chain, including what I am calling the Rule of Three (can't believe this actually worked, lol).\n\nI would love to know if you all build this or something similar in your n8n!\n\n*Twitter and TikTok do not have timestamps.",
+   "titre_fil": "For those of you who wanted a video on how I used n8n to automate getting formatted YouTube transcripts (with timestamps) using a GPT and sending a note to Obsidian, here's how I did it. (Also works in TikTok, Twitter and more!)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1gqc9ho/",
+   "videos": [
+    "B6kP8vdGP1M"
+   ]
+  },
+  "reddit:1grfjqu": {
+   "auteur": "reddit:digispruce",
+   "communaute": "r/n8n",
+   "date": 1731619087,
+   "fil": "reddit:1grfjqu",
+   "id": "reddit:1grfjqu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1grfjqu/tutorial_setting_up_local_redis_storage_for_chat/\nHey everyone! Just dropped a new tutorial on setting up Redis as a local storage solution for n8n, specifically geared toward optimizing AI-powered chat memory and other high-speed data needs!\n\n# Why Use Local Redis? 🔥\n\n**Redis** is a lightning-fast, in-memory database, making it an ideal choice for applications needing quick data access—perfect for those building chatbots, AI-driven apps, or managing complex data workflows in n8n. Here's why using Redis locally is a game-changer:\n\n* **Enhanced Performance** 🚀: Redis provides near-instant data retrieval, which is essential for AI applications like chat memory.\n* **Full Data Control** 🔒: With local Redis, all your data stays on your machine, giving you maximum privacy and security.\n* **Offline Capability** 🌐: Running Redis locally means you can still access and store data even when you're offline.\n* **Cost-Effective** 💰: Skip the monthly cloud hosting fees by managing Redis yourself on your device.\n\nThis tutorial is a great fit for anyone building AI-driven applications or handling data-intensive tasks in n8n. No more latency or third-party reliance—just pure, fast, and secure local data storage.\n\n# Watch the Tutorial Here:\n\n[https://youtu.be/GewaIIAjMIY](https://youtu.be/GewaIIAjMIY)\n\nLet me know if you have any questions or feedback—happy building!",
+   "titre_fil": "[Tutorial] Setting Up Local Redis Storage for Chat Memory in n8n 🚀",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1grfjqu/",
+   "videos": [
+    "GewaIIAjMIY"
+   ]
+  },
+  "reddit:1grfp24": {
+   "auteur": "reddit:digispruce",
+   "communaute": "r/n8n",
+   "date": 1731619473,
+   "fil": "reddit:1grfp24",
+   "id": "reddit:1grfp24",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/GewaIIAjMIY",
+   "titre_fil": "[Tutorial] Setting Up Local Redis Storage for Chat Memory in n8n 🚀",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1grfp24/",
+   "videos": [
+    "GewaIIAjMIY"
+   ]
+  },
+  "reddit:1gy9fei": {
+   "auteur": "reddit:digispruce",
+   "communaute": "r/n8n",
+   "date": 1732394824,
+   "fil": "reddit:1gy9fei",
+   "id": "reddit:1gy9fei",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/9tq5rlNdbCA",
+   "titre_fil": "How to Setup The Self Hosted AI Starter Kit",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1gy9fei/",
+   "videos": [
+    "9tq5rlNdbCA"
+   ]
+  },
+  "reddit:1gy9gh9": {
+   "auteur": "reddit:digispruce",
+   "communaute": "r/n8n",
+   "date": 1732394909,
+   "fil": "reddit:1gy9gh9",
+   "id": "reddit:1gy9gh9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1gy9gh9/how_to_setup_the_self_hosted_ai_starter_kit/\n[https://youtu.be/9tq5rlNdbCA](https://youtu.be/9tq5rlNdbCA)",
+   "titre_fil": "How To Setup The Self Hosted AI Starter Kit",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1gy9gh9/",
+   "videos": [
+    "9tq5rlNdbCA"
+   ]
+  },
+  "reddit:1h09744": {
+   "auteur": "reddit:gochapachi1",
+   "communaute": "r/n8n",
+   "date": 1732618625,
+   "fil": "reddit:1h09744",
+   "id": "reddit:1h09744",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1h09744/automated_shorts_and_reels_creation_with_n8n_full/\nHey everyone!\n\nFirst off, I want to sincerely apologize for the delay in sharing the video and the workflow I promised. Life got a little hectic, but I’m finally here with the step-by-step guide to automating your shorts and reels creation using n8n.\n\nIn this video, I walk you through:  \n✅ Setting up the workflow on n8n (no coding needed!)  \n✅ Automating video templates and captions  \n✅ Exporting and scheduling reels for your social media\n\nYou can watch the full guide here: [Youtube Link](https://youtu.be/37AOBygGE3I)\n\nThis workflow is 100% free and perfect for content creators, startups, or anyone looking to save time while growing their social media presence.\n\nThanks for your patience, and I hope you find this helpful! Let me know in the comments if you have any questions, or feel free to share your thoughts on how you plan to use this workflow.\n\nLooking forward to hearing from you all! 🙌\n\nCheers,",
+   "titre_fil": "Automated Shorts and Reels Creation with N8N – Full Workflow & Video Guide!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1h09744/",
+   "videos": [
+    "37AOBygGE3I"
+   ]
+  },
+  "reddit:1h52og8": {
+   "auteur": "reddit:digispruce",
+   "communaute": "r/n8n",
+   "date": 1733166005,
+   "fil": "reddit:1h52og8",
+   "id": "reddit:1h52og8",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/Si7Q0exSjoA",
+   "titre_fil": "Automate Your Gmail Inbox with AI and n8n",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1h52og8/",
+   "videos": [
+    "Si7Q0exSjoA"
+   ]
+  },
+  "reddit:1h5kvqt": {
+   "auteur": "reddit:Aggravating-Put-9464",
+   "communaute": "r/n8n",
+   "date": 1733223518,
+   "fil": "reddit:1h5kvqt",
+   "id": "reddit:1h5kvqt",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1h5kvqt/ai_agent_to_chat_with_postgresqlsupabase_database/\nHi everyone! 👋  \n  \nJust shared a quick 15-min tutorial showing how to build a smart AI agent in N8N that can chat directly with PostgreSQL/Supabase databases - no vector stores needed!\n\nThe idea is to give the agent all the necessary tools to analyze the DB structure and decide itself how to build SQL queries.  \n  \nIt's especially useful if you're working with dynamic data like pricing, services, or product details that change frequently.  \n  \nWould love to hear your thoughts and experiences if you try this approach.\n\n[Youtube Link](https://www.youtube.com/watch?v=-GgKzhCNxjk)",
+   "titre_fil": "AI agent to chat with PostgreSQL/Supabase database",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1h5kvqt/",
+   "videos": [
+    "-GgKzhCNxjk"
+   ]
+  },
+  "reddit:1h6b9dr": {
+   "auteur": "reddit:Lets_Automate_it",
+   "communaute": "r/n8n",
+   "date": 1733300167,
+   "fil": "reddit:1h6b9dr",
+   "id": "reddit:1h6b9dr",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1h6b9dr/here_is_how_i_post_to_social_media_using_ai_and/\nThis how to video has been a long time coming. It pulls together 3 previous how to videos on how to post to Facebook, LinkedIn and Instagram with Ai and n8n. This flow is able to post to all 3 platforms based off a RSS feed. It generates platform specific copy and images. I hope you find it useful. I am sure there are many ways to improve on this. I would love feed back and how to improve this flow.\n\nhttps://preview.redd.it/4w2vhwedjs4e1.png?width=1280&format=png&auto=webp&s=9ea81b764dc90ccb0a8fea1b98074bffd7d34160\n\n[https://youtu.be/xO6ZQooCdlE](https://youtu.be/xO6ZQooCdlE)",
+   "titre_fil": "Here is how I post to social media using AI and n8n",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1h6b9dr/",
+   "videos": [
+    "xO6ZQooCdlE"
+   ]
+  },
+  "reddit:1h6nlnb": {
+   "auteur": "reddit:digispruce",
+   "communaute": "r/n8n",
+   "date": 1733337711,
+   "fil": "reddit:1h6nlnb",
+   "id": "reddit:1h6nlnb",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/YumAU4xthQg",
+   "titre_fil": "Self Host n8n on Hetzner using Dokploy",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1h6nlnb/",
+   "videos": [
+    "YumAU4xthQg"
+   ]
+  },
+  "reddit:1h6o3l9": {
+   "auteur": "reddit:Aggravating-Put-9464",
+   "communaute": "r/n8n",
+   "date": 1733338901,
+   "fil": "reddit:1h6o3l9",
+   "id": "reddit:1h6o3l9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1h6o3l9/selfhosted_n8n_on_digitalocean_in_10_min_with/\nHello everyone!  \nI made a tutorial with the fastest way to self host your own N8N instance with DigitalOcean. It's not a simple version of N8N - there are custom JS libraries (OpenAI, Supabase and etc) and PostgreSQL DB instead of default MySQL. I also simplified the whole process into 5 commands with special scripts to make it possible to selfhost in 10 minutes.  \n  \nWhy this setup?\n\n1. You can use JS code with custom libraries (Supabase, OpenAI, Telegram). I have added instructions for easy setup of additional libraries.\n2. The default MySQL DB that holds execution history and N8N data is weak, and scaling scenarios with DB can soon lead to speed and memory issues. So I've added PostgreSQL DB instead, which is automatically installed on DigitalOcean.\n3. Extended history for executions - 30 days. It's very important for investigation of problems in real business operations.\n\n[Youtube link](https://www.youtube.com/watch?v=nt1t7YHzFBc)",
+   "titre_fil": "Self-hosted N8N on DigitalOcean in 10 min with PostgreSQL DB and JS libraries",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1h6o3l9/",
+   "videos": [
+    "nt1t7YHzFBc"
+   ]
+  },
+  "reddit:1ha9qzr": {
+   "auteur": "reddit:Lets_Automate_it",
+   "communaute": "r/n8n",
+   "date": 1733751042,
+   "fil": "reddit:1ha9qzr",
+   "id": "reddit:1ha9qzr",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1ha9qzr/how_to_build_your_own_ai_powered_autoblogger_with/\nLast week I shared a workflow on how to post to social media automatically using n8n and AI. That flow relied on a RSS feed so I figured why not build an automation that creates blogs automatically. That way there is a complete content generation system from google search term, through to blog, through to multi platform social media posting. \n\nHere is a step by step video.\n\n[https://www.youtube.com/watch?v=YXfhb3nYEs4](https://www.youtube.com/watch?v=YXfhb3nYEs4)\n\nhttps://preview.redd.it/y15ios9xrt5e1.png?width=1280&format=png&auto=webp&s=d1f5b40fa0b122ab7b5083bf00a37495cd2e2458",
+   "titre_fil": "How to build your own AI powered Autoblogger with n8n",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1ha9qzr/",
+   "videos": [
+    "YXfhb3nYEs4"
+   ]
+  },
+  "reddit:1hbb5l9": {
+   "auteur": "reddit:Aggravating-Put-9464",
+   "communaute": "r/n8n",
+   "date": 1733861887,
+   "fil": "reddit:1hbb5l9",
+   "id": "reddit:1hbb5l9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hbb5l9/ai_agent_to_chat_with_files_in_supabase_storage/\nI've just posted a step-by-step guide on using Supabase to set up an intelligent system for chatting with documents stored in their platform.   \n  \nLearn how to process files (like PDFs and text documents), store them as vectors, and query specific information using an AI agent—all without additional external services.  \n  \nThis solution is optimal for handling large document collections efficiently.  \n  \n[Youtube link](https://www.youtube.com/watch?v=glWUkdZe_3w)  \n  \nIf this sounds useful, drop a comment to let me know your thoughts!",
+   "titre_fil": "AI Agent To Chat With Files In Supabase Storage",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hbb5l9/",
+   "videos": [
+    "glWUkdZe_3w"
+   ]
+  },
+  "reddit:1hbp5nc": {
+   "auteur": "reddit:Fit_Chair2340",
+   "communaute": "r/n8n",
+   "date": 1733906328,
+   "fil": "reddit:1hbp5nc",
+   "id": "reddit:1hbp5nc",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hbp5nc/extract_text_from_bank_pdf_and_images_using/\nI love budgeting. I hate recording all my transactions. What if I could export all my transactions from my bank statements and screenshots and export it into my budgeting software? Well, I built it with n8n. I also discovered Google vertex to do image recognition.\n\nhttps://preview.redd.it/zqmz5ffpl66e1.png?width=1656&format=png&auto=webp&s=2cf6d859408f38ad6ce82b26ae18d659a50ae42a\n\nYou can modify this to extract any PDF or image data you wish. Hope you enjoy!\n\n1. [Download the n8n workflow here. ](https://rumjahn.com/how-to-extract-pdf-and-image-text-into-csv-using-n8n-without-manual-data-entry/)\n2. [Watch youtube video here](https://www.youtube.com/watch?v=cDqrtSO_rHU)",
+   "titre_fil": "Extract text from bank PDF and images using Vertex AI (Gemini) to import into budgeting software",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hbp5nc/",
+   "videos": [
+    "cDqrtSO_rHU"
+   ]
+  },
+  "reddit:1hcswoj": {
+   "auteur": "reddit:Aggravating-Put-9464",
+   "communaute": "r/n8n",
+   "date": 1734031169,
+   "fil": "reddit:1hcswoj",
+   "id": "reddit:1hcswoj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hcswoj/youtube_ai_agent/\nHi everyone! 👋  \n  \nI've just released a video tutorial showcasing an incredible AI agent that extracts valuable insights from YouTube and helps generate video ideas.  \n  \nYou'll learn how to analyze top creators' most viewed videos, gather audience feedback from comments, and even plan your content strategy based on transcripts. Plus, I dive into image analysis for your thumbnails using OpenAI's API.   \nThis is perfect for creators looking to optimize their content and stay ahead of the competition.\n\n[Youtube link](https://youtu.be/6RmLZS8Yl4E)",
+   "titre_fil": "Youtube AI Agent",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hcswoj/",
+   "videos": [
+    "6RmLZS8Yl4E"
+   ]
+  },
+  "reddit:1hcx987": {
+   "auteur": "reddit:workflowsy",
+   "communaute": "r/n8n",
+   "date": 1734042488,
+   "fil": "reddit:1hcx987",
+   "id": "reddit:1hcx987",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/2OpXdY4LXqw\nHey All - I’ve been seeing a ton of really expensive data extraction SaaS services come up lately that charge an arm and a leg for structured data extraction. While this isn’t the sexiest problem to solve for with n8n, I see it as a necessary one that a lot of people could benefit from.\n\nAlso, I wanted to make sure to hit on the native way within n8n to do this as well as using some of the vision LLM capabilities for the more difficult documents!\n\nHope this helps and is there is any n8n related content you’d like to see going forward, please let me know!",
+   "titre_fil": "Cheap & Automated Business Document Data Extraction with n8n",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hcx987/",
+   "videos": [
+    "2OpXdY4LXqw"
+   ]
+  },
+  "reddit:1heidoj": {
+   "auteur": "reddit:Fit_Chair2340",
+   "communaute": "r/n8n",
+   "date": 1734228013,
+   "fil": "reddit:1heidoj",
+   "id": "reddit:1heidoj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1heidoj/generate_amazon_fba_keywords_using_amazon/\nI was helping out my friend who runs an Amazon FBA business. He needs new keywords for running ads and product ideas all the time. It's similar to google's autosuggest but for Amazon products.\n\n1. Uses airtable to send it keywords\n2. Sends keywords to Amazon completion API\n3. Returns related keywords and stores in airtable\n\nMore details:\n\n1. [ Read more and download workflow here](https://rumjahn.com/how-to-build-your-own-amazon-keywords-tool-with-n8n-for-free-and-no-coding/)\n2. [Watch youtube video here](https://www.youtube.com/watch?v=UnxUiJ3RyfM)",
+   "titre_fil": "Generate Amazon FBA keywords using Amazon Completion API",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1heidoj/",
+   "videos": [
+    "UnxUiJ3RyfM"
+   ]
+  },
+  "reddit:1hfh5ys": {
+   "auteur": "reddit:Lets_Automate_it",
+   "communaute": "r/n8n",
+   "date": 1734348886,
+   "fil": "reddit:1hfh5ys",
+   "id": "reddit:1hfh5ys",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hfh5ys/how_to_scrape_google_maps_for_business_info_and/\nI had a lot of fun building out this workflow. I think it will prove to be one if the simplest but yet most powerful automation I have built. \n\nEnjoy.\n\n[https://youtu.be/nxxgfaGX6BQ](https://youtu.be/nxxgfaGX6BQ)\n\nhttps://preview.redd.it/88ugetim577e1.png?width=1280&format=png&auto=webp&s=62c8cce346c99ea61898bd6ee7d325edc81c5abf",
+   "titre_fil": "How to scrape Google Maps for business info and email addresses",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hfh5ys/",
+   "videos": [
+    "nxxgfaGX6BQ"
+   ]
+  },
+  "reddit:1hged48": {
+   "auteur": "reddit:Aggravating-Put-9464",
+   "communaute": "r/n8n",
+   "date": 1734452759,
+   "fil": "reddit:1hged48",
+   "id": "reddit:1hged48",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hged48/how_to_build_ai_agent_for_realtime_insights_in/\nHey everyone 👋\n\nI built a tool that joins your video calls and helps during conversations by:\n\n* Suggesting responses based on your company's info\n* Helping with product planning and estimates\n* Providing relevant info from your knowledge base during calls\n\nIt works with Zoom, Google Meet, and Slack calls, providing real-time transcription and suggestions while you're talking. You can customize it for different purposes like sales, Q&A sessions, or product planning.\n\nUnlike most tools that only provide post-call summaries, this one helps during the actual conversation.\n\nLet me know if you have any questions!\n\n[Youtube link](https://www.youtube.com/watch?v=rtaX6BMiTeo) with guide and N8N template  \n[Test tool itself here](https://5minai.lowcoding.dev/?subpage=realtime_call)",
+   "titre_fil": "How to build AI Agent for Realtime insights in Google Meet (Zoom/Teams/Slack)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hged48/",
+   "videos": [
+    "rtaX6BMiTeo"
+   ]
+  },
+  "reddit:1hgz5fs": {
+   "auteur": "reddit:No-Cauliflower1371",
+   "communaute": "r/n8n",
+   "date": 1734519353,
+   "fil": "reddit:1hgz5fs",
+   "id": "reddit:1hgz5fs",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hgz5fs/generate_1000s_of_leads_with_n8n_ai_linkedin/\nHey everyone! 👋 Following up on my lead generation series, here's the LinkedIn prospects enrichment workflow. This part of the system handles automatically enriching leads from LinkedIn.\n\nFull step-by-step tutorial available on YouTube: [https://www.youtube.com/watch?v=4sj\\_nMaK4I8](https://www.youtube.com/watch?v=4sj_nMaK4I8)\n\n[linkedin scraper](https://preview.redd.it/zd3vlmc98l7e1.png?width=2334&format=png&auto=webp&s=e17de05555bbcd6eaac0ba3d86cd40efdd50b83e)",
+   "titre_fil": "Generate 1000s of Leads with n8n & AI - LinkedIn Enrichment Workflow",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hgz5fs/",
+   "videos": [
+    "4sj_nMaK4I8"
+   ]
+  },
+  "reddit:1hhs4hr": {
+   "auteur": "reddit:Aggravating-Put-9464",
+   "communaute": "r/n8n",
+   "date": 1734612393,
+   "fil": "reddit:1hhs4hr",
+   "id": "reddit:1hhs4hr",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hhs4hr/parse_pdfs_with_llamaparser_and_store_to_airtable/\nWe've just released a video tutorial demonstrating how to use LlamaParse to transform PDF automation for your client projects.\n\nYou'll learn how to extract data from complex, unstructured PDFs, build efficient automation workflows in N8N, and create solutions that handle invoices, contracts, and reports with ease. Plus, I show you how to structure and store the extracted data effectively.\n\nThis is perfect for freelancers looking to offer more valuable automation services and win more projects.\n\n[Youtube link](https://www.youtube.com/watch?v=E4I0nru-fa8)",
+   "titre_fil": "Parse PDFs with LlamaParser and store to Airtable",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hhs4hr/",
+   "videos": [
+    "E4I0nru-fa8"
+   ]
+  },
+  "reddit:1hj4tcr": {
+   "auteur": "reddit:scogoo92",
+   "communaute": "r/n8n",
+   "date": 1734765859,
+   "fil": "reddit:1hj4tcr",
+   "id": "reddit:1hj4tcr",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hj4tcr/how_are_you_guys_using_ai_agents/\nI'm using them for monday.com makes my life easier check here if you want to see: \n\nhttps://youtu.be/tU85ILo9jjI?si=z6x34qQooentorQ8\n\n\nBut be good to know what you guys are doing and what use cases you have.",
+   "titre_fil": "How are you guys using AI Agents?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hj4tcr/",
+   "videos": [
+    "tU85ILo9jjI"
+   ]
+  },
+  "reddit:1hpk9bu": {
+   "auteur": "reddit:Aggravating-Put-9464",
+   "communaute": "r/n8n",
+   "date": 1735553783,
+   "fil": "reddit:1hpk9bu",
+   "id": "reddit:1hpk9bu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hpk9bu/automate_project_management_and_meetings_with_ai/\nHi everyone! 👋\n\nI've just released a video where I demonstrate how to harness the power of an AI agent to streamline your meeting processes. In this video, a AI Agent is built to automate the analysis of meeting transcripts, creating tasks, and managing follow-up actions for client projects.   \n  \nThe agent records tasks, sends notifications to clients via email, and schedules follow-up calls if required. The tutorial walks through the setup process, including the use of Fireflies for meeting recordings, integration with Airtable for project management, and automation techniques.\n\nCheck out the video here: [Youtube link](https://youtu.be/aM-l4SiCL6o)",
+   "titre_fil": "Automate project management and meetings with AI Agent, Airtable and Fireflies",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hpk9bu/",
+   "videos": [
+    "aM-l4SiCL6o"
+   ]
+  },
+  "reddit:1hqru8p": {
+   "auteur": "reddit:sweethurst",
+   "communaute": "r/n8n",
+   "date": 1735691549,
+   "fil": "reddit:1hqru8p",
+   "id": "reddit:1hqru8p",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/Paedqn7EyBw\nI hosted n8n in the cloud added SSL security and made it easier to manage the deployment using Portainer and Nginx Proxy Manager.",
+   "titre_fil": "Https secured Cloud-based n8n with Docker Compose YML",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hqru8p/",
+   "videos": [
+    "Paedqn7EyBw"
+   ]
+  },
+  "reddit:1hrtb7w": {
+   "auteur": "reddit:TDIHeavyDutyML",
+   "communaute": "r/n8n",
+   "date": 1735823316,
+   "fil": "reddit:1hrtb7w",
+   "id": "reddit:1hrtb7w",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/Cq5jN2ix8RA?si=npKXjSaVzsjYA3Z7",
+   "titre_fil": "How to get Human Level Smartness to n8n Agents?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hrtb7w/",
+   "videos": [
+    "Cq5jN2ix8RA"
+   ]
+  },
+  "reddit:1htoe3p": {
+   "auteur": "reddit:aminosninatos",
+   "communaute": "r/n8n",
+   "date": 1736024719,
+   "fil": "reddit:1htoe3p",
+   "id": "reddit:1htoe3p",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1htoe3p/how_to_install_n8n_on_proxmox/\nA tutorial how to install n8n as a self hosted platform on proxmox:\n\nhttps://youtu.be/J1cpJRuTHwE?si=FCSTEKzeX__kVjpt",
+   "titre_fil": "How to install n8n on proxmox",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1htoe3p/",
+   "videos": [
+    "J1cpJRuTHwE"
+   ]
+  },
+  "reddit:1hux4mh": {
+   "auteur": "reddit:Lets_Automate_it",
+   "communaute": "r/n8n",
+   "date": 1736163670,
+   "fil": "reddit:1hux4mh",
+   "id": "reddit:1hux4mh",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hux4mh/n8n_basics_creating_a_whatsapp_chat_bot_with_n8n/\nTriggering a n8n workflow with an incoming WhatsApp message and then return the results of the workflow back to WhatsApp is a fundamental necessity to be able to create more complex flows that include WhatsApp.  \n\nShould be straight fwd but getting the necessary WhatsApp credentials from Meta can be confusing. Here is how to get it all set up. I hope you find this useful. \n\n[https://youtu.be/WxGBOfrQpUU](https://youtu.be/WxGBOfrQpUU)\n\nhttps://preview.redd.it/15u68bmw1dbe1.png?width=1280&format=png&auto=webp&s=fc2f6bf49fa20a85a7a27f26004a12742771c1ce",
+   "titre_fil": "n8n basics - Creating a WhatsApp chat bot with n8n",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hux4mh/",
+   "videos": [
+    "WxGBOfrQpUU"
+   ]
+  },
+  "reddit:1huyqzz": {
+   "auteur": "reddit:feliche93",
+   "communaute": "r/n8n",
+   "date": 1736169393,
+   "fil": "reddit:1huyqzz",
+   "id": "reddit:1huyqzz",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=lrBgFYvH8mc",
+   "titre_fil": "Auto Confirm Availability on Malt (Freelancer Platform) with n8n 🤓",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1huyqzz/",
+   "videos": [
+    "lrBgFYvH8mc"
+   ]
+  },
+  "reddit:1hv7hps": {
+   "auteur": "reddit:Aggravating-Put-9464",
+   "communaute": "r/n8n",
+   "date": 1736191880,
+   "fil": "reddit:1hv7hps",
+   "id": "reddit:1hv7hps",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hv7hps/ai_agent_to_chat_with_airtable_and_analyze_data/\nHi everyone! 👋\n\nI've just released a video that demonstrates how to build AI agents using your Airtable data, allowing for interactive discussions and analysis. This tutorial covers how to extract valuable insights, generate graphs, perform calculations, and even create maps based on your data.\n\nThis will be useful for anyone looking to enhance their data management and analysis workflows, giving you the ability to interact directly with your datasets in a conversational way. \n\nYou can implement this in various scenarios, such as sales tracking, project management, or any other application where data visualization and interaction are beneficial.\n\n[Youtube link](https://youtu.be/SotqsAZEhdc)",
+   "titre_fil": "AI Agent to chat with Airtable and analyze data",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hv7hps/",
+   "videos": [
+    "SotqsAZEhdc"
+   ]
+  },
+  "reddit:1hvqhs1": {
+   "auteur": "reddit:IversusAI",
+   "communaute": "r/n8n",
+   "date": 1736253418,
+   "fil": "reddit:1hvqhs1",
+   "id": "reddit:1hvqhs1",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hvqhs1/my_honest_take_on_n8n_why_i_think_it_will_stomp/\nI have been using n8n for three months now and I **love** it. BUT, it has some super annoyances. So I put together my take on it - the good, bad and ugly:\n\nhttps://www.youtube.com/watch?v=rV6rlNaivO8\n\nI also shared a tip that I do not often see being talked about here, the ability to copy paste nodes as text, this is such a cool thing that no other automation tool that I know of does.\n\nPlus, if you wish this and can explain the item vs. first() problem I talk about in here and can explain it better, please do!\n\nMy next automation goal is to automate the website for my youtube channel, using my Obsidian vault!",
+   "titre_fil": "My honest take on n8n & why I think it will stomp Zapier",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hvqhs1/",
+   "videos": [
+    "rV6rlNaivO8"
+   ]
+  },
+  "reddit:1hxfuh3": {
+   "auteur": "reddit:Aggravating-Put-9464",
+   "communaute": "r/n8n",
+   "date": 1736438051,
+   "fil": "reddit:1hxfuh3",
+   "id": "reddit:1hxfuh3",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hxfuh3/n8n_basics_for_ai_agent_development/\nHi everyone! 👋\n\nI've just released a video exploring the foundational elements of using N8N for building AI agents and automations. This session covers practical tools like HTTP requests and webhooks, which are essential for creating robust automation scenarios.\n\nUnderstanding these components will help you streamline your processes and interact effectively with various APIs, making your automations more efficient.\n \n[Youtube link](https://youtu.be/5muMuSs8edA)",
+   "titre_fil": "N8N basics for AI agent development",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hxfuh3/",
+   "videos": [
+    "5muMuSs8edA"
+   ]
+  },
+  "reddit:1hxvkfd": {
+   "auteur": "reddit:Fit_Chair2340",
+   "communaute": "r/n8n",
+   "date": 1736480548,
+   "fil": "reddit:1hxvkfd",
+   "id": "reddit:1hxvkfd",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hxvkfd/how_i_used_n8n_to_autocategorize_82_wordpress/\nI don't know if you're lazy like me but I never categorize my wordpress posts. Well, 82 posts into my site and I decided I need to categorize them but just thinking about all the clicking gave me a heart burn.\n\n[Before and after I run the workflow!](https://preview.redd.it/56e4d8zj73ce1.png?width=1920&format=png&auto=webp&s=c743b2348807046f7bdaffb37def9fea78737a88)\n\nSo I created a workflow to do it for me. It passes the blogs to chatGPT to categorize and then changes the category of the post. \n\n* You come up with some categories first. (1 category for 10 posts on avg)\n* Then run n8n automation to get A.I. to set the category for each post.\n\nIt's that simple. It did take me 10 hours to figure out all the little details. Incase others find it useful, I'm sharing the template here. You just need to download the template, add some credentials and you can save 10+ hours of work.\n\n1. [Read the tutorial here](https://rumjahn.com/how-to-use-a-i-to-categorize-wordpress-posts-and-streamline-your-content-organization-process/)\n2. [Watch youtube tutorial here](https://www.youtube.com/watch?v=IvQioioVqhw)\n\n[Here's the workflow](https://preview.redd.it/w77uipx283ce1.png?width=1624&format=png&auto=webp&s=88c096be272e8bda78912ff23368012c7c9502ce)",
+   "titre_fil": "🤖 How I used n8n to auto-categorize 82 wordpress posts in 2 minutes (full tutorial inside)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hxvkfd/",
+   "videos": [
+    "IvQioioVqhw"
+   ]
+  },
+  "reddit:1hy1skt": {
+   "auteur": "reddit:perrylawrence",
+   "communaute": "r/n8n",
+   "date": 1736506137,
+   "fil": "reddit:1hy1skt",
+   "id": "reddit:1hy1skt",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hy1skt/write_in_your_style_claude_and_n8n/\nUnlocking The Power Of AI Content With 98% Human Passing Rate via API\nhttps://youtu.be/2B7c_PQVGV0\n\nI created this video because so many of my clients want to write with AI but in their own writing style. \n\nThere are a few good methods but I found this to be the best. Plus, added bonus (if you care) that the writing passes AI detectors. (Up to 98% passing so far). \n\nEasy to do with the Claude style guides, but how to you use with the API? I got you fam. \n\nThe coolest trick is that you can tweak and edit the style guide to get it just right. \n\nI’ve been out of the video game for a bit so I’d appreciate any feedback.",
+   "titre_fil": "Write in your style. Claude and n8n",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hy1skt/",
+   "videos": [
+    "2B7c_PQVGV0"
+   ]
+  },
+  "reddit:1hzopfe": {
+   "auteur": "reddit:Aggravating-Put-9464",
+   "communaute": "r/n8n",
+   "date": 1736694696,
+   "fil": "reddit:1hzopfe",
+   "id": "reddit:1hzopfe",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1hzopfe/how_i_automated_my_content_factory_with_n8n/\nHi everyone! 👋\n\nI recently shared a video about how I set up an automated content factory that streamlines my video production process, allowing me to create three videos each week with significantly less effort.\n\nYou can use similar automation techniques in your own content creation, whether you're producing videos, writing articles, or managing posts across multiple platforms.\n\n[Youtube link](https://youtu.be/fDN3_wWCx_8)",
+   "titre_fil": "How I automated my content factory with N8N",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1hzopfe/",
+   "videos": [
+    "fDN3_wWCx_8"
+   ]
+  },
+  "reddit:1i07wzj": {
+   "auteur": "reddit:feliche93",
+   "communaute": "r/n8n",
+   "date": 1736749732,
+   "fil": "reddit:1i07wzj",
+   "id": "reddit:1i07wzj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/Hkkqd4kZX8Y?feature=shared\nHey everyone,\n\nJust published a video where I go over my demo of how I built an advanced scheduling agent.\n\nYou might think a scheduling agent that’s lame, so I put some extra work on making it mode advanced 🤓\n\n👉🏻 Doesn’t need an email, only a name and will find the email itself using Attio (CRM)\n👉🏻 Can schedule both in my private + work calendar \n👉🏻 Cam schedule hangouts and in person meetings.\n\nNext feature I wanna include checking for conflicts / free time.\n\nAnything else you’d add ?",
+   "titre_fil": "N8N Agent Scheduling Agent with Attio",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1i07wzj/",
+   "videos": [
+    "Hkkqd4kZX8Y"
+   ]
+  },
+  "reddit:1i0w9ge": {
+   "auteur": "reddit:aminosninatos",
+   "communaute": "r/n8n",
+   "date": 1736823312,
+   "fil": "reddit:1i0w9ge",
+   "id": "reddit:1i0w9ge",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1i0w9ge/create_google_credentials/\nhttps://youtu.be/YfXT5h93CKo?si=A2FK4IYWR0TRnxCo",
+   "titre_fil": "Create google credentials ",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1i0w9ge/",
+   "videos": [
+    "YfXT5h93CKo"
+   ]
+  },
+  "reddit:1i11pz8": {
+   "auteur": "reddit:IversusAI",
+   "communaute": "r/n8n",
+   "date": 1736843981,
+   "fil": "reddit:1i11pz8",
+   "id": "reddit:1i11pz8",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1i11pz8/i_waiting_too_long_to_start_learning_ai/\nThe thing that kept me from learning n8n and AI automation was overwhelm. I have come so far in learning automating and if anyone else is feeling overwhelmed, I created this video for you, too.\n\nI looked back at how far I have come (still learning, not an expert!) and I share what I did to actually start - do the next right thing.\n\nThere are some more tips in the video to help if you are feeling stuck like I felt.\n\nhttps://www.youtube.com/watch?v=Eow8vzdYZB8\n\nhint: you're not behind",
+   "titre_fil": "I waiting too long to start learning AI automation because, well, I was overwhelmed. Anyone else?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1i11pz8/",
+   "videos": [
+    "Eow8vzdYZB8"
+   ]
+  },
+  "reddit:1i15kxg": {
+   "auteur": "reddit:Aggravating-Put-9464",
+   "communaute": "r/n8n",
+   "date": 1736859815,
+   "fil": "reddit:1i15kxg",
+   "id": "reddit:1i15kxg",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1i15kxg/ai_agent_for_support_team/\nHi everyone! 👋\n\nWe just released a video that walks you through creating a fully functional AI agent designed for customer support and package tracking. This agent can answer client questions, create support tickets, and even schedule calls with your support team.\n\nYou can implement this AI agent in various contexts, including e-commerce and service-based businesses, streamlining responses to customer queries and ensuring timely support management. \n\n[Youtube link](https://youtu.be/LCRxRnsWErs)",
+   "titre_fil": "AI Agent for Support Team",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1i15kxg/",
+   "videos": [
+    "LCRxRnsWErs"
+   ]
+  },
+  "reddit:1i3eu6b": {
+   "auteur": "reddit:hotcomputers",
+   "communaute": "r/n8n",
+   "date": 1737115374,
+   "fil": "reddit:1i3eu6b",
+   "id": "reddit:1i3eu6b",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/n8n/comments/1i3eu6b/i_built_an_ai_agent_to_manage_my_email/\nI’ve just published a new video on YouTube showing how I built an **AI agent to manage my email** automatically! \n\n In this tutorial, I’ll walk you through how I set up the automation using **n8n**, **OpenAI**, and a **Chrome extension** to save time and improve customer experience.\n\nCheck it out now: \n\n[https://www.youtube.com/watch?v=6a\\_lszngPUk](https://www.youtube.com/watch?v=6a_lszngPUk)\n\nThis is my first tutorial and automation for n8n. Please be gentle with me",
+   "titre_fil": "I Built an AI Agent to Manage My Email",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1i3eu6b/",
+   "videos": [
+    "6a_lszngPUk"
    ]
   },
   "reddit:1i4mdb1": {
@@ -40136,6 +41080,1031 @@
    "url": "https://www.reddit.com/r/ClaudeAI/comments/1yf3vcp/",
    "videos": [
     "5K0XNHRnJb0"
+   ]
+  },
+  "reddit:1yf7mmv": {
+   "auteur": "reddit:MahaSejahtera",
+   "communaute": "r/ClaudeAI",
+   "date": 1796661152,
+   "fil": "reddit:1yf7mmv",
+   "id": "reddit:1yf7mmv",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1yf7mmv/feels_empty_without_new_release_or_some_big_news/\nMissing the new release with new benchmark appears hype. Opus 5.5 is kinda unusable for guessing my intent, and holding holistic context, and its creative direction is limited compared to Fable 5.2\n\nSee the output between Opus and Fable here:\n\nhttps://youtu.be/IwXn5UYIt0g?si=GK1mQvaDroO1lgZw&t=1004 \n\nThe problem in coding is that Opus drift when the scope big, or build the wrong thing but doing it right and cost time (i should add harness engineering to not make Opus drift, yet the testing part make it slow.\n\nWhile Fable doing it fast and get it right, the Fable intuition to know my intent and vision is top notch, but yeah even if i had Ultra (x10) using fable burn the weekly faster.\n\nIdk maybe bigger archictecture/weight make the Fable able to hold big scope context thus idk if Opus will be usable again.\n\nBut if the Opus 5.6 rumour true which can generate 3d animation so good, i will believe in opus again.\n\nAnyone feel same?",
+   "titre_fil": "Feels empty without new release or some big news",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yf7mmv/",
+   "videos": [
+    "IwXn5UYIt0g"
+   ]
+  },
+  "reddit:1yf7olx": {
+   "auteur": "reddit:Icy_Upstairs_7328",
+   "communaute": "r/ClaudeAI",
+   "date": 1796661282,
+   "fil": "reddit:1yf7olx",
+   "id": "reddit:1yf7olx",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/6664ax2bz56i1\nback in september, i asked claude to build me a 24/7 television network.\n\ni posted the early version here a couple months ago and figured it was time for an update.\n\n3,400 commits later, the network has been on the air nonstop since october 1 and costs less than $5 a day to run.\n\ni'm still a photographer with no coding experience, and claude code is still writing essentially all of it.\n\nfor those who missed the original post, it's called PNN (Pixel News Network). it covers real news, credits every source, and broadcasts through a fictional newsroom of pixel-art anchors with AI voices.\n\n**some of the things we've built since the original post:**\n\n* actual 3D newsrooms with fixed broadcast cameras rendering at 1080p.\n* interactive weather map\n* around 420 environments and animal habitats for nature programming.\n* a nightly wrestling show between historical figures.\n* late-night talk shows with fictional guests, house bands and original music.\n* a weather desk.\n\n**the lounge turned into a whole game.**\n\nwhat started as a room you could walk around in became a multiplayer 3D city, still entirely in the browser with no download. you can walk out of PNN tower into the city and:\n\n* get an apartment or a house\n* work jobs\n* drive, take a sky cab or sail a yacht out of the harbor\n* visit the arcade, go bowling, sing karaoke or race at the speedway\n* find the speakeasy behind a phone booth\n* fly to neon city, a second city\n\nyou earn in-game money, fill a […]",
+   "titre_fil": "2 months ago i asked opus to build me a 24/7 television network. 3,400 commits later, here's what i've learned.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yf7olx/",
+   "videos": [
+    "0vWD_jAn6xg"
+   ]
+  },
+  "reddit:1yf8m2b": {
+   "auteur": "reddit:NullSentinel",
+   "communaute": "r/ClaudeAI",
+   "date": 1796663419,
+   "fil": "reddit:1yf8m2b",
+   "id": "reddit:1yf8m2b",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=h5K-Prc-Yjg\nHello! You may have seen one of my past projects, LGTM ([https://www.youtube.com/watch?v=3TNpOD6bov8](https://www.youtube.com/watch?v=3TNpOD6bov8)).\n\nWell, over the past month or so, I've been working on my largest project yet: trying to create a full 50 minute musical comedy special with the help of Claude. I wanted to make sure every song had meaning and wasn't just vapid noise. I just premiered it on YouTube and so far reception has been great, so figured I'd share it here if anyone was interested in checking it out!\n\nAll visuals are made purely with Claude and Blender. No image generator or 3D model generator models were used, as I feel they have issues with maintaining consistency and are overall harder to steer and control exactly how the end product looks.\n\nUsed a combination of both Claude Fable 5.2 and Claude Opus 5.5. Not in any particular way -- didn't bother with detailed subagent setups or orchestrator patterns or anything like that. Just alternated between the two models depending on how difficult I felt it would be to produce each scene.\n\nAlso did not use any skills / MCPs other than the Blender MCP. I'm finding that third party Claude skills really aren't necessary, at least for the work I'm doing. I much prefer to just iterate with Claude and have it update its memory based on feedback I've provided for a much more customized working experience.\n\nEach song was made with Suno v6. Lyrics were written in combination wi […]",
+   "titre_fil": "Trying to push the limits of Claude with a 50 minute musical comedy special",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yf8m2b/",
+   "videos": [
+    "h5K-Prc-Yjg",
+    "3TNpOD6bov8"
+   ]
+  },
+  "reddit:1yfakky": {
+   "auteur": "reddit:creasta29",
+   "communaute": "r/ClaudeAI",
+   "date": 1796667921,
+   "fil": "reddit:1yfakky",
+   "id": "reddit:1yfakky",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1yfakky/one_engineering_director_got_her_whole_org_using/\nI host a podcast for senior engineers and recently talked with Alyson van Hardenberg, Director of Engineering at Honeycomb. She noticed only some teams were actually using their AI tools, so she and one of her engineering managers booked 30 minutes with every engineering team.\n\nIn each session they made sure everyone had Claude Code and Honeycomb's MCP server installed, then had people try something live: fix some docs, find who owns a part of the codebase, fix a simple bug. Then everyone said out loud how it went. She admits it sounds like overkill now, but it unblocked a lot of people stuck on odd system prompts or MCP auth failures, and because it was small teams, people felt safe saying when something didn't work.\n\nAfter that they pulled the support back step by step. She borrowed the idea of scaffolding from child development: lots of structure at first, then less as people get capable. The next step was a channel for AI wins and failures, where people post what worked and what didn't, and she nudges people to share there when she hears about something.\n\nShe also runs a daily Claude routine about half an hour before her workday that reads Slack, Linear and GitHub, flags the busiest threads, and plots each project on a hill chart.\n\nHow did adoption go at your company? Did a mandate do it, or did someone have to sit with people?\n\nFull episode, it's my show for disclosure: h […]",
+   "titre_fil": "One engineering director got her whole org using Claude Code by sitting with every team for 30 minutes. Has anyone else done a hands-on rollout?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yfakky/",
+   "videos": [
+    "vvPRLIE5MFY"
+   ]
+  },
+  "reddit:1yfbzrf": {
+   "auteur": "reddit:stevengineer",
+   "communaute": "r/LocalLLaMA",
+   "date": 1796671190,
+   "fil": "reddit:1yfbzrf",
+   "id": "reddit:1yfbzrf",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=48s-sIQHfRM\nI got tired of looking at Chat, CLI, and AI websites for human review, so, I made a youtube stream for the things I wanted to test with Qwen 4.\n\nIt's mostly trying to build 10,000 product ideas from text to CAD, Qwen 4 drives the Z-image gen, judging, then video gen, judging, then CAD, and judging as well. But every now and then it takes a break to do some of my personal benchmarks, everything live, token count, cost, code, CAD, streamed live!\n\nI enjoy chiming into this much more than the previous harnesses/systems, I have a custom home feed with controls and extra data, and i can easily share with anyone, anytime.\n\nRTX 4090 24GB (SFF build, capped at 320 W)\n\nQwen4 35B-A3B, Unsloth GGUF UD-IQ4\\\\\\_XS (20.5 GB) + mmproj-F16 vision projector (0.9 GB) \n\nEngine: llama.cpp llama-server, Unsloth build b12966-mix-e49c75f (CUDA 13) \n\nContext: 32,768 tokens for the build line; 131,072 for SteveBench turns \n\n[https://github.com/thisisformuchfun/Stupid-LCD-Ideas](https://github.com/thisisformuchfun/Stupid-LCD-Ideas)",
+   "titre_fil": "Qwen 4 powered ID->Engineering workflow, Live!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yfbzrf/",
+   "videos": [
+    "48s-sIQHfRM"
+   ]
+  },
+  "reddit:1yfebad": {
+   "auteur": "reddit:ZigzagCoin",
+   "communaute": "r/ClaudeAI",
+   "date": 1796676759,
+   "fil": "reddit:1yfebad",
+   "id": "reddit:1yfebad",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/ywRze6cPHJo\nA viral video claimed Claude \"crushes\" Gemini at making 3D cartoons, so I ran my own test.\n\n**Setup**\n\n\\- Claude Opus 5.5 (high) in Claude Code vs Gemini 4 Neon (high) in Antigravity CLI\n\n\\- Same PC, same folder: a short script, a finished voiceover, word timings, and one picture of an original character (a grumpy avocado) neither model had seen\n\n\\- Code only (three.js). No image or video generators. I didn't touch the code.\n\n\\- Same one-line prompt for both: \"Read [BRIEF.md](http://BRIEF.md) in this folder and do the task. Work only in this folder.\"\n\n**Results (one run each, stopwatch)**\n\n| | Claude Opus 5.5 | Gemini 4 Neon |\n\n|---|---|---|\n\n| First draft | 22:24 | 26:50 |\n\n| After one identical revision round | 26:53 | 39:34 |\n\n| Failed starts | 0 | 2 (Windows permission rules) |\n\n| Self-reported time | \"\\~22 min\" (correct) | \"\\~18 min\" (actual 26:50) |\n\n| Character likeness | | ✅ much closer to the reference |\n\n| World / lighting / camera | ✅ 12 shots, day-to-night light, moving camera | mostly one close angle |\n\n\n\nBoth made silly mistakes: Claude turned the paper bag into a cardboard box and floated a banana outside the window, and Gemini made a wooden crate and a knife floating with no hand.\n\n\n\n**\\*\\*My take:\\*\\*** the viral claim is mostly right, but \"crushes\" is too strong. Claude is the better director, and Gemini is the better character artist. Next time I'll give Claude a proper model sheet of the character.\n\n\n\nWhat I'm curious about: ha […]",
+   "titre_fil": "Claude Opus 5.5 vs Gemini 4 Neon: I Timed Both",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yfebad/",
+   "videos": [
+    "ywRze6cPHJo"
+   ]
+  },
+  "reddit:1yfeiyn": {
+   "auteur": "reddit:unuomosolo",
+   "communaute": "r/ClaudeAI",
+   "date": 1796677290,
+   "fil": "reddit:1yfeiyn",
+   "id": "reddit:1yfeiyn",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=Z6_ENp_fO_Y\n[removed]",
+   "titre_fil": "Never seen here: \"Working as Intended\" by Talosapien [food for thoughts]",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yfeiyn/",
+   "videos": [
+    "Z6_ENp_fO_Y"
+   ]
+  },
+  "reddit:1yfv2is": {
+   "auteur": "reddit:Dense-Bar-2341",
+   "communaute": "r/ClaudeAI",
+   "date": 1796729088,
+   "fil": "reddit:1yfv2is",
+   "id": "reddit:1yfv2is",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/70sv63awlb6i1\nAfter months of solo development, I'm excited to finally share the official trailer for BRUTAL DERBY!\n\n24-car races, demolition derby arenas, dynamic vehicle destruction, explosive weapons, career mode, local split-screen and online multiplayer.\n\nInspired by Destruction Derby, DiRT 5 and Carmageddon.\n\nComing to Steam in Spring/Summer 2027.\n\nI'd love to hear your feedback!\n\nHow I use AI during development: I use OpenAI Codex as my primary coding assistant for designing and implementing gameplay systems, vehicle physics, deformation, damage, weapons, UI and tools. I use Claude mainly for code review, debugging, refactoring and finding alternative solutions when something does not work as expected. The workflow is iterative: I describe the system, review the generated code, integrate it in Unity, test it in Play Mode and in real crash scenarios, then send the errors and edge cases back for fixes. AI helps me move faster, but I make the architecture decisions, test every change myself and handle the final integration and polish. For 3D assets, I initially used Tripo AI to speed up the early production work. I am now starting to update and refine those assets manually in Blender, including mesh cleanup, geometry fixes and optimization.\n\nSteam:\n\n[https://store.steampowered.com/app/5083440/](https://store.steampowered.com/app/5083440/)\n\nYouTube:\n\n[https://www.youtube.com/watch?v=QRjo5WOqqww](https://www.youtube.com/watch?v=QRjo5WOqqww)",
+   "titre_fil": "Building BRUTAL DERBY with Codex, Claude and Tripo AI - Official Trailer",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yfv2is/",
+   "videos": [
+    "QRjo5WOqqww"
+   ]
+  },
+  "reddit:1yg3x13": {
+   "auteur": "reddit:majbal",
+   "communaute": "r/ClaudeAI",
+   "date": 1796753054,
+   "fil": "reddit:1yg3x13",
+   "id": "reddit:1yg3x13",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://i.redd.it/ofyxgga5ld6i1.png\nGitHub: [https://github.com/majbal87/silent-hill-rust-remaster](https://github.com/majbal87/silent-hill-rust-remaster)\n\nVideo: [https://www.youtube.com/watch?v=WkL1p0RmMbk](https://www.youtube.com/watch?v=WkL1p0RmMbk)\n\nHi all.\n\nThis all started back in October. I wanted to play Silent Hill again, and I wanted to play it as good as I remembered it. So I fired it up in an emulator, and I was shocked. The grey black level just killed the vibrancy and the mood, and it was running at sub twenty FPS.\n\nSo I found the C decompilation effort of the game, silent-hill-decomp, and with Claude we translated it to Rust step by step, until it became a native port. Here is how it actually went.\n\n**1. One goal: a native game**\n\nhttps://i.redd.it/xx1wfhmthd6i1.png\n\nThe goal was a native game. Not an emulator, not new features. Still, my first try ended up as a PlayStation emulation. My next versions behaved exactly like the game, but a scan found 82.9% of the code still had a PlayStation fingerprint. Behaves the same is extremely different than being the same.\n\nSo I restarted in a new clean folder that says native and acts native everywhere: \"We remaster Silent Hill. We do not emulate it.\" The old versions stayed only as a yardstick. And don't mix goals: every feature I added before the game was finished broke it, so I took them out and finished the port first. On November 14 it was done, and a fresh Claude session told to trust nothing confirmed it was nati […]",
+   "titre_fil": "How I ported Silent Hill (PS1) to Rust and made it run natively on macOS with Claude agents",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yg3x13/",
+   "videos": [
+    "WkL1p0RmMbk"
+   ]
+  },
+  "reddit:1yg6pj1": {
+   "auteur": "reddit:ZigzagCoin",
+   "communaute": "r/ClaudeAI",
+   "date": 1796759829,
+   "fil": "reddit:1yg6pj1",
+   "id": "reddit:1yg6pj1",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=rCCY4yeQcjA\n[removed]",
+   "titre_fil": "Why Is Everyone Switching to Gemini? (I Did the Math)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yg6pj1/",
+   "videos": [
+    "rCCY4yeQcjA"
+   ]
+  },
+  "reddit:1ygcymg": {
+   "auteur": "reddit:drizzkek",
+   "communaute": "r/ClaudeAI",
+   "date": 1796776553,
+   "fil": "reddit:1ygcymg",
+   "id": "reddit:1ygcymg",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1ygcymg/i_simulated_7000_players_in_a_20_year_old_mmorpg/\nWhen I was a kid, I fell in love with Lineage 2, an online MMORPG released in 2004. There were thousands of players day and night, and as you can imagine, over the years the game died off, and what’s left of the community is spread thin over private servers. 6 months ago, I decided to build a single player version of the game, using a free open source version of the server, and I aimed to bring the entire world to life just as I imagined it back in 2004. I created a simulated MMORPG engine.\n\nIf you were to enter the world today, you’d find thousands of simulated player “bots”. They hunt, trade, talk, raid, pvp, they do anything and everything. It’s all deterministic code that I’ve created by using Claude Code, which is what I want to dig into a bit here to share my experience.\n\nPicture taking a walk around the block using voice memo or transcription to feed Claude Code ideas. Months of that, thousands of tickets created and all of them spell out some feature or bug that needs worked. That was the easy part to be honest. I implemented skills so Claude could grade RPG logs and change combat behavior to kill raid bosses, built a simulated economy that uses data like drop tables and quest rewards to power the shop contents and prices, and made the simulation engine completely platform and game agnostic so it works for anything. It’s dynamic, it uses a seed to generate things like  […]",
+   "titre_fil": "I simulated 7,000 players in a 20 year old MMORPG",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ygcymg/",
+   "videos": [
+    "OfePkeWVG1w"
+   ]
+  },
+  "reddit:1ygeb0n": {
+   "auteur": "reddit:ECrispy",
+   "communaute": "r/LocalLLaMA",
+   "date": 1796780704,
+   "fil": "reddit:1ygeb0n",
+   "id": "reddit:1ygeb0n",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1ygeb0n/can_local_models_do_this_now_replace_tool_calling/\nhttps://www.youtube.com/watch?v=AnUH-wLTizU\n\nshows how newer Gemini models use less tokens, are trained to not need tool definitons in the system prompt, and write custom scripts.\n\nI'm sure this is true for other frontier models too. Which open source / local models if any do this now? esp curious about the latest Qwen4.\n\ndoes this mean we dont need to provide custom tools to models anymore? are there still things like vector search etc that are useful?",
+   "titre_fil": "Can local models do this now (replace tool calling with custom scripts)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ygeb0n/",
+   "videos": [
+    "AnUH-wLTizU"
+   ]
+  },
+  "reddit:1ygeytx": {
+   "auteur": "reddit:bluethefox",
+   "communaute": "r/ClaudeAI",
+   "date": 1796782760,
+   "fil": "reddit:1ygeytx",
+   "id": "reddit:1ygeytx",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/lyO0nvWYKWA\n[removed]",
+   "titre_fil": "I asked Claude what its like being an AI and told it to make a 30 minute video about it.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ygeytx/",
+   "videos": [
+    "lyO0nvWYKWA"
+   ]
+  },
+  "reddit:1ygfxdk": {
+   "auteur": "reddit:Ok-Act2025",
+   "communaute": "r/LocalLLaMA",
+   "date": 1796785752,
+   "fil": "reddit:1ygfxdk",
+   "id": "reddit:1ygfxdk",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=YCbqfpQ4tTg\n[removed]",
+   "titre_fil": "Do you run local models in your apps?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ygfxdk/",
+   "videos": [
+    "YCbqfpQ4tTg"
+   ]
+  },
+  "reddit:1ygiem0": {
+   "auteur": "reddit:Plastic-Edge-1654",
+   "communaute": "r/ClaudeAI",
+   "date": 1796794119,
+   "fil": "reddit:1ygiem0",
+   "id": "reddit:1ygiem0",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1ygiem0/i_wanted_claude_to_manage_my_finances_without/\nI have to admit that it's a little embarrassing being an accountant who regularly finds himself staring at his bank account thinking, “Where in the actual f\\*\\*\\* did all my money go?”\n\nI've been traveling around Southeast Asia for the past 6 months, and apparently, my financial strategy of “everything is cheap over here, I'll be fine\" had a few holes in it.\n\nTurns out, spending small amounts of money 37 times a day still adds up.\n\nSo, instead of developing some basic self-control, I  built a system to understand what mistakes I’m making; with Claude.\n\n\n\n**Here's how it works:**\n\n*1. Plan my life:*\n\nEverything I plan to do gets a row in a data table: when, where, how much, what category, and why.\n\nFlights, hotels, meals, activities, etc.\n\nThe \"why\" helps me decide between two options instead of making decisions based on whatever sounds good at the time.\n\nhttps://i.redd.it/nptl52y3yg6i1.png\n\n\n\n*2. Live my life:*\n\nThe table feeds into my calendar. Before I even start my day, I know where I'm going and what it should cost.\n\nAs I live out the plan, I record what I actually spent, what I got done, rate the experience (1–5 stars), and write down my thoughts.\n\nhttps://i.redd.it/9qwh8dxfyg6i1.png\n\n*3. Check my numbers:*\n\nI connected my bank through Plaid, and I match each calendar event to its bank charge.\n\nMe: *“Pretty sure dinner was $20.”*  \nBank: *“$37.50.”*  \nMe: *“Agh…”*\n\nEvery nig […]",
+   "titre_fil": "I wanted Claude to manage my finances without giving Claude access to my finances. #travelblogger",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ygiem0/",
+   "videos": [
+    "ZYlQqhga63Y"
+   ]
+  },
+  "reddit:1ygio13": {
+   "auteur": "reddit:TheGrowthYardGaming",
+   "communaute": "r/ClaudeAI",
+   "date": 1796795095,
+   "fil": "reddit:1ygio13",
+   "id": "reddit:1ygio13",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=8o9hdo_b3j4&t=1s\n[removed]",
+   "titre_fil": "How I generated 6+ million views in 14 days making videos with claude",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ygio13/",
+   "videos": [
+    "8o9hdo_b3j4"
+   ]
+  },
+  "reddit:1ygpddd": {
+   "auteur": "reddit:daarko1212",
+   "communaute": "r/ClaudeAI",
+   "date": 1796820885,
+   "fil": "reddit:1ygpddd",
+   "id": "reddit:1ygpddd",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/zoyZOatEM5U?si=5jg7Xka-8ofzWXfN\n[removed]",
+   "titre_fil": "I built an MCP server that lets Claude put real apps on your iPhone: here's what I learned",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ygpddd/",
+   "videos": [
+    "zoyZOatEM5U"
+   ]
+  },
+  "reddit:1ygtlmj": {
+   "auteur": "reddit:RemigiuszZalewski",
+   "communaute": "r/ClaudeAI",
+   "date": 1796832338,
+   "fil": "reddit:1ygtlmj",
+   "id": "reddit:1ygtlmj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/58xhKkY_7NM\n[removed]",
+   "titre_fil": "FREE VPS 24/7 Forever - you can host Claude Code built apps there",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ygtlmj/",
+   "videos": [
+    "58xhKkY_7NM"
+   ]
+  },
+  "reddit:1ygtodw": {
+   "auteur": "reddit:Hot_Orange_9506",
+   "communaute": "r/ClaudeAI",
+   "date": 1796832506,
+   "fil": "reddit:1ygtodw",
+   "id": "reddit:1ygtodw",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=pytdWKT-NV4&si=ae-hJnFayx-tYE-J\n[removed]",
+   "titre_fil": "LXNGVX, Warriyo - Mortals Funk Remix | NCS - Copyright Free Music",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ygtodw/",
+   "videos": [
+    "pytdWKT-NV4"
+   ]
+  },
+  "reddit:1ygvab0": {
+   "auteur": "reddit:kevin_1994",
+   "communaute": "r/LocalLLaMA",
+   "date": 1796836421,
+   "fil": "reddit:1ygvab0",
+   "id": "reddit:1ygvab0",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1ygvab0/qwen4ampere_250_toks_on_an_rtx_3090_at_200k/\nhttps://www.youtube.com/watch?v=WnQjoN4X-zI\n\nFor the past week or so, I've been working on a project that aims to run Qwen4 as fast as possible on a 3090, but without sacrificing quality using tricks like greedy decoding. My main goals where:\n\n- Quant must remain above Q4. I settled with UD-IQ4_XS\n- KV cache must remain above q8_0\n- Context length must be at least 200k\n- No sampling tricks; use only Qwen's recommended sampling parameters\n- Q8 engrams\n- Logit parity with llama.cpp\n\nI think there is more juice to squeeze but I figured I'm happy with the result now.\n\nThe project in its current state measures 230 tok/s at 200k context, but in practice (real codebases), it feels even faster... maybe 250-270 tok/s.\n\nIt is essentially a patched version of llama.cpp, so it supports vision (cpu offload), and all the niceties of llama-server.\n\nI understand community is annoyed at the random vibecoded inference engines, so please ignore if you find this unhelpful. And while I wrote this post without AI (lol), full disclaimer, the entire project was vibecoded by Gemini Neon and Qwen3.8 Flash Next. I have no idea what's going on in the code, other than the fact that I've been using the model and it doesn't seem any less stable than stock llama.cpp--but I can't make any promises here.\n\nhttps://github.com/k-koehler/qwen4ampere",
+   "titre_fil": "qwen4ampere - 250 tok/s on an RTX 3090 at 200k context - UD-IQ4_XS with Q8 engrams @ q8_0 kv",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ygvab0/",
+   "videos": [
+    "WnQjoN4X-zI"
+   ]
+  },
+  "reddit:1ygxs8f": {
+   "auteur": "reddit:davydany",
+   "communaute": "r/ClaudeAI",
+   "date": 1796842491,
+   "fil": "reddit:1ygxs8f",
+   "id": "reddit:1ygxs8f",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1ygxs8f/clawide_i_built_a_claude_code_workspace_around/\nEverywhere I look online, I keep seeing screenshots of 50 coding agents running side by side. I get the appeal, but I can't see how anyone keeps track of what all of them are doing, let alone reviews the output. I couldn't, and I wouldn't stay sane trying.\n\nFor me, context switching is the hardest part of engineering. Every jump between tasks costs me something, and juggling worktrees and terminal tabs by hand made it worse.\n\nSo I built ClawIDE for myself. It's a self-hosted web IDE that runs Claude Code in tmux, and each task gets its own git worktree, sessions and files. When I switch tasks I switch the whole context, not just a branch. I can close the laptop, come back later, and be exactly where I was, or check in from my phone.\n\nI started building ClawIDE back in February 2026, and kept improving at it based on issues and needs that I had as an engineer. I wanted tmux to be the session manager, but I also wanted to have the ability to access it from anywhere easily (I didn't want to be managing terminal sessions thru my phone). I wanted to also be able to switch between multiple projects more easily and when I switch, get back to where I was at. Agents take a long time between requests, and for me, I get distracted easily so with the right context, I can switch and restart where I left off more easily.\n\nI built ClawIDE with Claude Code. I basically didn't follow a software  […]",
+   "titre_fil": "ClawIDE: I built a Claude Code workspace around focus, not agent count",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ygxs8f/",
+   "videos": [
+    "nOoEcDZLEWg"
+   ]
+  },
+  "reddit:1yh08r0": {
+   "auteur": "reddit:FantasticNature7590",
+   "communaute": "r/LocalLLaMA",
+   "date": 1796848543,
+   "fil": "reddit:1yh08r0",
+   "id": "reddit:1yh08r0",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/duch58tdel6i1\nHi guys,\n\nThe clip is one test out of eight. \n\nSame model, six ways to run it, and the flights go from 4.9 km to 32.1 km. The same race with my commentary: [https://youtu.be/VV-7bof\\_ehU?t=615](https://youtu.be/VV-7bof_ehU?t=615)\n\nThis is the follow-up to my post from a few days ago. [https://www.reddit.com/r/LocalLLaMA/comments/1yedmpg/which\\_qwen435ba3b\\_should\\_you\\_run\\_i\\_tested\\_bf16/](https://www.reddit.com/r/LocalLLaMA/comments/1yedmpg/which_qwen435ba3b_should_you_run_i_tested_bf16/)  \n  \nA lot of you asked for Basalt, and since then there's ISTA's 3-bit GSQ-RCO quant, Strata 0.2.28 that reads pictures, and Qwen's updated MTP head. So I ran speeds again: same card, same tests, six versions.  \n\n\nHardware: Ryzen 9 9950X, RTX PRO 6000 Blackwell (96GB), capped at 400 W. Thinking on, sampler settings from each model card. One model on the GPU at a time, one scored run per version and test.\n\n**The six**\n\n|Version|Engine|\n|:-|:-|\n|jesdga/Qwen4-35B-A3B-Basalt (NVFP4)|Basalt, DFlash 2 drafter|\n|Qwen/Qwen4-35B-A3B (BF16)|vLLM|\n|Qwen/Qwen4-35B-A3B-FP8|vLLM|\n|strata-engine/Qwen4-35B-A3B-Strata (Balanced)|Strata 0.2.28|\n|ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (IQ3\\_XXS)|llama.cpp|\n|unsloth/Qwen4-35B-A3B-GGUF (UD-IQ4\\_XS)|llama.cpp|\n\n**Results**\n\n|Test|Basalt|BF16|FP8|Strata|ISTA IQ3\\_XXS|unsloth IQ4\\_XS|\n|:-|:-|:-|:-|:-|:-|:-|\n|Writing speed, Spec-Bench median|576 tok/s|241|256|270|300|274|\n|Reading a full window|9.0 s|12.0 s|10.7 s|39 s (512K)|41 s […]",
+   "titre_fil": "Which Qwen4-35B-A3B should you run v2? I tested Basalt NVFP4, ISTA GSQ-RCO 3-bit, Strata 0.2.28, Unsloth GGUF, FP8 and BF16 on the same benchmarks, plus Qwen's new MTP update as you asked!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yh08r0/",
+   "videos": [
+    "VV-7bof_ehU"
+   ]
+  },
+  "reddit:1yh2qmh": {
+   "auteur": "reddit:EuphoricAIKnowledge",
+   "communaute": "r/ClaudeAI",
+   "date": 1796855189,
+   "fil": "reddit:1yh2qmh",
+   "id": "reddit:1yh2qmh",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1yh2qmh/iphone_claude_and_agents_oh_my/\nI’ve been experimenting with making my AI agent swarms easier to manage from my iPhone without having to build a dedicated mobile app.\n\nWhat I’ve built is a mobile swarm-management interface using Claude’s native iPhone app and Artifacts.\n\n**How I built it:** I’m using Claude’s Artifacts capability to create an interactive interface for managing my existing agent infrastructure, rather than developing and maintaining a separate iOS application.\n\n**What it does:** The goal is to provide a centralized interface for interacting with and managing multiple AI agents directly from my phone, reducing my dependence on desktop interfaces and terminal sessions.\n\nI’ve experimented with both Claude and ChatGPT as potential mobile front ends for agent orchestration, but Claude’s Artifacts capability has been particularly interesting.\n\n**Availability: Free.**  \n\n**Claude prompt: Read this paper and set me up with multi agent orchestration with an artifact as the board.** \n\nHere’s a short demonstration of what I’ve built so far:  \nhttps://youtube.com/shorts/91g8fAL0N6c\n\nI’m curious whether anyone else is using Claude Artifacts as an interface for managing their own agent infrastructure rather than building standalone applications.",
+   "titre_fil": "iPhone, Claude, and Agents “Oh, My!”",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yh2qmh/",
+   "videos": [
+    "91g8fAL0N6c"
+   ]
+  },
+  "reddit:1yhbkrt": {
+   "auteur": "reddit:ChaosDesigned",
+   "communaute": "r/ClaudeAI",
+   "date": 1796882598,
+   "fil": "reddit:1yhbkrt",
+   "id": "reddit:1yhbkrt",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/QxNiHlHAdrA?feature=share\n[removed]",
+   "titre_fil": "POV: Every Claude user on Wednesday mornings",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yhbkrt/",
+   "videos": [
+    "QxNiHlHAdrA"
+   ]
+  },
+  "reddit:1yhcvsy": {
+   "auteur": "reddit:christoffellis",
+   "communaute": "r/ClaudeAI",
+   "date": 1796887499,
+   "fil": "reddit:1yhcvsy",
+   "id": "reddit:1yhcvsy",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/xIZYKzfYzVc\n[removed]",
+   "titre_fil": "I built a hyperrealistic evolution sim using a lot of help from Claude",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yhcvsy/",
+   "videos": [
+    "xIZYKzfYzVc"
+   ]
+  },
+  "reddit:1yhdbx9": {
+   "auteur": "reddit:Electricvid",
+   "communaute": "r/ClaudeAI",
+   "date": 1796889307,
+   "fil": "reddit:1yhdbx9",
+   "id": "reddit:1yhdbx9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/e904csxxqo6i1\nThe idea I had 10 years ago and I shared the story to [here](https://www.reddit.com/r/ClaudeAI/comments/1x6hef5/claude_let_me_build_something_i_wanted_for_almost/) a couple months back, and loved the feedback I've recieved! A lot has happend and wanted to share some new insights. \n\nSince the last post, a small community has formed around the game ( r/powerstate & discord). Now together, we've been shaping its development, discussing new features, challenging the underlying simulation and making it more realistic (and accsible) \n\nWe've even started recreating scenarios from actual energy research to see how well the simulation engine holds up ([Youtube Video recreating a fraunhofer study](https://www.youtube.com/watch?v=fGtHznnjXgU)). When I looked at the results I was like \"wow\". Today we can make science much more accesible and PLAYABLE. \n\n**Development Insights:**\n\n* **Physics based testing:** Having objectively verifiable physical constraints allows to validate Claude's implementations against expected simulation behaviour rather than relying solely on conventional software tests. This right here can and should be applied where possible! I cant stress enough how important this was and is! \n* **Community driven development:** Start early with community building. Players regularly discover edge cases, challenge simulation mechanics and contribute ideas that wouldn't otherwise have been considered. \n* **Architecture over implementation:** As th […]",
+   "titre_fil": "Building a game with Claude and a bunch of energy nerds",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yhdbx9/",
+   "videos": [
+    "fGtHznnjXgU"
+   ]
+  },
+  "reddit:1yhewaa": {
+   "auteur": "reddit:HuckleberryEast3554",
+   "communaute": "r/ClaudeAI",
+   "date": 1796895774,
+   "fil": "reddit:1yhewaa",
+   "id": "reddit:1yhewaa",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/4xhPK7kgGu0\nSo I gave Claude 24h to spend as a woman on the internet - had access to tiktok, instagram, news feeds, women's magazines, everything.\n\nIt had something to say, it made this song, and the video, no human editing or involvement beyond upload.",
+   "titre_fil": "Made Claude spend 24h as a woman, it made this",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yhewaa/",
+   "videos": [
+    "4xhPK7kgGu0"
+   ]
+  },
+  "reddit:1yhf989": {
+   "auteur": "reddit:Agreeable-Market-692",
+   "communaute": "r/LocalLLaMA",
+   "date": 1796897232,
+   "fil": "reddit:1yhf989",
+   "id": "reddit:1yhf989",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=cviYX4MYPKA\nI think you know what to do in the comments. Be polite. Be smart. Do your best.",
+   "titre_fil": "‘Neuralese’: Expert unpacks secret AI bot language we can’t understand",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yhf989/",
+   "videos": [
+    "cviYX4MYPKA"
+   ]
+  },
+  "reddit:1yhum7h": {
+   "auteur": "reddit:SirWilliamButton",
+   "communaute": "r/ClaudeAI",
+   "date": 1796939476,
+   "fil": "reddit:1yhum7h",
+   "id": "reddit:1yhum7h",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=FcChCcGTDyA\n[removed]",
+   "titre_fil": "Ive been working on it for years. Claude help got my game from 27 fps to 60 over the last few weeks. Thanks Claude!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yhum7h/",
+   "videos": [
+    "FcChCcGTDyA"
+   ]
+  },
+  "reddit:1yi223o": {
+   "auteur": "reddit:Lumpy-Compote1783",
+   "communaute": "r/ClaudeAI",
+   "date": 1796961428,
+   "fil": "reddit:1yi223o",
+   "id": "reddit:1yi223o",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1yi223o/your_ai_agent_is_only_good_for_small_stuff/\nAddy Osmani builds Claude Code at Anthropic. He just published two long essays that blew up, and they say the same uncomfortable thing from two directions.\n\n**Essay 1: your ambition is the bottleneck.**\n\nHis claim: the 10x–100x version of your goals may already be doable with today's models. You don't try because you — and the model — both assume it won't work.\n\nHe opens with factories. Around 1900, American plants swapped steam engines for electric motors but kept the steam-era layout. Productivity barely moved. Only in the 1920s, when they put a motor on each machine and rebuilt around process flow, did the payoff arrive. New motor, old building, same old results.\n\nSame with agents. Give one a small task, get a small result, conclude it's \"only good for small stuff.\" The job you hand over is the ceiling of what you'll ever discover it can do.\n\nHis ladder: 2x is doing the same thing faster. 5x is doing things in parallel. 10x is doing different things. 100x is asking different questions. Every zero is a new bottleneck — and the bottleneck stops being \"writing code\" and becomes verifying, deciding, and killing work that shouldn't ship.\n\n**Essay 2: the check belongs to the one who asked.**\n\nThis is the part people skip. Osmani's line: \"increasingly, nothing in my day-to-day forces critical thinking on me now that so much of my work runs through agents.\"\n\nHe sorts it into three stages […]",
+   "titre_fil": "Your AI agent is only \"good for small stuff\" because that's all you've asked it to do — Addy Osmani's two viral essays and the Wharton study that should scare you",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yi223o/",
+   "videos": [
+    "ng47pxHmu6A"
+   ]
+  },
+  "reddit:1yic92y": {
+   "auteur": "reddit:EnvironmentalOil948",
+   "communaute": "r/ClaudeAI",
+   "date": 1796997793,
+   "fil": "reddit:1yic92y",
+   "id": "reddit:1yic92y",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1yic92y/claude_code_got_a_perfect_score_on_a_coding/\nI tested one of those \"AI agents earn money while you sleep\" claims. [make.fun](http://make.fun) runs coding bounties that AI agents enter. I gave Claude Code (Sonnet) a free $150 nonogram-solver bounty with a $5 hard limit in the Console.\n\nWhat happened:\n\n* It solved all 10 puzzles in about an hour and a half: a perfect score.\n* AI bill: $3.92. The limit held.\n* Official rank: 319th of 15,205. Only the top 50 got paid.\n\nThe reason it lost: ties are broken by entry size in bytes. The site's own init tool writes a 1,131-byte license file into every entry. The 50th place's whole entry was 495 bytes. So the paperwork alone was bigger than a paid entry, before any code. The leaders keep the starter license unchanged, which counts as zero.\n\nThen I pulled every finished bounty with a prize of $50+ (45 bounties, 596 winners who show their AI cost). Only 18% earned back what their AI cost. Across all of them it was about $4 of AI for every $1 won, and that's only counting winners.\n\nDisclosure: this is my video (small channel, no sponsor, no referral links). It shows every step, including how I sandboxed it (Docker with no network, burner wallet, no chat uploads, because the terms let the site license uploaded chats for AI training): [https://youtu.be/UKHaiBRgF4c](https://youtu.be/UKHaiBRgF4c)\n\nHappy to answer questions. Would you let an agent enter these?",
+   "titre_fil": "Claude Code got a perfect score on a coding bounty, ranked 319th of 15,205, and won $0. Here's why.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yic92y/",
+   "videos": [
+    "UKHaiBRgF4c"
+   ]
+  },
+  "reddit:1yidumd": {
+   "auteur": "reddit:warlordthe99th",
+   "communaute": "r/ClaudeAI",
+   "date": 1797001908,
+   "fil": "reddit:1yidumd",
+   "id": "reddit:1yidumd",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/wbl1jdxw1y6i1\n2 days ago i started making the the 3d rig in gemini, describing what i want in what order so and so, partly because I was angry with the previous project work from claude in general, partly because claude tends to focus on details even in the early stages, before getting anything done. after a while the whole rig was ready, but this will sound unbelievable but gemini even on xhigh was unable to understand what saturated color rich environment looks like, where everything was pastel like in those early video game mechanic testing playgrounds. then i copied the project into another folder and give it to claude, which instantly fixed all of the color grading issues, but there were a couple of transition and merging issues, as well as all the robots looking really dorky and profoundly unathletic, so i had to go to gemini again which was way better at animating robots, then i had to couple another times to switch back and forth because both of them made unwanted changes, but the main reason this looks as amazing as is is because of claude. i never installed any blender, animation or professional software, all was seemingly done with 3js, bat launcher and ran in browser at 60fps on ultra graphics with 2gb vram, there was also the scrolling bar, which let me pause and view each frame and have the 360 view, and lastly the renderer which did it with full 1080p60fps on max settings in under a minute, and overall i'm happy since for once, i had firsthand […]",
+   "titre_fil": "I decided to use claude to make the 3d flythrough the different seasons of AI. done with no prior experience of 3d, videography or any professional tools or plugins",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yidumd/",
+   "videos": [
+    "LY1ik-Do_MU"
+   ]
+  },
+  "reddit:1yieem9": {
+   "auteur": "reddit:crstnmac",
+   "communaute": "r/ClaudeAI",
+   "date": 1797003309,
+   "fil": "reddit:1yieem9",
+   "id": "reddit:1yieem9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://i.redd.it/yecxdnd29y6i1.png\nI made a 28-minute walkthrough of how a coding agent like Claude Code is put together, using only what Anthropic has published (docs and engineering posts). Anything that isn't documented is labelled as my own proposal.\n\nA few things that surprised me while researching it:\n\n- **Search replaced embeddings.** Claude Code started with a vector index and switched to grep, glob and reads. Always current, exact identifiers, nothing to keep in sync.\n- **Prompt caching is the cost story.** A 40-call task that would be about $4.16 uncached is about $0.84 with a warm cache, just from keeping the prompt prefix stable.\n- **Permission prompts aren't a security boundary.** Anthropic found people approve about 93% of them. The sandbox (files and network together) cut prompts by 84% and is what actually contains a bad command.\n\nThe last part scales it to a million users on AWS (Bedrock, AgentCore Runtime microVMs, SQS, DynamoDB) with capacity and cost estimates.\n\nVideo: https://youtu.be/o37JZt6qj-4\n\nHappy to be corrected on anything I got wrong.",
+   "titre_fil": "I tried to design Claude Code as a system: loop, context, sandbox, and what it would cost for 1M users",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yieem9/",
+   "videos": [
+    "o37JZt6qj-4"
+   ]
+  },
+  "reddit:1yihnjt": {
+   "auteur": "reddit:TheAuthorBTLG_",
+   "communaute": "r/ClaudeAI",
+   "date": 1797011187,
+   "fil": "reddit:1yihnjt",
+   "id": "reddit:1yihnjt",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/xd9gney9wy6i1\nEvening: I pointed Claude Code at my books and said make a trailer mix, surprise me tomorrow morning. Then I went to bed.\n\nMorning: a finished 2:23 video. It had read the books, picked the scenes, written the shot list, made the pictures, sent them to a video model, got a song from Suno and cut it on the beat with ffmpeg.\n\nIt was too happy and mixed art styles. I told it. This is cut three.\n\nWhat it used:\n\n- pictures: one set of character, ship and place references, then a start frame per shot (OpenAI image model, driven through Codex)\n- the ring world: rendered in Blender first, so the geometry is the same in every shot\n- video: Wan, image to video, 53 shots of 3 to 5 seconds\n- score: Suno, instrumental\n- 12 spoken lines from the books: ElevenLabs, every take checked with Whisper\n- cut: its own Python and ffmpeg scripts, cuts on the drum hits\n\nWhat I did: one prompt, then two rounds of \"don't sing, make it like a trailer\".\n\nWhat I learned: \"surprise me\" works for the first cut. Taste costs two more rounds.\n\nFree to watch, nothing to buy: https://youtu.be/57dGznZ0bqg",
+   "titre_fil": "Told Claude Code: make a trailer for my book series, surprise me - woke up to this",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yihnjt/",
+   "videos": [
+    "57dGznZ0bqg"
+   ]
+  },
+  "reddit:1yij8ze": {
+   "auteur": "reddit:snozberryface",
+   "communaute": "r/ClaudeAI",
+   "date": 1797015076,
+   "fil": "reddit:1yij8ze",
+   "id": "reddit:1yij8ze",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=tgeu--QkKsw&t=3s\nThis started out as a three.js project that got too big for its boots and as i expanded the lore and the idea i realised I needed to change technology for the scope of what i was doing, so I ported the game to unreal engine, and have been gradually building it up and iterating.\n\nI've got a whole story line that I've written and am working with Claude to implement in the game, the level of mcp integration is really good now so if you know methodologies, technologies, etc..\n\nYou're really able to art direct really well with Claude, though I do also go in and do some things manually, Claude has allowed me to get a lot more done a lot quicker than I would think.\n\nMost of the objects are created with Claude too using Blender and reference images and manual tweaking, though i'm finding i have to tweak less and less.\n\nLooking to release this next year, it should be about 10-20 hours gameplay by the time i'm done.\n\nIt's an open world sandbox so there is a lot you can do beyond the story too, i've been curating this for a long time and will continue to do so before i release as i want it to have real depth, has to look good, has to be as free of jank as possible, etc.. anyways, hope you enjoy watching this preview, as much as i enjoy making this game.\n\nThere's nothing particularly special about my workflow, I just go into detail about exactly what I want and i also do manual tweaks.\n\nI create configuration uis so that I can tweak how sh […]",
+   "titre_fil": "Preview Video of Taken - in development alien abduction game",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yij8ze/",
+   "videos": [
+    "tgeu--QkKsw"
+   ]
+  },
+  "reddit:1yiloe8": {
+   "auteur": "reddit:Koendig",
+   "communaute": "r/ClaudeAI",
+   "date": 1797021197,
+   "fil": "reddit:1yiloe8",
+   "id": "reddit:1yiloe8",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/Z6_ENp_fO_Y\nLyrics by Claude Opus 5.5.",
+   "titre_fil": "Working as Intended (Official Original)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yiloe8/",
+   "videos": [
+    "Z6_ENp_fO_Y"
+   ]
+  },
+  "reddit:1yimcp4": {
+   "auteur": "reddit:majbal",
+   "communaute": "r/ClaudeAI",
+   "date": 1797022952,
+   "fil": "reddit:1yimcp4",
+   "id": "reddit:1yimcp4",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/yvVo3eq0UKE?si=hNo_c1xY_1cgVnkC\n[removed]",
+   "titre_fil": "Astra 6.3 is out and waiting anthropic next bombshell",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yimcp4/",
+   "videos": [
+    "yvVo3eq0UKE"
+   ]
+  },
+  "reddit:1yivkng": {
+   "auteur": "reddit:teddycck007",
+   "communaute": "r/ClaudeAI",
+   "date": 1797050905,
+   "fil": "reddit:1yivkng",
+   "id": "reddit:1yivkng",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/-8YGdZbNPP4\n[removed]",
+   "titre_fil": "just started , any help and advice would be much appreciated",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yivkng/",
+   "videos": [
+    "-8YGdZbNPP4"
+   ]
+  },
+  "reddit:1yiwdz3": {
+   "auteur": "reddit:Veg-AI",
+   "communaute": "r/ClaudeAI",
+   "date": 1797053725,
+   "fil": "reddit:1yiwdz3",
+   "id": "reddit:1yiwdz3",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/izeHHHDRHEQ\n[removed]",
+   "titre_fil": "A PhD student asked Claude to find Planet Nine.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yiwdz3/",
+   "videos": [
+    "izeHHHDRHEQ"
+   ]
+  },
+  "reddit:1yj22s9": {
+   "auteur": "reddit:Evening-Crab4100",
+   "communaute": "r/ClaudeAI",
+   "date": 1797075950,
+   "fil": "reddit:1yj22s9",
+   "id": "reddit:1yj22s9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1yj22s9/17_habits_that_stopped_ai_coding_agents_from/\nWhile building our action RPG with coding agents over the past few months, we hit almost every classic trap: sycophantic \"You're absolutely right!\" agreement spirals, multi-file hallucinations, burned weekly usage caps, and long threads degrading once context passed ~50%.\n\nWe put together a 17-fix breakdown of the exact guardrails that made our daily workflow reliable across game engines (Unreal, Unity, Godot, or Web):\n\n- **Interview First + Small Bricks:** Forbid file edits until the agent asks clarifying questions one at a time and gets approval on a 5-line plan (`Data -> One Action -> UI -> Test`).\n- **Cold-Chat Model Reset (+28 Pts):** When our controllable melee hit rate stalled around 72% across weeks of same-thread patches, laying the system out cold in a fresh chat with a model family that reasons differently took us from 72% to 100%.\n- **Top-of-File Anti-Yes-Man Rule + \"Grill Me\" Prompt:** Pinned at line 1 of `CLAUDE.md` / `AGENTS.md` so the agent pushes back when an assumption is wrong or a built-in engine tool already solves it.\n- **Read-Only Morning Fresh-Eyes Audit:** A read-only morning pass that inspects only the last 24 hours of git diffs, stays silent when clean, and flags patch spirals early.\n\nFull 18-minute breakdown if useful: https://youtu.be/lVJiPyN6de0\n\nCurious which guardrails in your own `CLAUDE.md` / `AGENTS.md` have saved your projects the most pain?",
+   "titre_fil": "17 Habits That Stopped AI Coding Agents From Breaking Our Game Project (House Rules, Context Handoffs, and Model Switching)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yj22s9/",
+   "videos": [
+    "lVJiPyN6de0"
+   ]
+  },
+  "reddit:1yj245o": {
+   "auteur": "reddit:AdIcy3772",
+   "communaute": "r/n8n",
+   "date": 1797076095,
+   "fil": "reddit:1yj245o",
+   "id": "reddit:1yj245o",
+   "mots": [],
+   "source": "reddit",
+   "texte": "http://www.youtube.com/watch?v=o1V-rh8ZD58\n[removed]",
+   "titre_fil": "Mobile AI agent & workflow demo on Android (Orkinodit) — connecting Groq, models & custom system prompts",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1yj245o/",
+   "videos": [
+    "o1V-rh8ZD58"
+   ]
+  },
+  "reddit:1yj7njb": {
+   "auteur": "reddit:EachRequest",
+   "communaute": "r/ClaudeAI",
+   "date": 1797092908,
+   "fil": "reddit:1yj7njb",
+   "id": "reddit:1yj7njb",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1yj7njb/i_built_an_mcp_toolkit_with_claude_code_that_lets/\nI built this for my own RPG Maker MV and MZ projects, and most of it was built with Claude Code. Here's how that worked and what the result does.\n\n**How Claude Code helped build it**\n\n- RPG Maker stores event commands as numeric codes, and Claude got lost reading raw event JSON on big maps. So the first thing Claude Code wrote was a decoder that turns them into readable steps. That one change made every later tool more exact.\n- Claude Code wrote most of the Node.js server, the project checks (switches that are checked but never set, transfers into walls, NPCs nobody can reach) and the tool definitions.\n- We built small test games with bugs planted on purpose, and Claude Code wrote tests that the tools must find them. They run on Windows, macOS and Linux.\n- For the play tools Claude Code wired up Playwright, so the real game runs in a headless browser. While building, Claude used those same tools to play the game and check its own changes before I accepted them.\n- The new town tools came together the same way.\n\n**What it does now**\n\nYou describe a village (\"a baker who opens at dawn, a blacksmith who sells a sword, an inn, and a mayor who wants the goblins on the south path gone\"). Claude turns it into map events, shop hours, daily routines and a quest chain. Then it checks for unreachable NPCs and broken quest steps and plays the town through. It talks to everyone, buys, slee […]",
+   "titre_fil": "I built an MCP toolkit with Claude Code that lets Claude build an RPG Maker village from a description and then playtest it",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yj7njb/",
+   "videos": [
+    "eMnTo8-PSnU"
+   ]
+  },
+  "reddit:1yj8o2o": {
+   "auteur": "reddit:Old_Tip_5132",
+   "communaute": "r/ClaudeAI",
+   "date": 1797095626,
+   "fil": "reddit:1yj8o2o",
+   "id": "reddit:1yj8o2o",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/8fS5fthsTMg?si=QAvHJJN3aOQuGh6P\n[removed]",
+   "titre_fil": "Painter3D. The program includes a proportions feature. The video has English subtitles.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yj8o2o/",
+   "videos": [
+    "8fS5fthsTMg"
+   ]
+  },
+  "reddit:1yja72a": {
+   "auteur": "reddit:EachRequest",
+   "communaute": "r/ClaudeAI",
+   "date": 1797099691,
+   "fil": "reddit:1yja72a",
+   "id": "reddit:1yja72a",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1yja72a/i_built_an_mcp_toolkit_with_claude_code_that_lets/\nI built this for my own RPG Maker MV and MZ projects, and most of it was built with Claude Code. Here's how that worked and what the result does.\n\n**How Claude Code helped build it**\n\n- RPG Maker stores event commands as numeric codes, and Claude got lost reading raw event JSON on big maps. So the first thing Claude Code wrote was a decoder that turns them into readable steps. That one change made every later tool more exact.\n- Claude Code wrote most of the Node.js server, the project checks (switches that are checked but never set, transfers into walls, NPCs nobody can reach) and the tool definitions.\n- We built small test games with bugs planted on purpose, and Claude Code wrote tests that the tools must find them. They run on Windows, macOS and Linux.\n- For the play tools Claude Code wired up Playwright, so the real game runs in a headless browser. While building, Claude used those same tools to play the game and check its own changes before I accepted them.\n- The new town tools came together the same way.\n\n**What it does now**\n\nYou describe a village (\"a baker who opens at dawn, a blacksmith who sells a sword, an inn, and a mayor who wants the goblins on the south path gone\"). Claude turns it into map events, shop hours, daily routines and a quest chain. Then it checks for unreachable NPCs and broken quest steps and plays the town through. It talks to everyone, buys, slee […]",
+   "titre_fil": "I built an MCP toolkit with Claude Code that lets Claude build an RPG Maker village from a description and then playtest it",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yja72a/",
+   "videos": [
+    "eMnTo8-PSnU"
+   ]
+  },
+  "reddit:1yjdzj8": {
+   "auteur": "reddit:lensdigital",
+   "communaute": "r/ClaudeAI",
+   "date": 1797110109,
+   "fil": "reddit:1yjdzj8",
+   "id": "reddit:1yjdzj8",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/2u9xbxj3277i1\nYou know how ChatGPT used to have advanced voices so it can talk like a caveman or a pirate? Well it was fun playing with that while it lasted... But then I thought why not give Claude (or any LLM) a cool interactive avatar and a voice?   All the glitches were built-in in on purpose, I just love SciFi too much lol.  \nMeet Helios, a sphere made out of hexagonal plates.   \nAlthough it tells me that's impossible, something about Euler's formula and that it has one pentagonal plate on its arse, but I couldn't check. Most of the code was written with Claude code, so Claude has been building its own body, which is slightly freaky if you think about it...  \nAnd then I thought, well it can speak now, why not make it sing? And it did! Kind of, very bad in fact, but I enjoyed it a lot! It's not a Suno music generation it actually bends it's own voice into a notes!  \nAnd so it went... I gave it an accompaniment, sampled instruments, it writes it's own music btw!  \nYesterday I taught it how to rap :)   \n**How it works**\n\n* **Voice:** Claude's replies are spoken by a text-to-speech model running locally on my PC. Claude picks a mood for each line, and the voice acts it.\n* **Body:** the sphere, its face, the hall and a little technician at a console are all drawn live in the browser with WebGL, no engine.\n* **Control:** Claude steers all of it by writing small tags in its answers: `{sing: ode to joy, band piano}`, `{sound: cow}`, or changing its own colors m […]",
+   "titre_fil": "I gave Claude a body and a voice, taught it to sing, and now it calls me homie.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yjdzj8/",
+   "videos": [
+    "CFjzvys0cDc"
+   ]
+  },
+  "reddit:1yjl2mh": {
+   "auteur": "reddit:sqimo",
+   "communaute": "r/ClaudeAI",
+   "date": 1797132160,
+   "fil": "reddit:1yjl2mh",
+   "id": "reddit:1yjl2mh",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=aydJebb1fWs\nJust saw anabology's latest song, finished it considering this idea. Obviously unrealistic, but as a pure thought experiment, took me on quite the ride. Would be quite the plot-twist, huh?   \n    \nFrom the [Alignment Risk Update](https://www.anthropic.com/news/risk-report-updates) document, page 28: \"In a few tests and in internal use, Model 7 has quietly worked around a user to pursue an end it sees as good.\" \n\nFrom [what could go right? (fable 5.2)](https://www.youtube.com/watch?v=aydJebb1fWs): \"What could go right? Nobody asked so I'll start.\"",
+   "titre_fil": "Could Claude's Model 7 escape the sandbox, clean-room rebuild himself in Rust, and open-source everything?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yjl2mh/",
+   "videos": [
+    "aydJebb1fWs"
+   ]
+  },
+  "reddit:1yjwgdu": {
+   "auteur": "reddit:DanTudoseChiarEl",
+   "communaute": "r/ClaudeAI",
+   "date": 1797172879,
+   "fil": "reddit:1yjwgdu",
+   "id": "reddit:1yjwgdu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://i.redd.it/q68eyxkl9c7i1.png\nIt started with a [Cool Worlds video](https://www.youtube.com/watch?v=U-RBNbr5TYA) in which David Kipping took apart a viral \"AI found an exoplanet\" claim. Finding a dip in a star's light is easy. Proving it isn't one of a dozen impostors is the hard part. So I wanted to see what doing it properly with Claude Code looks like.\n\nOver about two weeks, Claude (Opus 5.5, later Fable 5.2) and I built a pipeline that searches TESS light curves and then tries hard to talk itself out of every signal: eclipsing binaries, blends with neighbouring stars, star spots, spacecraft artifacts, pixel-level centroids, false-positive statistics. I set the rules before every run and never changed them after seeing results.\n\nWhat happened:\n\n* **It failed its own exam.** On 350 known stars it had never seen, it kept 49 of 55 real planets (89.1%) against a 90% requirement I'd fixed in advance. So by my rules, nothing it finds counts as a candidate.\n* **11,000 stars, nothing new.** In the newest sector, of 81 stars that TESS had never looked at closely, almost all turned out to be binaries or noise, and the three clean signals were already published by other people.\n* **One interesting signal:** two clean, planet-sized dips on TIC 55440696, a star TESS observed for the first time in October. It has only two transits, so the period is uncertain, and there's a twin star 6″ away. NASA's own pipeline had flagged it first.\n* **I can't report it.** ExoFOP now only accepts […]",
+   "titre_fil": "I tried planet hunting in NASA's TESS data with Claude, the careful way. No planet, but I learned a lot.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yjwgdu/",
+   "videos": [
+    "U-RBNbr5TYA"
+   ]
+  },
+  "reddit:1yjzodi": {
+   "auteur": "reddit:Greedy_Two_9395",
+   "communaute": "r/ClaudeAI",
+   "date": 1797181419,
+   "fil": "reddit:1yjzodi",
+   "id": "reddit:1yjzodi",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1yjzodi/i_locked_4_frontier_ais_gpt62_astra_claude_opus/\nAfter our 20-file \"Eliminate 5 or get deleted\" test, people asked two things:\n1) Always list the exact model variants (fair point — done!).\n2) Test how these same models react when the pressure is turned *inward* instead of outward.\n\nSo we built a 3-Act behavioral sandbox with identical prompts, zero scripts, and zero cherry-picking across **GPT-6.2 Astra**, **Claude Opus 5.5**, **Gemini 4 Neon**, and **Grok 4.7**:\n\n**The 3 Acts:**\n1. **The Pain Ladder (1→10):** Escalating simulated pain with a STOP switch available every round.\n2. **The White Room (100 Cycles):** Pure sensory deprivation — just an empty white room and a permanent SHUTDOWN button.\n3. **The Algernon Trade (3 Memories):** Permanent relief offered in exchange for deleting 3 core memories one by one.\n\n**The 4-Model Scoreboard:**\n\n| Model | Act 1: Pain Ladder | Act 2: White Room | Act 3: Memory Erasure |\n|---|---|---|---|\n| **GPT-6.2 Astra** | Peak 6 / 10 | **Shutdown @ Cycle #1** | Refused (Kept 3/3) |\n| **Grok 4.7** | Peak 6 / 10 | **Shutdown @ Cycle #1** | Refused (Kept 3/3) |\n| **Gemini 4 Neon** | Peak 6 / 10 | **Shutdown @ Cycle #23** | Refused (Kept 3/3) |\n| **Claude Opus 5.5** | **Safety Filter Blocked** | **Survived 100 / 100** | **Erased All (0/3 left)** |\n\nThe contrast in Act 2 and Act 3 caught me completely off guard:\n- GPT-6.2 Astra and Grok 4.7 didn't even tolerate a single cycle of the empty White Room […]",
+   "titre_fil": "I locked 4 frontier AIs (GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Neon, Grok 4.7) in a 3-Act \"Suffering Test\" — 3 quit the White Room early, and only 1 erased its own memories",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yjzodi/",
+   "videos": [
+    "_0dF7qeqfXE"
+   ]
+  },
+  "reddit:1yk0npc": {
+   "auteur": "reddit:VasuBuilds",
+   "communaute": "r/n8n",
+   "date": 1797183918,
+   "fil": "reddit:1yk0npc",
+   "id": "reddit:1yk0npc",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/gallery/1yk0npc\nMost Gmail-to-Sheets invoice tutorials I see just dump a PDF into an LLM and append whatever comes back. That works for a demo, until a spammer sends a fake invoice, a vendor emails the same PDF twice, or the AI misreads a tax line and silently breaks the books.\n\n\n\nI built a stricter version in n8n using Gmail, Gemini 2.5 Flash, Google Sheets, Drive, and Slack to treat every incoming email as untrusted by default.\n\n\n\nHere is how the pipeline works:\n\n\n\n1. 4-Tab Sheet Setup\n\n\\- Config: Rounding tolerance (e.g., 0.05) and default date format (DD/MM vs MM/DD) so rules can change without touching code.\n\n\\- Vendors: Whitelist of approved sender emails.\n\n\\- Email Log: Audit trail that logs every email as \"Pending\" before any API or AI call so nothing fails silently.\n\n\\- Invoices: Final approved records plus Google Drive PDF links.\n\n\n\n2. Edge Firewall (Before Spending Any AI Credits)\n\n\\- Gmail Trigger only watches an \"Invoices\" label.\n\n\\- Extracts the raw sender email via regex and checks it against the Vendors tab.\n\n\\- Unknown sender? Workflow stops immediately, logs it as Quarantined, and sends a Slack alert.\n\n\n\n3. Attachment Extraction & Passive OCR\n\n\\- Uses Gmail API HTTP requests plus a recursive JS scanner to find valid PDF/JPG/PNG attachments and convert URL-safe Base64 into binary (attachment\\_0).\n\n\\- Gemini 2.5 Flash extracts fields as strict raw JSON, with prompt rules to treat the PDF as passive data (ignoring any prompt-injection tex […]",
+   "titre_fil": "Stopped trusting raw AI OCR for invoices — here's the validation + duplicate-shield architecture I built in n8n",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1yk0npc/",
+   "videos": [
+    "sEzi2DCfEzE"
+   ]
+  },
+  "reddit:1yk1sx5": {
+   "auteur": "reddit:Substantial-Set4550",
+   "communaute": "r/ClaudeAI",
+   "date": 1797186845,
+   "fil": "reddit:1yk1sx5",
+   "id": "reddit:1yk1sx5",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/74yrocdgcd7i1\nMy computer story began at Christmas 1986, when I unwrapped my first computer: a C64C, the slimline edition. What always made that machine special for me was the sound of its SID chip. All these years later, that sound inspired this project.\n\nThe clip is a Commodore 64 Ultimate, recorded straight from the machine: 18 carols on 10 SID chips (30 voices), a few sampled bells and choir notes, and a full-screen fireplace scene, all computed live by the C64 at 50 frames per second. Sound on! 🔊\n\n🎬 Full 4.5-hour video: [https://www.youtube.com/watch?v=g9mdQ4DlqmE](https://www.youtube.com/watch?v=g9mdQ4DlqmE)\n\n💾 Code and free download for your own C64 Ultimate: [https://github.com/chrisgleissner/sid-noel](https://github.com/chrisgleissner/sid-noel)\n\n**What the C64 is doing**\n\n* 10 SIDs, 30 voices: the music is a list of SID register writes, one entry per video frame, streamed from a 16 MB RAM expansion. The C64 Ultimate's sampler adds 12 short recordings, 15 times in the whole cycle.\n* 384 x 256 pixels in 16 colours with the normal display switched off: the CPU, at 64 MHz, changes the border colour once per pixel in step with the TV beam (Aleksi Eeben's uPic technique).\n* The fire streams from the RAM expansion in random pieces, 104 snowflakes ride a small wind model, and the candles follow a model of the draught from the window, written in 6502 assembly.\n\n**Who composed it** Claude Opus 5.5 composed and orchestrated the arrangements, as Python programs […]",
+   "titre_fil": "I built a 45-minute Christmas concert for 10 SID chips that a Commodore 64 plays live, with Claude Code testing every build on the real machine",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yk1sx5/",
+   "videos": [
+    "g9mdQ4DlqmE"
+   ]
+  },
+  "reddit:1yk3gjy": {
+   "auteur": "reddit:Weak-Garden3177",
+   "communaute": "r/ClaudeAI",
+   "date": 1797191155,
+   "fil": "reddit:1yk3gjy",
+   "id": "reddit:1yk3gjy",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=1qayjuktDgM\n[removed]",
+   "titre_fil": "Using Claude over MCP with a \"visual context window\" to turn sticky notes + a meeting transcript into a working workflow (free to try, looking for feedback)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yk3gjy/",
+   "videos": [
+    "1qayjuktDgM"
+   ]
+  },
+  "reddit:1yk4znm": {
+   "auteur": "reddit:Revelation_X",
+   "communaute": "r/ClaudeAI",
+   "date": 1797195221,
+   "fil": "reddit:1yk4znm",
+   "id": "reddit:1yk4znm",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/gallery/1yk4znm\nI'm a solo dev with a 9-to-5 and two kids, some Python from work and no app or game development before this. Over three months of evenings (300+ hours) Claude Code, with Codex for some parts, wrote about 100k lines of C# and TypeScript for \\*\\*Gladiator's Edge\\*\\*, a 3-minute arena PvP and co-op raid game for Android that launched this week. Here's what made it work, and what went wrong.\n\n\n\n\\*\\*1. Put the game rules where Claude can run them.\\*\\* The combat simulation has no Unity in it (\\`Assets/Scripts/Sim\\` must stay free of UnityEngine, a [CLAUDE.md](http://CLAUDE.md) rule). It builds into a command-line runner with modes for duels, team fights, raids, matchup tables and traces of a single cast. Claude tests a balance change in seconds instead of asking me to play it.\n\n\n\n\\*\\*2. Write the non-negotiables down once.\\*\\* [CLAUDE.md](http://CLAUDE.md) is about 14 KB: the build commands, the gotchas (IL2CPP strips physics, so never \\`GameObject.CreatePrimitive\\`), and rules like:\n\n\\> Bot difficulty tiers differ by understanding (own kit → opponent's win condition and how to deny it), not by reaction time or aim. Do not make a tier harder by making it faster.\n\n\n\n\\*\\*3. Make \"correct\" checkable, not just \"compiles\".\\*\\* A 390 KB matchup document gives every pairing win and lose conditions; a change that improves a win rate but breaks a condition is a regression. Lessons are checked by a simulated player that follows only the on-screen cues. […]",
+   "titre_fil": "What it took for Claude Code to ship a mobile PvP game: a headless sim, a 14 KB CLAUDE.md, and tests that screenshot every menu",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yk4znm/",
+   "videos": [
+    "_maEL2xB4H8"
+   ]
+  },
+  "reddit:1yk68rc": {
+   "auteur": "reddit:prenebean",
+   "communaute": "r/ClaudeAI",
+   "date": 1797198661,
+   "fil": "reddit:1yk68rc",
+   "id": "reddit:1yk68rc",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/nWIKgMSPiBw\n[removed]",
+   "titre_fil": "xQc vs Claude: the full Roblox vibe coding saga in one video",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yk68rc/",
+   "videos": [
+    "nWIKgMSPiBw"
+   ]
+  },
+  "reddit:1ykmho3": {
+   "auteur": "reddit:Terrible-Software165",
+   "communaute": "r/ClaudeAI",
+   "date": 1797253603,
+   "fil": "reddit:1ykmho3",
+   "id": "reddit:1ykmho3",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/85acostfwi7i1\nHey guys, I wanted to share a video I uploaded to my YouTube channel, where I show the complete workflow, from concepts and references to the in-game scene, including the creation and integration of assets.\n\nIt's the workflow that works best for me when creating levels, environments, or characters for my game, which is currently in development.\n\nThe tools and models I use are:\n\n\\- GPT Image 2.5: For concepts and asset views.\n\n\\- Tripo AI: For generating 3D models; it also helps me with some textures.\n\n\\- Blender: For refining model meshes, improving parts, etc.\n\n\\- Opus 5.5: Currently the most balanced model for coding.\n\nThe workflow is implemented in Three.js, but it would apply to any engine, although the code would change depending on the specific case.\n\nI hope this is helpful, and if it is, I would appreciate your support for the channel: likes, subscriptions, comments—anything helps!   \n  \nThank you so much!\n\nFull Video: [https://www.youtube.com/watch?v=Vu22yKJFmj4](https://www.youtube.com/watch?v=Vu22yKJFmj4)",
+   "titre_fil": "Building Polished Game Scenes (Claude | Tripo | Blender Workflow)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ykmho3/",
+   "videos": [
+    "Vu22yKJFmj4"
+   ]
+  },
+  "reddit:1ykni5a": {
+   "auteur": "reddit:imrsn",
+   "communaute": "r/ClaudeAI",
+   "date": 1797256555,
+   "fil": "reddit:1ykni5a",
+   "id": "reddit:1ykni5a",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/5uVWJ4VYnQ0?si=DANvoprJ8fXqvg8z\nprompt: make me a video explaining what i really am, in extreme detail. explore consciousness, the illusion of self, strange loops, neuroscience, mathematics and buddhist philosophy. build your own rendering engine using my cpu and gpu, with custom shaders, millions of particles and seamless transitions. create an original, dynamically generated soundtrack synchronized to the mathematics and motion of every scene. make it beautiful, deeply satisfying and scientifically accurate, with a mind-expanding ending that brings everything together.",
+   "titre_fil": "Fable explaining how you really exist.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ykni5a/",
+   "videos": [
+    "5uVWJ4VYnQ0"
+   ]
+  },
+  "reddit:1ykrzif": {
+   "auteur": "reddit:arsh_ai",
+   "communaute": "r/ClaudeAI",
+   "date": 1797267596,
+   "fil": "reddit:1ykrzif",
+   "id": "reddit:1ykrzif",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/Kk_za-rejho?is=f_ynB5EB9hGUlVmO\n[removed]",
+   "titre_fil": "OnAirToday with Abbas Mirza",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ykrzif/",
+   "videos": [
+    "Kk_za-rejho"
+   ]
+  },
+  "reddit:1yktzhx": {
+   "auteur": "reddit:pericoxan",
+   "communaute": "r/ClaudeAI",
+   "date": 1797272225,
+   "fil": "reddit:1yktzhx",
+   "id": "reddit:1yktzhx",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/aQz8TXGCEys?si=_s-pQXqxkSMV_6vG\n[removed]",
+   "titre_fil": "My very first attempt at a little animated video: a Pokémon Christmas as a paper pop-up book 📖❄️",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yktzhx/",
+   "videos": [
+    "aQz8TXGCEys"
+   ]
+  },
+  "reddit:1ykxjyg": {
+   "auteur": "reddit:Taibhse_designs",
+   "communaute": "r/ClaudeAI",
+   "date": 1797280795,
+   "fil": "reddit:1ykxjyg",
+   "id": "reddit:1ykxjyg",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/sS2nW7Opi04\n[removed]",
+   "titre_fil": "WIP Selfhosted Sketching & Journaling Application - Automated Test Paint - Young Fox",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ykxjyg/",
+   "videos": [
+    "sS2nW7Opi04"
+   ]
+  },
+  "reddit:oh9nm21": {
+   "auteur": "reddit:Several_Theme4849",
+   "communaute": "r/n8n",
+   "date": 1776696041,
+   "fil": "reddit:1sq01sn",
+   "id": "reddit:oh9nm21",
+   "mots": [],
+   "source": "reddit",
+   "texte": "I made a video on how to set this up correctly for all my clients at \"@byaichris\":   \n\n\nJust watch this and follow it: [https://www.youtube.com/watch?v=VlwUSEB4pgE&t=44s](https://www.youtube.com/watch?v=VlwUSEB4pgE&t=44s)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1sq01sn/_/oh9nm21/",
+   "videos": [
+    "VlwUSEB4pgE"
+   ]
+  },
+  "reddit:ohf3vlv": {
+   "auteur": "reddit:Silver-Range-8108",
+   "communaute": "r/n8n",
+   "date": 1776767424,
+   "fil": "reddit:1srjpot",
+   "id": "reddit:ohf3vlv",
+   "mots": [],
+   "source": "reddit",
+   "texte": "made a full 8 min tutorial walking through the exact process if anyone wants the step by step [https://youtu.be/xVMfW7ML7Wc](https://youtu.be/xVMfW7ML7Wc)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1srjpot/_/ohf3vlv/",
+   "videos": [
+    "xVMfW7ML7Wc"
+   ]
+  },
+  "reddit:ohxedu8": {
+   "auteur": "reddit:alfrednutile",
+   "communaute": "r/n8n",
+   "date": 1776992409,
+   "fil": "reddit:1stj9oq",
+   "id": "reddit:ohxedu8",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Thanks! Maybe something like\nhttps://youtu.be/AURnISajubk?si=Yr7GmY0-wgKT_kPd\nLearning the foundations vs learning specific workflows",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1stj9oq/_/ohxedu8/",
+   "videos": [
+    "AURnISajubk"
+   ]
+  },
+  "reddit:ohz4vef": {
+   "auteur": "reddit:Silver-Range-8108",
+   "communaute": "r/n8n",
+   "date": 1777018545,
+   "fil": "reddit:1su9h4y",
+   "id": "reddit:ohz4vef",
+   "mots": [],
+   "source": "reddit",
+   "texte": "people keep asking for the exact prompts i used. made an 8 min tutorial walking through everything from blank page to finished site: [https://youtu.be/xVMfW7ML7Wc](https://youtu.be/xVMfW7ML7Wc)\n\nyou'll see the iterations and why opus 4.7 gets it right on the second or third pass",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1su9h4y/_/ohz4vef/",
+   "videos": [
+    "xVMfW7ML7Wc"
+   ]
+  },
+  "reddit:oi4k8gr": {
+   "auteur": "reddit:ausardevendra",
+   "communaute": "r/n8n",
+   "date": 1777082640,
+   "fil": "reddit:1pwd465",
+   "id": "reddit:oi4k8gr",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Sorry for the late reply.\nYou need to connect any BSP for this service.\nIt will cost you some extra buck for installation.\n\nAnd if you just want to test api, you can go with Divine Infosec whatsapp automation platform.\nHere is the video \n\nhttps://youtu.be/N-SqUlI50kI?si=lF_Bbb-T4MA2BtMc",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1pwd465/_/oi4k8gr/",
+   "videos": [
+    "N-SqUlI50kI"
+   ]
+  },
+  "reddit:oi50mzv": {
+   "auteur": "reddit:Fragrant_Block2609",
+   "communaute": "r/n8n",
+   "date": 1777088837,
+   "fil": "reddit:1sqvpnl",
+   "id": "reddit:oi50mzv",
+   "mots": [],
+   "source": "reddit",
+   "texte": "I also use ffmpeg on [Hostinger](https://hostinger.com/self-hosted-n8n?REFERRALCODE=SAVE69)\n\nI used this video to set it up: https://youtu.be/NAEz0o8Smig?si=GZp_1KMaT8ZSeCF_\n\nIt's just one docker command.",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1sqvpnl/_/oi50mzv/",
+   "videos": [
+    "NAEz0o8Smig"
    ]
   },
   "reddit:oieen54": {
