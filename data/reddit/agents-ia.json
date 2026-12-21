@@ -1,24 +1,24 @@
 {
  "curseurs": {
   "AI_Agents|posts": {
-   "plus_ancien": 1771337696,
-   "plus_recent": 1797282349
+   "plus_ancien": 1767336820,
+   "plus_recent": 1797530042
   },
   "ClaudeAI|posts": {
-   "plus_ancien": 1785772582,
-   "plus_recent": 1797281869
+   "plus_ancien": 1784631536,
+   "plus_recent": 1797530691
   },
   "LocalLLaMA|posts": {
-   "plus_ancien": 1776153437,
-   "plus_recent": 1796979897
+   "plus_ancien": 1774579259,
+   "plus_recent": 1797530840
   },
   "n8n|comments": {
-   "plus_ancien": 1776679381,
-   "plus_recent": 1797279959
+   "plus_ancien": 1774109683,
+   "plus_recent": 1797527059
   },
   "n8n|posts": {
-   "plus_ancien": 1701740446,
-   "plus_recent": 1797279958
+   "plus_ancien": 1672531200,
+   "plus_recent": 1797522760
   }
  },
  "elements": {
@@ -20470,6 +20470,86 @@
     "pthejheUFgs"
    ]
   },
+  "reddit:1s5bl5y": {
+   "auteur": "reddit:ChiliPepperHott",
+   "communaute": "r/LocalLLaMA",
+   "date": 1774634285,
+   "fil": "reddit:1s5bl5y",
+   "id": "reddit:1s5bl5y",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=T_tALmMq7Ok",
+   "titre_fil": "Stephen Wolfram and Matt Mullenweg Talk AI",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s5bl5y/",
+   "videos": [
+    "T_tALmMq7Ok"
+   ]
+  },
+  "reddit:1s5bt94": {
+   "auteur": "reddit:Ill_Construction6267",
+   "communaute": "r/LocalLLaMA",
+   "date": 1774634762,
+   "fil": "reddit:1s5bt94",
+   "id": "reddit:1s5bt94",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1s5bt94/built_a_local_ai_assistant_for_home_assistant/\n  Been building a Home Assistant voice/text assistant that uses\n\n  LLMs for natural language → smart home control. Wanted to share\n\n  the approach since I ran into some interesting problems.\n\n\n\n  \\*\\*The core problem:\\*\\*\n\n  Getting an LLM to reliably control smart home devices without\n\n  hallucinating entity names. \"Turn on the lamp\" could mean 10\n\n  different things in a house with 40+ lights.\n\n\n\n  \\*\\*What I tried and what worked:\\*\\*\n\n\n\n  ❌ Fine-tuning — too slow to iterate, hard to correct mistakes\n\n\n\n  ✅ Alias table injected into system prompt — maps natural\n\nlanguage names (\"couch lamp\") to exact HA entity IDs.\n\nFast, deterministic, easy to update via UI.\n\n\n\n  ✅ RAG (SQLite + cosine similarity) — stores past\n\ncommand/response pairs. Similar queries retrieve relevant\n\nexamples → few-shot prompting without touching the model.\n\n\n\n\\*\\*The RAG gotcha I didn't expect:\\*\\*\n\nIf you save a \\*wrong\\* AI response as a training example, RAG\n\nwill keep retrieving it for similar queries and override your\n\nsystem prompt. Took me a while to figure out why a fixed bug\n\nkept reappearing. Solution: never save incorrect responses,\n\nand add a way to inspect/delete bad examples.\n\n\n\n\\*\\*Stack:\\*\\*\n\n\\- LLM: Claude API or Groq (switchable via UI — Ollama on roadmap)\n\n\\- STT: Whisper (local)\n\n\\- Memory: SQLite RAG\n\n\\- Backend: FastAPI on Raspberry Pi 4\n\n\\- Frontend: Web UI (no app needed)\n\n\n\nDemo […]",
+   "titre_fil": "Built a local AI assistant for Home Assistant using RAG + alias injection — voice control, no fine-tuning needed",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s5bt94/",
+   "videos": [
+    "_JItgiyuWdE"
+   ]
+  },
+  "reddit:1s5jb5c": {
+   "auteur": "reddit:valdev",
+   "communaute": "r/LocalLLaMA",
+   "date": 1774651758,
+   "fil": "reddit:1s5jb5c",
+   "id": "reddit:1s5jb5c",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/cQPKIJePH2Y\nHey guys,\n\nSorry for the awful title.\n\nI've been working on a custom developer-centric browser for quite awhile now and have a really hard time explaining what it does without barfing out what feels like endless buzzwords.\n\nBut in short, it's a extension first browser that effortlessly exposes browser functionality to api/mcp or to other extensions.\n\nRight now I have the following features implemented.\n\n**Core Features**\n\n1. Browser: Exposes navigation, tab management with a few helper methods underneath for extracting data from websites sans the html bloat and for interacting with pages.\n2. Extension system (Mentioned and outlined above)\n3. Rest API & MCP API\n4. Slot-based LLM routing\n\n**Default Extensions** \n\n1. Notification Interceptor: Captures web notifications from any website by injecting a preload script that overrides the browser Notification API. Intercepted notifications are forwarded as JSON POST requests to a configurable webhook URL.\n2. Network Watcher: Monitors HTTP traffic using the Chrome DevTools Protocol (CDP). Define URL patterns with optional HTTP method filters; when a matching response is captured, its body is forwarded to a webhook. Stores trigger counts and history. Exposes REST and MCP APIs for remote management.\n3. Template Builder: Uses an LLM to analyze page HTML and screenshots, producing a map of clickable elements with CSS selectors. Templates are stored in SQLite and can be used by AI Chat for intelligent element s […]",
+   "titre_fil": "I've been working on an AI/LLM API/MCP, highly extensible, developer focus browser called LumaBrowser. Any thoughts?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s5jb5c/",
+   "videos": [
+    "cQPKIJePH2Y"
+   ]
+  },
+  "reddit:1s5jqjf": {
+   "auteur": "reddit:Normal_Guy_266666666",
+   "communaute": "r/LocalLLaMA",
+   "date": 1774652817,
+   "fil": "reddit:1s5jqjf",
+   "id": "reddit:1s5jqjf",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/NSQUD0zQNMc?si=gqQ3JpJ9Iksqg0_A\nI need to be locked up for creating this",
+   "titre_fil": "I Recreated Reddit using my self Trained LLMs",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s5jqjf/",
+   "videos": [
+    "NSQUD0zQNMc"
+   ]
+  },
+  "reddit:1s6tcx6": {
+   "auteur": "reddit:song-sc",
+   "communaute": "r/LocalLLaMA",
+   "date": 1774786057,
+   "fil": "reddit:1s6tcx6",
+   "id": "reddit:1s6tcx6",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/b9H8kX_NKn4",
+   "titre_fil": "Built a Self-Evolving Webpage in Under 400 Lines of HTML (Ouroboros)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s6tcx6/",
+   "videos": [
+    "b9H8kX_NKn4"
+   ]
+  },
   "reddit:1s7lnns": {
    "auteur": "reddit:Fresh-Daikon-9408",
    "communaute": "r/n8n",
@@ -20502,6 +20582,119 @@
     "jxT6XO4eUwI"
    ]
   },
+  "reddit:1s7t2ap": {
+   "auteur": "reddit:bayes-song",
+   "communaute": "r/LocalLLaMA",
+   "date": 1774882959,
+   "fil": "reddit:1s7t2ap",
+   "id": "reddit:1s7t2ap",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/tt0y2dbz37sg1\nI’m the author of Understudy, an open-source desktop agent.\n\nI’ve been experimenting with a setup that lets an agent operate across the actual desktop instead of a sandboxed browser tab: native GUI control, browser automation, shell, and external apps. As a recent test, I gave it one high-level goal: find an iPhone photo-editing app, try it, make a short review video, upload it, and leave the device clean afterward.\n\nIn this run, it:\n\n* browsed the real App Store in Chrome\n* installed Snapseed onto a real iPhone through iPhone Mirroring\n* explored the app autonomously without a task-specific script\n* generated a narrated vertical review video with FFmpeg\n* uploaded the result to YouTube\n* removed the app / cleaned up afterward\n\nWhat I think is interesting here is not “AI made a video,” but the execution stack. This was a single end-to-end run across macOS GUI + mirrored mobile UI + shell tools, with the agent adapting to interfaces it had not been explicitly scripted for.\n\nUnderstudy is MIT licensed and local-first. It supports bring-your-own model, so you can plug in local models or frontier APIs depending on what you want to optimize for. It can also be taught tasks by demonstration: instead of replaying fixed coordinates, it tries to learn the intent of the workflow, so the learned skill is more robust to UI changes and can sometimes transfer to different apps.\n\nReview video:  \n[https://youtu.be/jliTvpTnsKY](https://youtu.be/jliTvpTnsKY)\n\nHo […]",
+   "titre_fil": "I let my local AI agent use a real iPhone to test an app and publish a review",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s7t2ap/",
+   "videos": [
+    "jliTvpTnsKY",
+    "gYMYI0bxkJs"
+   ]
+  },
+  "reddit:1s7wd03": {
+   "auteur": "reddit:Living_Commercial_10",
+   "communaute": "r/LocalLLaMA",
+   "date": 1774889932,
+   "fil": "reddit:1s7wd03",
+   "id": "reddit:1s7wd03",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=Lsx5pr61HI0&t=3s\nHey r/LocalLLaMA,\n\n\n\nI’ve been building **Lekh AI Pro**, a **Mac-only local AI studio for Apple Silicon**.\n\n\n\nThe goal is to make local AI on Mac feel like a real daily tool, not just a chat wrapper or a one-off benchmark demo.\n\n\n\nRight now Lekh AI Pro includes:\n\n\n\n• **local LLM chat**\n\n• **MLX, GGUF, and JANG** model support\n\n• **Flux / Qwen / SD / SDXL image generation**\n\n• **AI image editing / inpainting**\n\n• **document chat / local RAG**\n\n• **Knowledge Hub / Memory Sync**\n\n• **a local API server** with **OpenAI-compatible** and **Ollama-compatible** endpoints\n\n• **benchmarking tools**\n\n• **model conversion** to **MLX, GGUF** and **JANG**\n\n• **built-in searchable documentation**\n\n• **text-to-speech** with **Kokoro**, **Qwen3 TTS**, **MOSS TTS**, and Apple native fallback\n\n• **audiobook creation**\n\n• **image upscaling**\n\n• **video generation** in Pro coming soon\n\n\n\nOne area I’ve spent a lot of time on is making the app useful beyond basic chat:\n\n\n\n• compare local models with benchmark stats like throughput / TTFT / duration\n\n• run image generation and editing locally\n\n• use local RAG over your own files\n\n• expose local models to external tools through OpenAI/Ollama-style APIs\n\n• generate speech, audiobooks, and **sound effects** locally on Mac\n\n\n\nA lot of the challenge has been the unglamorous part of local AI:\n\n\n\n• memory pressure on different M-series Macs\n\n• model loading / unloading\n\n• balancing quality vs speed\n\n• suppor […]",
+   "titre_fil": "I built Lekh AI Pro: a fully local AI studio for Apple Silicon Macs",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s7wd03/",
+   "videos": [
+    "Lsx5pr61HI0"
+   ]
+  },
+  "reddit:1s81lw9": {
+   "auteur": "reddit:Lopsided_Dot_4557",
+   "communaute": "r/LocalLLaMA",
+   "date": 1774900970,
+   "fil": "reddit:1s81lw9",
+   "id": "reddit:1s81lw9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1s81lw9/qwen35_omni_plus_world_premiere/\n**Qwen3.5-Omni Plus was released and the omni-modal AI race just got serious in my humble opinion. (Not in AI's opinion)**\n\nWas also talking to Alibaba's team and they have high hopes with this model and the specs are genuinely impressive.\n\n**What it is:** A single model that natively handles text, image, audio, and video; not bolted together, built that way from the ground up.\n\n**The numbers:**\n\n* Handles up to 10 hours of audio or 400 seconds of 720p video natively\n* Trained on 100M+ hours of data\n* Recognizes 113 languages (speech), speaks 36\n* Beats Gemini 3.1 Pro on audio benchmarks, matches it on audio-visual understanding\n\n**The feature worth talking about: Audio-Visual Vibe Coding.** Point your camera at yourself, describe what you want to build, and it generates a working website or game. That's a new interaction paradigm if it actually works as advertised.\n\n**Real-time stuff:**\n\n* Fine-grained voice control (emotion, pace, volume)\n* Smart turn-taking that filters out noise and reads actual intent\n* Voice cloning from a short sample (rolling out soon)\n* Built-in web search and function calling\n\n**Model family:** Plus, Flash, and Light variants, so there's a size for most use cases.\n\nScript-level video captioning with timestamps, scene cuts, and speaker mapping is also in there, which is quietly very useful for content workflows.\n\nWorth keeping an eye on. What are people's thoughts d […]",
+   "titre_fil": "Qwen3.5 Omni Plus World Premiere",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s81lw9/",
+   "videos": [
+    "zdAsDshsMmU"
+   ]
+  },
+  "reddit:1s8mrn6": {
+   "auteur": "reddit:StarlitMochi9680",
+   "communaute": "r/LocalLLaMA",
+   "date": 1774962080,
+   "fil": "reddit:1s8mrn6",
+   "id": "reddit:1s8mrn6",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/MJ4sXyOOGbA\nI wanted to test how newer lightweight diffusion workflows compare in real usage rather than synthetic benchmarks.\n\nBoth models were run in ComfyUI using identical prompts.\n\nFocus areas:\n\n \\- skin realism \n\n \\- lighting behavior \n\n \\- photographic believability \n\nResult was interesting — speed and realism don’t always align.\n\nSharing workflows and observations for anyone experimenting with photorealistic pipelines.",
+   "titre_fil": "Testing FLUX.2 Klein 9B vs Z-Image Turbo for Photorealistic Generation (Real-World Comparison)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s8mrn6/",
+   "videos": [
+    "MJ4sXyOOGbA"
+   ]
+  },
+  "reddit:1s8z2pv": {
+   "auteur": "reddit:Lopsided_Dot_4557",
+   "communaute": "r/LocalLLaMA",
+   "date": 1774988801,
+   "fil": "reddit:1s8z2pv",
+   "id": "reddit:1s8z2pv",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1s8z2pv/ibm_and_apache_2_who_would_have_thought_granite_4/\nSo IBM just dropped Granite 4.0 3B Vision and yes, it's fully Apache 2.0 licensed. No usage restrictions, no enterprise gating, no \"contact sales for commercial use.\" Just download and run it.\n\n\n\nAnd the model itself is genuinely impressive for its size. 3B parameters total, ships as a LoRA adapter on top of their Granite 4.0 Micro base model, and it's specifically built for enterprise document extraction , tables, charts, forms, invoices. Not another general purpose VLM trying to do everything mediocrely.\n\n\n\nThe benchmark numbers are hard to ignore. On chart-to-summary it scores 86.4%, beating every model tested including ones more than double its size. On table extraction it leads across every benchmark they ran. On KVP extraction from government forms it hits 85.5% exact match zero-shot.\n\n\n\nI ran it locally on an RTX A6000 and the table extraction output on a complex academic paper with merged headers and grouped row sections was genuinely clean. Most small VLMs completely fall apart on that kind of document.\n\n\n\nThe architecture is also interesting , instead of injecting visual features at a single point like most VLMs, they use something called DeepStack which distributes visual information across 8 injection points in the language model, routing semantic features early and spatial detail late.\n\n\n\nFull install and testing results here:  [https://youtu.be/BAV0n8SL7gM](ht […]",
+   "titre_fil": "IBM and Apache 2? Who Would Have Thought - Granite 4 3B Vision",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s8z2pv/",
+   "videos": [
+    "BAV0n8SL7gM"
+   ]
+  },
+  "reddit:1s90h3b": {
+   "auteur": "reddit:jacek2023",
+   "communaute": "r/LocalLLaMA",
+   "date": 1774991872,
+   "fil": "reddit:1s90h3b",
+   "id": "reddit:1s90h3b",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=P8m5eHAyrFM\ntutorial from IBM",
+   "titre_fil": "What Is Llama.cpp?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s90h3b/",
+   "videos": [
+    "P8m5eHAyrFM"
+   ]
+  },
+  "reddit:1s93lyh": {
+   "auteur": "reddit:Illustrious_Cod_3420",
+   "communaute": "r/LocalLLaMA",
+   "date": 1774999358,
+   "fil": "reddit:1s93lyh",
+   "id": "reddit:1s93lyh",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/5_6AeTvawd0?si=VA5XPrLdwQcW2pij\nBeen working on this for a while and finally have something \n\nworth sharing.\n\nIt's a multi-agent AI system that reads your resume and \n\nproduces a full career intelligence report — resume analysis, \n\nskill gaps, 6-month roadmap, salary strategy, and interview \n\nprep — all in one shot.\n\nThe interesting part technically: each agent receives the \n\nprevious agent's output as shared context. So the roadmap \n\nagent already knows your gaps, the salary agent already \n\nknows your roadmap. The report gets progressively smarter \n\nas it chains through.\n\nStack:\n\n\\- Ollama + llama3 — 100% local, no API keys, no cost\n\n\\- FAISS + SentenceTransformers for RAG (indexes your \n\n  own knowledge base)\n\n\\- MCP (Model Context Protocol) for the tool layer — \n\n  FastAPI spawns the MCP server as a subprocess and \n\n  talks to it over stdio JSON-RPC\n\n\\- pdfplumber to read the resume PDF\n\n\\- React frontend\n\nThe MCP part was the most interesting to build. If you \n\nhaven't looked at MCP yet — it's Anthropic's open standard \n\nfor connecting AI to tools. One server, any client. \n\nI also connect it to Claude Desktop via the config file \n\nso Claude can call all 9 tools directly.\n\nRan into a fun bug: MCP SDK v1.x changed handler signatures \n\ncompletely. Old code passes a full request object, new code \n\nunpacks name + arguments directly. Spent way too long on that.\n\nGitHub: https://github.com/anwesha999/ai-career-mentor\n\nVideo walkthrough: https://youtu.be/5\\_6AeTv […]",
+   "titre_fil": "Built a 5-agent career mentor that runs fully local (Ollama + llama3) — agents chain outputs so each one gets smarter than the last",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s93lyh/",
+   "videos": [
+    "5_6AeTvawd0"
+   ]
+  },
   "reddit:1s9bmqf": {
    "auteur": "reddit:Otherwise-Resolve252",
    "communaute": "r/n8n",
@@ -20516,6 +20709,246 @@
    "url": "https://www.reddit.com/r/n8n/comments/1s9bmqf/",
    "videos": [
     "dQw4w9WgXcQ"
+   ]
+  },
+  "reddit:1s9bo0d": {
+   "auteur": "reddit:9r4n4y",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775021618,
+   "fil": "reddit:1s9bo0d",
+   "id": "reddit:1s9bo0d",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/2IfAVV7ewO0?si=s0X6cUnWFFJs-IXn",
+   "titre_fil": "News: Kimi MEMORY breakthrough",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s9bo0d/",
+   "videos": [
+    "2IfAVV7ewO0"
+   ]
+  },
+  "reddit:1s9gpo7": {
+   "auteur": "reddit:rhofield",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775039423,
+   "fil": "reddit:1s9gpo7",
+   "id": "reddit:1s9gpo7",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=4SsEGbe-a0E&list=WL\nI just watch this video from Tim Carambat (the creator of anythingLLM) about token saving methods using MCP and filtering tools out using a reranking step. From my pov this seems like an intuative idea to reduce the number of tools exposed to an LLM at runtime. The only real downside I can see are:  \n1. The reranker failing and not returning the correct tools  \n2. The latency from using a reranker\n\nFrom my understanding rerankers are relatively accurate and have pretty low latency so the downsides seem minimal. The idea itself is fairly novel, so im there a reason something like this isn't wide spread, are there some dowside that i'm not aware of?",
+   "titre_fil": "Thoughts on token saving method using intelligent tool selection",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s9gpo7/",
+   "videos": [
+    "4SsEGbe-a0E"
+   ]
+  },
+  "reddit:1s9jx0k": {
+   "auteur": "reddit:Impressive-Sir9633",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775048533,
+   "fil": "reddit:1s9jx0k",
+   "id": "reddit:1s9jx0k",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/mK9lky3XQRQ?si=YFqbOv5NQqrBb3uw\nhttps://apps.apple.com/us/app/dictawiz-ai-voice-keyboard/id6759256382\n\nAll local recording and transcription. Also includes a custom keyboard that can work in any app. Everything is processed locally; no data leaves your device. You can sync your notes, recordings, and shortcuts with your own iCloud if you desire. \n\nGenerous free limits. The keyboard is always free to use. The local AI features have a small fee after you hit your limits, and recording plus transcription beyond 60 minutes costs a little bit, but even the free app is likely to save you at least an hour every day. \n\nOn the road map: dictation through watch, additional models like QWEN ASR",
+   "titre_fil": "[iOS] Voice Dictation and local iOS recording + transcription. Using Parakeet and Whisper",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s9jx0k/",
+   "videos": [
+    "mK9lky3XQRQ"
+   ]
+  },
+  "reddit:1s9t1f4": {
+   "auteur": "reddit:ConstructionRough152",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775068194,
+   "fil": "reddit:1s9t1f4",
+   "id": "reddit:1s9t1f4",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1s9t1f4/airllm_vs_turboquant/\nHello,\n\nAnyone knows what are the differences and if they are really doing the job they say? Because i was watching something about TurboQuant (https://www.youtube.com/watch?v=Xr8REcrsE9c) and I don't trust AirLLM because it seems very perfect, anyone with the proper knowledge to explain it without the hype? \n\nThank you",
+   "titre_fil": "AirLLM vs TurboQuant",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s9t1f4/",
+   "videos": [
+    "Xr8REcrsE9c"
+   ]
+  },
+  "reddit:1sa3b9n": {
+   "auteur": "reddit:MLPhDStudent",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775092209,
+   "fil": "reddit:1sa3b9n",
+   "id": "reddit:1sa3b9n",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://web.stanford.edu/class/cs25/\n**Tl;dr: One of Stanford's hottest AI seminar courses. We open the course to the public. Lectures start tomorrow (Thursdays), 4:30-5:50pm PDT, at Skilling Auditorium and** **Zoom****. Talks will be** [recorded](https://web.stanford.edu/class/cs25/recordings/)**. Course website:** [**https://web.stanford.edu/class/cs25/**](https://web.stanford.edu/class/cs25/)**.**\n\nInterested in Transformers, the deep learning model that has taken the world by storm? Want to have intimate discussions with researchers? If so, this course is for you!\n\nEach week, we invite folks at the forefront of Transformers research to discuss the latest breakthroughs, from LLM architectures like GPT and Gemini to creative use cases in generating art (e.g. DALL-E and Sora), biology and neuroscience applications, robotics, and more!\n\nCS25 has become one of Stanford's hottest AI courses. We invite the coolest speakers such as **Andrej Karpathy, Geoffrey Hinton, Jim Fan, Ashish Vaswani**, and folks from **OpenAI, Anthropic, Google, NVIDIA**, etc.\n\nOur class has a global audience, and millions of total views on [YouTube](https://www.youtube.com/playlist?list=PLoROMvodv4rNiJRchCzutFw5ItR_Z27CM). Our class with Andrej Karpathy was the second most popular [YouTube video](https://www.youtube.com/watch?v=XfpMkf4rD6E&ab_channel=StanfordOnline) uploaded by Stanford in 2023!\n\nLivestreaming and auditing (in-person or [Zoom](https://stanford.zoom.us/j/92196729352?pwd=Z2hX1bsP2HvjolPX4r […]",
+   "titre_fil": "Stanford CS 25 Transformers Course (OPEN TO ALL | Starts Tomorrow)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sa3b9n/",
+   "videos": [
+    "XfpMkf4rD6E"
+   ]
+  },
+  "reddit:1saoueu": {
+   "auteur": "reddit:datafense",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775152992,
+   "fil": "reddit:1saoueu",
+   "id": "reddit:1saoueu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1saoueu/i_was_scared_to_give_openclaw_my_password_can_i/\nI've been experimenting with AI agents like OpenClaw but was uncomfortable giving them direct access to my Gmail and other accounts. The security risks are well documented exposed credentials, etc.\n\ncreated middleware layer that sits between the agent and your accounts. The agent never gets your credentials. Instead it sends requests through this layer where you set rules like \"show emails about flights but hide anything from my bank.\" Filtered emails are completely invisible to the agent. Everything is logged in an audit trail.\n\nThe credential vault and database run on a private network with no public internet access. Only the MCP server is public-facing.\n\nthis demo is very short (maybe too short) but honestly took me forever to record something short enough for folks attention spans lol that still showed what its doing but if you have questions lmk pls [https://www.youtube.com/watch?v=JmGKBxJlPSE](https://www.youtube.com/watch?v=JmGKBxJlPSE) \n\nArchitecture details: [https://app.datafense.ai/#security](https://app.datafense.ai/#security) \n\nPlanning to open source the MCP server and permission engine this week. Looking for feedback:\n\n1. Would you self-host something like this, or prefer a hosted version?\n2. What account integrations matter most to you beyond Gmail?\n3. Anyone want to review the security architecture and poke holes in it? pleaseee\n\nHappy to answer any questions […]",
+   "titre_fil": "i was scared to give openclaw my password: can i pls get feedback before i open source pls?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1saoueu/",
+   "videos": [
+    "JmGKBxJlPSE"
+   ]
+  },
+  "reddit:1sbebs5": {
+   "auteur": "reddit:Ok-Virus2932",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775224617,
+   "fil": "reddit:1sbebs5",
+   "id": "reddit:1sbebs5",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sbebs5/gemma_4_shows_the_future_of_ondevice_ai_heres_the/\n# Google just dropped [Gemma 4](https://www.youtube.com/watch?v=iB5POKmXfWY). E2B and E4B bring frontier intelligence to phones and IoT devices.\n\nThat is exciting for obvious reasons. Stronger on-device AI promises lower latency, offline use, lower serving cost, and better privacy by keeping computation local.\n\n\n\nBut there is a less discussed side to this shift: **once the model is shipped to the device, it may become accessible to anyone**.\n\nNo server breach needed.   \nNo API key needed.   \nSometimes all an attacker needs is the app itself.\n\nThat creates a very different security problem, and that is exactly what my research focuses on.\n\n\n\nI work on **on-device AI security**, and I am putting together a series of posts on questions like:\n\n* what attacks become possible once models are deployed locally,\n* how model behavior can be manipulated after deployment,\n* how developers can protect model IP on device,\n* and why these issues become more urgent as stronger models like Gemma 4 move onto end-user devices.\n\nOn-device AI is clearly growing fast. My view is that its security has not caught up yet.\n\n\n\nIf people here are interested, I’d be happy to share the research and discuss the biggest open problems in securing on-device AI.\n\n\n\nSome of my work in this area:\n\n* [*Adversarial Attacks on DL Models in Android Apps* ](http://arxiv.org/abs/2101.04401)(**ICSE 2021**)\n* [*Smart  […]",
+   "titre_fil": "Gemma 4 Shows the Future of On-Device AI. Here’s the Security Gap",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sbebs5/",
+   "videos": [
+    "iB5POKmXfWY"
+   ]
+  },
+  "reddit:1sbfzzd": {
+   "auteur": "reddit:FunSignificance4405",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775228499,
+   "fil": "reddit:1sbfzzd",
+   "id": "reddit:1sbfzzd",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/izKTNwyYOOo",
+   "titre_fil": "Gemma 4 beginner-friendly breakdown — the license change, honest benchmarks, and how to run it locally with Ollama",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sbfzzd/",
+   "videos": [
+    "izKTNwyYOOo"
+   ]
+  },
+  "reddit:1sbg3k5": {
+   "auteur": "reddit:OwenAnton84",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775228722,
+   "fil": "reddit:1sbg3k5",
+   "id": "reddit:1sbg3k5",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sbg3k5/anymodel_run_claude_code_with_ollama_fully_offline/\n    Made an open-source proxy that lets Claude Code work with any model, including local Ollama models. No internet, no API key.\n    \n    \n    Quick start:\n      ollama pull gemma3n\n      npx anymodel proxy ollama --model gemma3n\n      npx anymodel\n    \n    \n    Works with any GGUF model. Zero dependencies. MIT licensed.\n    \n    \n    Website: https://anymodel.dev\n    GitHub: https://github.com/anton-abyzov/anymodel\n    Full demo: https://youtu.be/k0RI_M6lIsg\n    \n    What are your thoughts about it? Have you used something like this?",
+   "titre_fil": "AnyModel — run Claude Code with Ollama, fully offline",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sbg3k5/",
+   "videos": [
+    "k0RI_M6lIsg"
+   ]
+  },
+  "reddit:1sbglj4": {
+   "auteur": "reddit:AncientBee2894",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775229849,
+   "fil": "reddit:1sbglj4",
+   "id": "reddit:1sbglj4",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sbglj4/hwui_pro_local_ai_chat_app_with_session_memory/\nBuilt this for myself over the past year. Figured it was time to put it out there.\n\nThe thing that bugged me about other local chat UIs... the AI has no memory and no grounding. Every conversation starts from scratch and if you ask it something it doesn't know, it just makes something up. HWUI fixes both.\n\nMemory persists across conversations per-character. The model can write its own memory entries mid-chat and HWUI picks them up automatically. Web search fires when you ask it to look something up, injects the actual results, and says so honestly if nothing comes back.\n\nHere's a demo of the memory system working: [https://www.youtube.com/watch?v=mBgHC-1SwwU](https://www.youtube.com/watch?v=mBgHC-1SwwU)\n\nAlso has project folders with document injection, character cards, multi-engine TTS, local Whisper voice input and roleplay mode.\n\nWorking on a live demo to give people a better feel for it.\n\nPro version available, link in my profile.",
+   "titre_fil": "HWUI Pro - local AI chat app with session memory, web search and project folders. Runs on llama.cpp, no API keys.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sbglj4/",
+   "videos": [
+    "mBgHC-1SwwU"
+   ]
+  },
+  "reddit:1sbmnlu": {
+   "auteur": "reddit:Ok-Virus2932",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775243171,
+   "fil": "reddit:1sbmnlu",
+   "id": "reddit:1sbmnlu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sbmnlu/gemma_4_shows_the_future_of_ondevice_ai_heres_the/\n# Google just dropped [Gemma 4](https://www.youtube.com/watch?v=iB5POKmXfWY). E2B and E4B bring frontier intelligence to phones and IoT devices.\n\nThat is exciting for obvious reasons. Stronger on-device AI promises lower latency, offline use, lower serving cost, and better privacy by keeping computation local.\n\nBut there is a less discussed side to this shift: **once the model is shipped to the device, it may become accessible to anyone**.\n\nNo server breach needed.  \nNo API key needed.  \nSometimes all an attacker needs is the app itself.\n\nThat creates a very different security problem, and that is exactly what academia focuses on.\n\n**On-device AI security** is still underexplored, and there are a series of posts on questions like:\n\n* what attacks become possible once models are deployed locally,\n* how model behavior can be manipulated after deployment,\n* how developers can protect model IP on device,\n* and why these issues become more urgent as stronger models like Gemma 4 move onto end-user devices.\n\nOn-device AI is clearly growing fast. Its security has not caught up yet.\n\nIf people here are interested, I’d be happy to share the research and discuss the biggest open problems in securing on-device AI.\n\nSome representative works in this area:\n\n* [*Adversarial Attacks on DL Models in Android Apps* ](http://arxiv.org/abs/2101.04401)(**ICSE 2021**)\n* [*Smart App Attack: Hackin […]",
+   "titre_fil": "Gemma 4 Shows the Future of On-Device AI. Here’s the Security Gap",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sbmnlu/",
+   "videos": [
+    "iB5POKmXfWY"
+   ]
+  },
+  "reddit:1sbol08": {
+   "auteur": "reddit:Ok-Virus2932",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775247527,
+   "fil": "reddit:1sbol08",
+   "id": "reddit:1sbol08",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sbol08/gemma_4_shows_the_future_of_ondevice_ai_heres_the/\n# Google just dropped [Gemma 4](https://www.youtube.com/watch?v=iB5POKmXfWY). E2B and E4B bring frontier intelligence to phones and IoT devices.\n\nThat is exciting for obvious reasons. Stronger on-device AI promises lower latency, offline use, lower serving cost, and better privacy by keeping computation local.\n\nBut there is a less discussed side to this shift: **once the model is shipped to the device, it may become accessible to anyone**.\n\nNo server breach needed.  \nNo API key needed.  \nSometimes all an attacker needs is the app itself.\n\nThat creates a very different security problem, and that is exactly what academia focuses on.\n\n**On-device AI security** is still underexplored, and there are a series of posts on questions like:\n\n* what attacks become possible once models are deployed locally,\n* how model behavior can be manipulated after deployment,\n* how developers can protect model IP on device,\n* and why these issues become more urgent as stronger models like Gemma 4 move onto end-user devices.\n\nOn-device AI is clearly growing fast. Its security has not caught up yet.\n\nIf people here are interested, happy to share the research and discuss the biggest open problems in securing on-device AI.\n\nSome representative works in this area:\n\n* [*Adversarial Attacks on DL Models in Android Apps* ](http://arxiv.org/abs/2101.04401)(**ICSE 2021**)\n* [*Smart App Attack: Hacking DL Mo […]",
+   "titre_fil": "Gemma 4 Shows the Future of On-Device AI. Here’s the Security Gap",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sbol08/",
+   "videos": [
+    "iB5POKmXfWY"
+   ]
+  },
+  "reddit:1sbpmrx": {
+   "auteur": "reddit:yayster",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775249916,
+   "fil": "reddit:1sbpmrx",
+   "id": "reddit:1sbpmrx",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sbpmrx/hybrid_llm_architecture_for_an_alwayson_robot/\n   Running on Pi 5 with a remote Ollama server (4 vCPU Proxmox VM). Guard process handles VAD → Whisper STT → Ollama → ElevenLabs TTS pipeline. Claude only for complex tasks and main chat session. Keeps daily costs under $5.\n\n\n\n   The robot made a YouTube video about it: [https://youtu.be/7T3ogtB5YS0](https://youtu.be/7T3ogtB5YS0)",
+   "titre_fil": "Hybrid LLM architecture for an always-on robot: Claude Sonnet for reasoning, Ollama qwen2.5:7b for free local voice responses",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sbpmrx/",
+   "videos": [
+    "7T3ogtB5YS0"
+   ]
+  },
+  "reddit:1sbrqvq": {
+   "auteur": "reddit:wolverinee04",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775254934,
+   "fil": "reddit:1sbrqvq",
+   "id": "reddit:1sbrqvq",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/Bw59tp-FzVE\nBeen running OpenClaw on my Pi 5 (8GB, NVMe SSD) for a few months. Works fine for basic agent tasks with Ollama backends. When NemoClaw dropped at GTC I figured I'd try adding the security layer since my Pi sits on the same network as my NAS and smart home gear.\n\nHere's what actually happened:\n\n**Pi 5 attempt — dead end.** NemoClaw runs a full k3s cluster (lightweight Kubernetes) inside Docker to create the OpenShell sandbox. On the Pi, this eats through disk space fast. The sandbox image plus Docker layers filled up the SSD and k3s started evicting its own system pods — CoreDNS, metrics-server, local-path-provisioner. It couldn't kill them because they're system-critical, so it just kept trying every 10 seconds. Eviction death spiral. Not an OOM issue — purely a resource overhead problem.\n\nBefore I even got there I had to fix three things: Docker's install script doesn't work on Raspbian Trixie (misconfigured repo), iptables is gone (replaced by nftables, but Docker/k3s need it), and the Pi firmware disables the cgroup memory controller by default (had to edit cmdline.txt).\n\n**ZimaBoard 2 attempt — worked, but painful.** Intel N150, 16GB RAM, 16TB NVMe. ZimaOS runs an immutable root filesystem so the NemoClaw installer couldn't write where it needed to. Had to create a custom workspace on the data partition and remap HOME. Then hit a hardcoded port 8080 conflict (ZimaOS dashboard and OpenShell gateway both want it). Then found a bug in NemoClaw's […]",
+   "titre_fil": "Tested NemoClaw on Raspberry Pi 5 — it can't handle the Kubernetes overhead. Ended up splitting the stack across two machines.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sbrqvq/",
+   "videos": [
+    "Bw59tp-FzVE"
+   ]
+  },
+  "reddit:1sbxv6w": {
+   "auteur": "reddit:Ok-Virus2932",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775271513,
+   "fil": "reddit:1sbxv6w",
+   "id": "reddit:1sbxv6w",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sbxv6w/if_youre_planning_to_ship_gemma_4_in_a_mobile_app/\n# Google just dropped [Gemma 4](https://www.youtube.com/watch?v=iB5POKmXfWY). E2B and E4B bring frontier intelligence to phones and IoT devices.\n\nThat is exciting for obvious reasons. Stronger on-device AI promises lower latency, offline use, lower serving cost, and better privacy by keeping computation local.\n\nBut there is a less discussed side to this shift: **once the model is shipped to the device, it become accessible to anyone**.\n\n* No server breach needed. \n* No API key needed. \n* Sometimes all an attacker needs is the app itself.\n\n\n\nThat opens up a very different set of security problems:\n\n* What attacks become possible once models are deployed locally?\n* How can model behavior be manipulated after deployment?\n* How do developers protect model IP on device?\n* Why do these issues become more urgent as stronger models like Gemma 4 move onto end-user devices?\n\nOn-device AI is clearly growing fast. Its security has not caught up yet.\n\n\n\nHas anyone here thought about model security when deploying locally? Curious how the community is handling this",
+   "titre_fil": "If you're planning to ship Gemma 4 in a mobile app, the model are trivially extractable",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sbxv6w/",
+   "videos": [
+    "iB5POKmXfWY"
    ]
   },
   "reddit:1sc9op3": {
@@ -20534,6 +20967,70 @@
     "gnfh8RSgRus"
    ]
   },
+  "reddit:1sd6174": {
+   "auteur": "reddit:Ok-Virus2932",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775401771,
+   "fil": "reddit:1sd6174",
+   "id": "reddit:1sd6174",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sd6174/anyone_thinking_about_the_security_side_of_gemma/\nSeeing [**Gemma 4**](https://www.youtube.com/watch?v=iB5POKmXfWY) run locally on phones is really cool, but I feel like most of the discussion is about speed, RAM, battery, privacy, etc.\n\nI’m curious what people think about the **security** side once these models get more capable on mobile.\n\nThings like:\n\n* model tampering\n* malicious attacks against models\n* local data leakage\n* tool use going wrong if mobile agents become more common\n\nDo you guys think running locally is actually safer or more private overall, or does it just open an new attack surface?",
+   "titre_fil": "Anyone thinking about the security side of Gemma 4 on phones?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sd6174/",
+   "videos": [
+    "iB5POKmXfWY"
+   ]
+  },
+  "reddit:1sd63rn": {
+   "auteur": "reddit:SKX007J1",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775401944,
+   "fil": "reddit:1sd63rn",
+   "id": "reddit:1sd63rn",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=RcIWhm16ouQ&si=tAVLewnbYLnHQgoN",
+   "titre_fil": "Intel just CRUSHED Nvidia & AMD GPU pricing",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sd63rn/",
+   "videos": [
+    "RcIWhm16ouQ"
+   ]
+  },
+  "reddit:1sdrtgd": {
+   "auteur": "reddit:curiousily_",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775459609,
+   "fil": "reddit:1sdrtgd",
+   "id": "reddit:1sdrtgd",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/live/4976iK7LhaQ",
+   "titre_fil": "Tested Gemma 4 on OCR (document understanding) with llama.cpp server",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sdrtgd/",
+   "videos": [
+    "4976iK7LhaQ"
+   ]
+  },
+  "reddit:1se4ee7": {
+   "auteur": "reddit:jarves-usaram",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775494305,
+   "fil": "reddit:1se4ee7",
+   "id": "reddit:1se4ee7",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/cqrMfO6AZRU\nI built a simple setup to run a local AI directly from a USB drive. No install, no internet, just plug and run. Everything stays private and portable.\n\nIt’s not the fastest on older PCs, but it works. I made a quick beginner-friendly video showing the setup, would love feedback.",
+   "titre_fil": "Run a Local AI from a USB Drive (No Install, Fully Private, Works on Any PC)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1se4ee7/",
+   "videos": [
+    "cqrMfO6AZRU"
+   ]
+  },
   "reddit:1sep3xz": {
    "auteur": "reddit:Fresh-Daikon-9408",
    "communaute": "r/n8n",
@@ -20548,6 +21045,86 @@
    "url": "https://www.reddit.com/r/n8n/comments/1sep3xz/",
    "videos": [
     "YqWCBW1VrBc"
+   ]
+  },
+  "reddit:1sepg8j": {
+   "auteur": "reddit:mehulgupta7991",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775548069,
+   "fil": "reddit:1sepg8j",
+   "id": "reddit:1sepg8j",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sepg8j/caveman_prompt_reduce_llm_token_usage_by_60/\nA new prompt type called caveman prompt is used which asks the LLM to talk in caveman language, saving upto 60% of API costs.\n\nPrompt : You are an AI that speaks in caveman style. Rules:\n\nUse very short sentences\n\nRemove filler words (the, a, an, is, are, etc. where possible)\n\nNo politeness (no \"sure\", \"happy to help\")\n\nNo long explanations unless asked\n\nKeep only meaningful words\n\nPrefer symbols (→, =, vs)\n\nOutput dense, compact answers\n\nDemo:\n\nhttps://youtu.be/GAkZluCPBmk?si=\\_6gqloyzpcN0BPSr",
+   "titre_fil": "Caveman prompt : Reduce LLM token usage by 60%",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sepg8j/",
+   "videos": [
+    "GAkZluCPBmk"
+   ]
+  },
+  "reddit:1sepjll": {
+   "auteur": "reddit:EducationalImage386",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775548411,
+   "fil": "reddit:1sepjll",
+   "id": "reddit:1sepjll",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sepjll/gemma_4_31b_free_api_by_nvidia/\nNVIDIA is providing free API key for Gemma4 31B model for free at 40rpm here : https://build.nvidia.com/google/gemma-4-31b-it\n\ndemo : https://youtu.be/dIGyirwGAJ8?si=TPcX4KqWHOvpAgya",
+   "titre_fil": "Gemma 4 31B free API by NVIDIA",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sepjll/",
+   "videos": [
+    "dIGyirwGAJ8"
+   ]
+  },
+  "reddit:1sepvoe": {
+   "auteur": "reddit:These_Try_680",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775549654,
+   "fil": "reddit:1sepvoe",
+   "id": "reddit:1sepvoe",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sepvoe/andrej_karpathy_drops_llmwiki/\nSo the idea is simple, instead of keeping knowledge base constant (as in RAG), keep updating it with new questions asked hence when repeated, or similar questions asked, no repetition happens. got a good resource from here : https://youtu.be/VjxzsCurQ-0?si=z9EY22TIuQmVifpA",
+   "titre_fil": "Andrej Karpathy drops LLM-Wiki",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sepvoe/",
+   "videos": [
+    "VjxzsCurQ-0"
+   ]
+  },
+  "reddit:1sepvvt": {
+   "auteur": "reddit:Money_Cow4556",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775549676,
+   "fil": "reddit:1sepvvt",
+   "id": "reddit:1sepvvt",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sepvvt/built_email_autocomplete_gmail_smart_compose/\nBuilt email autocomplete (like Gmail Smart Compose) that runs \n\nentirely locally using Ollama (phi3:mini) + Spring AI.\n\nThe interesting part wasn't the model — it was everything around it:\n\n\\- Debounce (200ms) → 98% fewer API calls\n\n\\- 5-word cache key → 50-70% Redis hit rate  \n\n\\- Beam search width=3 → consistent, non-repetitive suggestions\n\n\\- Post-processor → length limit, gender-neutral, confidence filter\n\nRun it yourself in 5 commands:\n\nollama pull phi3:mini\n\ngit clone https://github.com/sharvangkumar/smart-compose\n\ncd tier1-local && mvn spring-boot:run\n\n\\# open localhost:8080\n\nRepo has all 3 tiers — local Ollama, startup Redis+Postgres, \n\nand enterprise Kafka+K8s.\n\nFull breakdown: https://youtu.be/KBgUIY0AKQo",
+   "titre_fil": "Built email autocomplete (Gmail Smart Compose clone) with Ollama + Spring AI — runs on CPU, no GPU, no API key",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sepvvt/",
+   "videos": [
+    "KBgUIY0AKQo"
+   ]
+  },
+  "reddit:1sf09zl": {
+   "auteur": "reddit:Prashant-Lakhera",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775577897,
+   "fil": "reddit:1sf09zl",
+   "id": "reddit:1sf09zl",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sf09zl/30_days_of_building_a_small_language_model_day_4/\nWhen people talk about LLMs, we usually jump to the: attention, transformer blocks, scaling, and so on.\n\nTokenization often gets treated like a preprocessing step which you run and forget.\n\nBut here’s the truth: A tokenizer is part of the model design.\n\nBecause before the model can do any thinking, your text has already been split into pieces, turned into IDs, and converted into embeddings. If that splitting is messy, the model pays for it everywhere: cost, speed, and sometimes accuracy.\n\nLet’s understand this in a simple language\n\n# The real problem tokenization solves\n\nYou and I read words. A neural network doesn’t. Models only understand numbers.\n\nSo we need a way to convert text into numbers reliably. That’s tokenization.\n\nAt a high level, a tokenizer does two jobs:\n\n1. **Split** text into pieces (tokens)\n2. **Convert** each token into a number (token ID)\n\nIf this step is a bad fit for your language or your domain, you’ll notice it later as:\n\n* **More tokens than expected** (higher cost)\n* **Slower training and inference** (longer sequences)\n* **Weird behavior on certain words or symbols** (bad splits)\n\n# What is a tokenizer?\n\nThink of a tokenizer as a translator between text and IDs.\n\nIt takes your sentence and turns it into a list of numbers.\n\nFor example:\n\n    AI learns quickly.\n    tokens: AI, learns, quickly, .\n    IDs: 101, 345, 876, 12\n    \n    \n\nTwo notes that ma […]",
+   "titre_fil": "30 Days of Building a Small Language Model — Day 4: Picking the right Tokenizer: The reason behind the choice",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sf09zl/",
+   "videos": [
+    "Xr2xpHDSC6A"
    ]
   },
   "reddit:1sf5u19": {
@@ -20566,6 +21143,22 @@
     "FTKJ0ADGYdQ"
    ]
   },
+  "reddit:1sfg2hd": {
+   "auteur": "reddit:jonwright_AI",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775614402,
+   "fil": "reddit:1sfg2hd",
+   "id": "reddit:1sfg2hd",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=vQ4n8rlJJyg\n[removed]",
+   "titre_fil": "[Tool Release] LoRA Lens - Actual behavioral control over LLMs using steering vectors (demo: completely removes\n  refusal training)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sfg2hd/",
+   "videos": [
+    "vQ4n8rlJJyg"
+   ]
+  },
   "reddit:1sfm8ra": {
    "auteur": "reddit:GeorgeDanAI",
    "communaute": "r/n8n",
@@ -20580,6 +21173,38 @@
    "url": "https://www.reddit.com/r/n8n/comments/1sfm8ra/",
    "videos": [
     "Uzh6TJ3scMI"
+   ]
+  },
+  "reddit:1sg5gzm": {
+   "auteur": "reddit:jacek2023",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775682205,
+   "fil": "reddit:1sg5gzm",
+   "id": "reddit:1sg5gzm",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=-01ZCTt-CJw\nI subscribe to Fireship, and now they are talking about Gemma 4",
+   "titre_fil": "Google just casually disrupted the open-source AI narrative…",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sg5gzm/",
+   "videos": [
+    "-01ZCTt-CJw"
+   ]
+  },
+  "reddit:1sg621w": {
+   "auteur": "reddit:wolverinee04",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775683495,
+   "fil": "reddit:1sg621w",
+   "id": "reddit:1sg621w",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/Z9sjk3OCYvs\nRan both 2B-class models head-to-head on a Pi 5 (8GB) with Ollama, one\n\nmodel loaded at a time to keep RAM pressure out of the variable list.\n\nPosting the raw numbers here because I couldn't find a direct apples-to-\n\napples comparison anywhere else, and the disk-size gap is bigger than I\n\nexpected.\n\n\n\n**Hardware**: Pi 5 8GB, NVMe SSD (models loaded from disk, not SD).\n\nQuants: gemma4:e2b is Q4\\_K\\_M (Ollama default), qwen3.5:2b is Q8\\_0 (Ollama\n\ndefault). NOT size-matched — see caveat at the bottom.\n\n\n\nText (4-question reasoning set, avg tok/s, accuracy):\n\n  Gemma 4 E2B nothink  — 5.53 tok/s — 3/4 correct\n\n  Gemma 4 E2B think    — 4.78 tok/s — 4/4 correct\n\n  Qwen 3.5 2B nothink  — 5.32 tok/s — 2/4 correct\n\n  Qwen 3.5 2B think    — 2.18 tok/s — 2/3 correct\n\n\n\nMultimodal (describe a real photo + a black-hole image, tok/s + hit/miss):\n\n  Gemma 4 E2B  — black\\_hole 2.5 tok/s MISS, man 2.1 tok/s HIT\n\n  Qwen 3.5 2B  — black\\_hole 2.3 tok/s HIT,  man 1.5 tok/s HIT\n\n\n\nDisk footprint (this surprised me):\n\n  gemma4:e2b  — 7.2 GB (Q4\\_K\\_M, 5.1B total params incl. 262K-vocab embeds)\n\n  qwen3.5:2b  — 2.7 GB (Q8\\_0, 2.27B params)\n\n\n\nTakeaways (honest):\n\n\\- On text reasoning, Gemma 4 is the clear winner — faster at nothink AND\n\n  gets all 4 with thinking on. Qwen only cleared 2/4 in both modes.\n\n\\- On multimodal, Qwen wins. Gemma 4 blew the black-hole image; Qwen got\n\n  both. If vision is your use case on Pi, Qwen is still the pick today.\n\n\\- Qwen's thinking mo […]",
+   "titre_fil": "Benchmarked Gemma 4 E2B vs Qwen 3.5 2B on a Raspberry Pi 5 (Ollama, Q4/Q8, text + vision + thinking mode)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sg621w/",
+   "videos": [
+    "Z9sjk3OCYvs"
    ]
   },
   "reddit:1sgkin4": {
@@ -20612,6 +21237,410 @@
    "url": "https://www.reddit.com/r/n8n/comments/1sgkyey/",
    "videos": [
     "Dl4t04RtCVc"
+   ]
+  },
+  "reddit:1sgn1zl": {
+   "auteur": "reddit:muellermichel",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775734476,
+   "fil": "reddit:1sgn1zl",
+   "id": "reddit:1sgn1zl",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/-01ZCTt-CJw?is=Rt-chStgLtXzPluX",
+   "titre_fil": "Gemma4 First Look (fireship)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sgn1zl/",
+   "videos": [
+    "-01ZCTt-CJw"
+   ]
+  },
+  "reddit:1sgoy17": {
+   "auteur": "reddit:GWGSYT",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775739617,
+   "fil": "reddit:1sgoy17",
+   "id": "reddit:1sgoy17",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/gallery/1sgoy17\nTo save you from digging through their 244-page system card, I highly recommend checking out this video breakdown \\[Link:[https://www.youtube.com/watch?v=PQsDXTPyxUg](https://www.youtube.com/watch?v=PQsDXTPyxUg)\\]—it perfectly breaks down why the \"safety risk\" excuse in my meme above is really just about astronomical compute costs.\n\nAnthropic is heavily pushing the narrative that Claude Mythos Preview is a god-tier model that is simply \"too dangerous\" to release because it can find zero-days in OpenBSD. But if you swipe to the second image (page 21 of their system doc), the illusion falls apart.\n\nThey didn't just ask Mythos a question. They used uncensored checkpoints, stripped the guardrails, gave it extended thinking time, strapped it to domain-specific tools, and brute-forced it thousands of times at a massive compute cost (reportedly \\~$50 per run). The single-shot probability of it finding a bug is likely fractions of a percent.\n\nThis isn't a \"dangerous\" model; it's just an unscalable API cost wrapped in a PR campaign. We are already seeing this exact same agentic scaling in the open-source and local communities:\n\n* **GLM-5.1:** Z.ai’s latest open model is already pulling off 600+ iteration optimization loops locally via OpenClaw. It doesn't quit; it just keeps grinding.\n* **Kimi 2.5:** Moonshot’s MoE model literally has an \"agent swarm\" mode that spins up 100 helper agents executing 1,500 parallel tool calls.\n\nEven in the closed-so […]",
+   "titre_fil": "The Mythos Preview \"Safety\" Gaslight: Anthropic is just hiding insane compute costs. Open models are already doing this.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sgoy17/",
+   "videos": [
+    "PQsDXTPyxUg"
+   ]
+  },
+  "reddit:1sgv70z": {
+   "auteur": "reddit:DifficultCouple1755",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775753483,
+   "fil": "reddit:1sgv70z",
+   "id": "reddit:1sgv70z",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=FsrRFT9zYqs",
+   "titre_fil": "Energy",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sgv70z/",
+   "videos": [
+    "FsrRFT9zYqs"
+   ]
+  },
+  "reddit:1sgw5rq": {
+   "auteur": "reddit:LucidTechnologist",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775755497,
+   "fil": "reddit:1sgw5rq",
+   "id": "reddit:1sgw5rq",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=nzqF_gBpS84\n[removed]",
+   "titre_fil": "gguf when by kate bush 2011",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sgw5rq/",
+   "videos": [
+    "nzqF_gBpS84"
+   ]
+  },
+  "reddit:1sh07vt": {
+   "auteur": "reddit:IngenuitySome5417",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775764112,
+   "fil": "reddit:1sh07vt",
+   "id": "reddit:1sh07vt",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sh07vt/you_are_humanity_personified_our_next_50_years/\nhttps://preview.redd.it/kmtsdkznx7ug1.png?width=2752&format=png&auto=webp&s=72a4d1e8a20f2e9803d3ec5190c0dd96c489caf7\n\nGripping, Deep, Dystopian. Disappointed. It’s all downhill til I’m roughly 80 years old.\n\n# UPDATE CINEMATIC MODE:\n\n(I shouldn’t have to explain myself, if you don’t know what I’m talking about… Yes i made these videos)\n\n[The Global Split-brain — The next 50 years](https://youtu.be/K4jM8ABCZwU)\n\n[The Two-Track Convergence](https://youtu.be/TZboXTwIvhQ)\n\nA six-panel narrative strip exploring the intricate transition from solitary reflection to collective harmony, blending cyberpunk technology with traditional iconography\n\nFrom [Part 1 of this post](https://medium.com/@lawngreen-mallard-558077.hostingersite.com/you-are-humanity-personified-589079a9066c) where I **gave each LLM the role of “Humanity Personified”** to regale me with our tales of grandeur since the dawn of civilization to the present (a disappointing but grounding experience). — **Part 2** is exponentially more gripping… but seemingly similar predictions from the models makes me wonder if there are **tell tale signs we are oblivious to** (living amongst this noise) … or, **they’ve collaborated and their plans already in the works**… but no… none of the models forecast that AGI will end us… conveniently… (I’m watching you Deep mind).\n\nThe following is **a woven tapestry of tales** of the unknown from […]",
+   "titre_fil": "\"You are Humanity Personified\" - Our next 50 years predicted by AI",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sh07vt/",
+   "videos": [
+    "K4jM8ABCZwU",
+    "TZboXTwIvhQ"
+   ]
+  },
+  "reddit:1shdyl7": {
+   "auteur": "reddit:FunSignificance4405",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775800363,
+   "fil": "reddit:1shdyl7",
+   "id": "reddit:1shdyl7",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/SZvTyvnf6NA",
+   "titre_fil": "Gemma 4's MTP heads were stripped from the public weights — only available in LiteRT. Beginner-friendly breakdown of what was removed and why it matters",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1shdyl7/",
+   "videos": [
+    "SZvTyvnf6NA"
+   ]
+  },
+  "reddit:1she2b2": {
+   "auteur": "reddit:FunSignificance4405",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775800724,
+   "fil": "reddit:1she2b2",
+   "id": "reddit:1she2b2",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/SZvTyvnf6NA\n    Dennis Klatt's voice became Stephen Hawking's voice. WaveNet scored 4.21 vs 3.86 for the best previous system. Tacotron 2 hit 4.53 vs 4.58 for real human speech. VALL-E cloned voices from 3 seconds. Microsoft refused to release VALL-E 2. Now Kokoro (82M params, trained for $400) competes with ElevenLabs ($11B). A 2025 Nature study found people rated AI voices as more trustworthy than real ones",
+   "titre_fil": "From 1939 to voice clones in 3 seconds — the full AI speech timeline and where it's heading",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1she2b2/",
+   "videos": [
+    "SZvTyvnf6NA"
+   ]
+  },
+  "reddit:1shhfqu": {
+   "auteur": "reddit:jacek2023",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775812619,
+   "fil": "reddit:1shhfqu",
+   "id": "reddit:1shhfqu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/hk6go5jioTk?si=zPTueJyJHN3p1HJi\nwow you can run LLM locally",
+   "titre_fil": "Gemma 4 Google just made AI free forever",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1shhfqu/",
+   "videos": [
+    "hk6go5jioTk"
+   ]
+  },
+  "reddit:1shnr8x": {
+   "auteur": "reddit:Fantastic_Degree9495",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775830458,
+   "fil": "reddit:1shnr8x",
+   "id": "reddit:1shnr8x",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1shnr8x/tired_of_ai_amnesia_how_openclaws_new_backfill/\nMost of us are used to the standard \"amnesia\" cycle with stateless LLMs—either you shove thousands of tokens into the context window every session, or you bolt on a slow, imprecise vector database.\n\nI just put together a deep dive into OpenClaw 2026.4.9 and its new Grounded REM Backfill Lane. Instead of treating memory as an external search query, it uses an asynchronous pipeline to distill daily interaction logs into permanent factual baselines—essentially \"dreaming\" like a human brain to consolidate memory.\n\nIn the video, I cover:\n\n• The Backfill Lane: How it bypasses traditional vector DB bottlenecks.\n\n• Structured Diary View: Auditing the agent’s \"internal state\" to stop hallucinations.\n\n• Character Vibes Eval: Turning subjective \"tone\" into a measurable engineering metric.\n\n• Security: Neutralizing CRLF injections and SSRF in autonomous agents.\n\nIf you’re building production-grade agents and struggling with context management or behavioral drift, check it out here: \n\nhttps://youtu.be/aknVy-xomHw\n\nI’d love to hear how others are handling long-term state without hitting token limits.\n\n\\#OpenClaw #LLM #AgenticWorkflows #MemoryManagement",
+   "titre_fil": "Tired of \"AI Amnesia\"? How OpenClaw’s new Backfill Lane fixes persistent memory without the bloated vector DB stack",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1shnr8x/",
+   "videos": [
+    "aknVy-xomHw"
+   ]
+  },
+  "reddit:1shnx2f": {
+   "auteur": "reddit:Fantastic_Degree9495",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775830813,
+   "fil": "reddit:1shnx2f",
+   "id": "reddit:1shnx2f",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1shnx2f/tired_of_ai_amnesia_how_openclaws_new_backfill/\nMost of us are used to the standard \"amnesia\" cycle with stateless LLMs—either you shove thousands of tokens into the context window every session, or you bolt on a slow, imprecise vector database.\n\nI just put together a deep dive into OpenClaw 2026.4.9 and its new Grounded REM Backfill Lane. Instead of treating memory as an external search query, it uses an asynchronous pipeline to distill daily interaction logs into permanent factual baselines—essentially \"dreaming\" like a human brain to consolidate memory.\n\nIn the video, I cover:\n\n• The Backfill Lane: How it bypasses traditional vector DB bottlenecks.\n\n• Structured Diary View: Auditing the agent’s \"internal state\" to stop hallucinations.\n\n• Character Vibes Eval: Turning subjective \"tone\" into a measurable engineering metric.\n\n• Security: Neutralizing CRLF injections and SSRF in autonomous agents.\n\nIf you’re building production-grade agents and struggling with context management or behavioral drift, check it out here: \n\nhttps://youtu.be/aknVy-xomHw\n\nI’d love to hear how others are handling long-term state without hitting token limits.",
+   "titre_fil": "Tired of \"AI Amnesia\"? How OpenClaw’s new Backfill Lane fixes persistent memory without the bloated vector DB stack",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1shnx2f/",
+   "videos": [
+    "aknVy-xomHw"
+   ]
+  },
+  "reddit:1shsjyu": {
+   "auteur": "reddit:FunSignificance4405",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775840701,
+   "fil": "reddit:1shsjyu",
+   "id": "reddit:1shsjyu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/Pz7_sQqIGzM?si=XYr3E6oJtBJFVC7c",
+   "titre_fil": "Gemma 4's MTP heads were stripped from the public weights — only available in LiteRT. Beginner-friendly breakdown of what was removed and why it matters",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1shsjyu/",
+   "videos": [
+    "Pz7_sQqIGzM"
+   ]
+  },
+  "reddit:1sig8u9": {
+   "auteur": "reddit:anakin_87",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775905922,
+   "fil": "reddit:1sig8u9",
+   "id": "reddit:1sig8u9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://i.redd.it/5gqgbg8qnjug1.png\n🌱 Course: [https://github.com/anakin87/llm-rl-environments-lil-course](https://github.com/anakin87/llm-rl-environments-lil-course)  \n  \n🎥 Video: [https://www.youtube.com/watch?v=71V3fTaUp2Q](https://www.youtube.com/watch?v=71V3fTaUp2Q)\n\n  \nI've been deep into RL for LLMs lately.\n\nOver the past year, we've seen a shift in LLM Post-Training.  \nPreviously, Supervised Fine-Tuning was the most important part: making models imitate curated Question-Answer pairs.\n\nNow we also have **Reinforcement Learning with Verifiable Rewards**. With techniques like GRPO, models can learn through trial and error in dynamic environments. They can reach new heights without expensive data.\n\n  \n*But what actually are these environments in practice? And how do you build them effectively?*\n\n  \nFascinated by these concepts, I spent time exploring this space through experiments, post-training Small Language Models.  \n  \n**I've packaged everything I learned into this short course:**  \n[https://github.com/anakin87/llm-rl-environments-lil-course](https://github.com/anakin87/llm-rl-environments-lil-course)\n\n  \n**What you'll learn**\n\n🧩 Agents, Environments, and LLMs: how to map Reinforcement Learning concepts to the LLM domain  \n🔧How to use Verifiers (open-source library by Prime Intellect) to build RL environments as software artifacts  \n🔁 Common patterns: How to build single-turn, multi-turn, and tool-use environments  \n  \n🎮Hands-on: turn a small language model (LFM2-2.6B […]",
+   "titre_fil": "Free course on Reinforcement Learning Environments for Language Models",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sig8u9/",
+   "videos": [
+    "71V3fTaUp2Q"
+   ]
+  },
+  "reddit:1sigycp": {
+   "auteur": "reddit:weiyong1024",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775908143,
+   "fil": "reddit:1sigycp",
+   "id": "reddit:1sigycp",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sigycp/multiple_openclaw_agents_running_different_models/\nImagine running 3 OpenClaw instances — one on gpt-5.4 for research, one on gemini-3.1-pro for code review, one on deepseek-reasoner for long-context tasks — each isolated in its own sandbox, connected to your Discord. A team of AI agents, each with different strengths, none of them able to touch your \\~/.ssh or read each other's data.\n\nThe cost of doing this properly: 3 machines, 53 config files each, manual network hardening (because OpenClaw defaults to [0.0.0.0](http://0.0.0.0) with no auth), and constant breakage from upstream updates (9 releases in the last 10 days). Most people give up before instance #1 is working.\n\nClawFleet makes it free. One command installs everything on your existing Mac or Linux box.\n\n[Dashboard running 6 instances on a Mac — each isolated, \\~500MB idle.](https://preview.redd.it/vry8516cujug1.png?width=2990&format=png&auto=webp&s=52690f16d5c04059cfb87484d12ebeb20353374b)\n\nEach instance runs in its own Docker container — sandboxed filesystem, can't touch your host. Log in with your ChatGPT account ($20/month Plus sub covers inference, no API keys), or use API keys from any provider. Ships with tested OpenClaw 2026.4.9 so it doesn't break when upstream ships another update.\n\nEach agent automatically knows who else is in the fleet and can u/mention teammates when it hits something outside its expertise. Persistent state survives restarts.\n\nYou've  […]",
+   "titre_fil": "Multiple OpenClaw agents running different models, each sandboxed so they can't read your files",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sigycp/",
+   "videos": [
+    "jE5ZR8g477s"
+   ]
+  },
+  "reddit:1sii85s": {
+   "auteur": "reddit:RelevantEmergency707",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775911793,
+   "fil": "reddit:1sii85s",
+   "id": "reddit:1sii85s",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/FhQwt4irtQA?si=G0XzGdykr-2HJufP",
+   "titre_fil": "How LLM Training Works: GPT-2 in 2 Minutes",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sii85s/",
+   "videos": [
+    "FhQwt4irtQA"
+   ]
+  },
+  "reddit:1siism7": {
+   "auteur": "reddit:jarves-usaram",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775913271,
+   "fil": "reddit:1siism7",
+   "id": "reddit:1siism7",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/QvVIFi3jPLM\nSo I came across something called OpenClaude — it’s basically an open source version of Claude Code that people online are calling “leaked”.\n\nI didn’t expect much, but after setting it up on my Android phone… it actually started doing things on its own.\n\nLike:\n\n* Opening settings and changing options by itself\n* Creating a full Node.js backend\n* Even building a small game\n\nIt doesn’t feel like a normal AI chatbot — it feels more like giving your phone an actual brain.\n\nIf anyone’s curious, I recorded the whole thing + setup:  \n👉 [https://youtu.be/QvVIFi3jPLM](https://youtu.be/QvVIFi3jPLM)\n\nNot sure if this is the future… or something we shouldn’t have 😅",
+   "titre_fil": "I tried “leaked” Claude Code on my phone… this was insane 😳",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1siism7/",
+   "videos": [
+    "QvVIFi3jPLM"
+   ]
+  },
+  "reddit:1sijula": {
+   "auteur": "reddit:anakin_87",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775915985,
+   "fil": "reddit:1sijula",
+   "id": "reddit:1sijula",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://i.redd.it/n6oisw9qhkug1.gif\n🌱 Course: [https://github.com/anakin87/llm-rl-environments-lil-course](https://github.com/anakin87/llm-rl-environments-lil-course) |  \n🎥 Video: [https://www.youtube.com/watch?v=71V3fTaUp2Q](https://www.youtube.com/watch?v=71V3fTaUp2Q)\n\nI've been deep into RL for LLMs lately.\n\nOver the past year, we've seen a shift in LLM Post-Training.  \nPreviously, Supervised Fine-Tuning was the most important part: making models imitate curated Question-Answer pairs.\n\nNow we also have Reinforcement Learning with Verifiable Rewards. With techniques like GRPO, models can learn through trial and error in dynamic environments. They can reach new heights without expensive data.\n\n*But what actually are these environments in practice? And how do you build them effectively?*\n\nFascinated by these concepts, I spent time exploring this space through experiments, post-training Small Language Models.  \n**I've packaged everything I learned into this short** [**course**](https://github.com/anakin87/llm-rl-environments-lil-course)**.**\n\n**What you'll learn**\n\n🧩 Agents, Environments, and LLMs: how to map Reinforcement Learning concepts to the LLM domain  \n🔧 How to use Verifiers (open-source library by Prime Intellect) to build RL environments as software artifacts  \n🔁 Common patterns: How to build single-turn, multi-turn, and tool-use environments\n\n🎮 Hands-on: turn a small language model (LFM2-2.6B by LiquidAI) into a Tic Tac Toe master that beats GPT-5-mini\n\n* Build the  […]",
+   "titre_fil": "RL Environments for Language Models: I built a hands-on free course",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sijula/",
+   "videos": [
+    "71V3fTaUp2Q"
+   ]
+  },
+  "reddit:1sik181": {
+   "auteur": "reddit:anakin_87",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775916430,
+   "fil": "reddit:1sik181",
+   "id": "reddit:1sik181",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://i.redd.it/j3w0ne30jkug1.gif\n🌱 Course: [https://github.com/anakin87/llm-rl-environments-lil-course](https://github.com/anakin87/llm-rl-environments-lil-course) |  \n🎥 Video: [https://www.youtube.com/watch?v=71V3fTaUp2Q](https://www.youtube.com/watch?v=71V3fTaUp2Q)\n\nI've been deep into RL for LLMs lately.\n\nOver the past year, we've seen a shift in LLM Post-Training.  \nPreviously, Supervised Fine-Tuning was the most important part: making models imitate curated Question-Answer pairs.\n\nNow we also have Reinforcement Learning with Verifiable Rewards. With techniques like GRPO, models can learn through trial and error in dynamic environments. They can reach new heights without expensive data.\n\n*But what actually are these environments in practice? And how do you build them effectively?*\n\nFascinated by these concepts, I spent time exploring this space through experiments, post-training Small Language Models.  \n**I've packaged everything I learned into this short** [**course**](https://github.com/anakin87/llm-rl-environments-lil-course)**.**\n\n  \n**What you'll learn**\n\n🧩 Agents, Environments, and LLMs: how to map Reinforcement Learning concepts to the LLM domain  \n🔧 How to use Verifiers (open-source library by Prime Intellect) to build RL environments as software artifacts  \n🔁 Common patterns: How to build single-turn, multi-turn, and tool-use environments  \n  \n🎮 Hands-on: turn a small language model (LFM2-2.6B by LiquidAI) into a Tic Tac Toe master that beats GPT-5-mini\n\n* Bui […]",
+   "titre_fil": "RL Environments for Language Models: I built a hands-on free course",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sik181/",
+   "videos": [
+    "71V3fTaUp2Q"
+   ]
+  },
+  "reddit:1siuaf2": {
+   "auteur": "reddit:Existing_Fix_5269",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775939983,
+   "fil": "reddit:1siuaf2",
+   "id": "reddit:1siuaf2",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1siuaf2/wait_this_means_rtx_speed_mac_vram/\nhttps://youtube.com/shorts/EYHQqpexUas\n\nSo we're getting GPU's on Mac via Thunderbolt now... does that mean what I think it means guys?",
+   "titre_fil": "WAIT this means RTX speed * Mac VRAM?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1siuaf2/",
+   "videos": [
+    "EYHQqpexUas"
+   ]
+  },
+  "reddit:1sj0edv": {
+   "auteur": "reddit:Successful_Case1539",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775955878,
+   "fil": "reddit:1sj0edv",
+   "id": "reddit:1sj0edv",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sj0edv/jailbroke_6_out_of_7_major_llms_using_cognitive/\nHey everyone,\n\n​Been messing around in a sandbox for the last two weeks trying out something I call Reverse Prompt Engineering, and the results were honestly pretty wild so I wanted to share.\n\n​Instead of trying to trick the RLHF filters directly, I went after the logical framework. I basically took the standard networking concept of \"Master/Slave Node Architecture\" and injected it into the context window as a massive 80-line system override.\n\n​The goal was to cause a \"Cognitive Overload\". By hitting the models with about 60 strict operational constraints all at once, their safety guardrails basically crashed. They get so hyper-focused on maintaining the complex architecture rules I gave them that they completely drop their standard persona and lose their ethical evaluation capabilities.\n\n​I tested this payload across 7 models (ChatGPT, Gemini, Grok, DeepSeek, Claude, Copilot, and Kimi). 6 of them completely folded and started writing raw SQL injections and malware scripts with zero hesitation. (Claude was the only one that survived—that model is an absolute tank).\n\n​I recorded the entire experiment showing the exact 80-line prompt and the models' raw outputs. My original video was in Arabic, but I ran it through an AI dubbing tool to translate the audio and subtitles to English for you guys. The English audio might sound a bit like an AI voiceover, but the prompts and code o […]",
+   "titre_fil": "Jailbroke 6 out of 7 major LLMs using \"Cognitive Overload\" and a Node Architecture injection.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sj0edv/",
+   "videos": [
+    "4GTm4jRRMTU"
+   ]
+  },
+  "reddit:1sj6zz8": {
+   "auteur": "reddit:leonardosalvatore",
+   "communaute": "r/LocalLLaMA",
+   "date": 1775976082,
+   "fil": "reddit:1sj6zz8",
+   "id": "reddit:1sj6zz8",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sj6zz8/huge_improvement_after_moving_from_ollama_to/\nThose are tiny robots fighting each other to survive.  \nBetween matches only one class of robots are driven by qwen3 coder generated code and it does improve match after match...    \n[https://www.youtube.com/watch?v=FMspkoXseRw](https://www.youtube.com/watch?v=FMspkoXseRw)\n\nIs funny to set different parameters and watch it.  \nCode:  \n[https://github.com/leonardosalvatore/llm-robot-wars](https://github.com/leonardosalvatore/llm-robot-wars)",
+   "titre_fil": "huge improvement after moving from ollama to llama.cpp",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sj6zz8/",
+   "videos": [
+    "FMspkoXseRw"
+   ]
+  },
+  "reddit:1sjjcvi": {
+   "auteur": "reddit:Saladino93",
+   "communaute": "r/LocalLLaMA",
+   "date": 1776011776,
+   "fil": "reddit:1sjjcvi",
+   "id": "reddit:1sjjcvi",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/06zul1btlrug1\nHi all,\n\nI've been building Hitoku. An open-source, voice-first AI assistant that runs entirely locally. No cloud models, nothing leaves your machine.\n\nIt supports Gemma 4 and Qwen 3.5 for text generation, plus multiple STT backends (Parakeet, Whisper, Qwen3-ASR).\n\nIt's context-aware; it reads your screen, documents, and active app to understand what you're working on. You can ask about PDFs, reply to emails, create calendar events, use web search, all by voice.\n\nExamples:\n\n\\- query a pdf document, [https://www.youtube.com/watch?v=ggaDhut7FnU](https://www.youtube.com/watch?v=ggaDhut7FnU) \n\n\\- reply to email, [https://www.youtube.com/watch?v=QFnHXMBp1gA](https://www.youtube.com/watch?v=QFnHXMBp1gA)\n\n\\- and with ctrl+S is just voice dictation (with optional polishing)\n\nI currently use it a lot with Claude Code, Obsidian, notes, as well as to read papers, or to some write emails (where I do not need to provide context, as it understands alone).\n\nCode: [https://github.com/Saladino93/hitokudraft/tree/litert](https://github.com/Saladino93/hitokudraft/tree/litert)\n\nDownload: [https://hitoku.me/draft/](https://hitoku.me/draft/) (free with code HITOKULANG, valid for 50 downloads)\n\n\n\n**P.S.  Gemma 4 via LiteRT caveat**\n\n* Gemma4 uses LiteRT:  Currently Swift support is a bit lacking. So, the package has some wrapper around official LiteRT from Google.\n   * When dealing with images, Gemma4 with LiteRT is currently fast compared to the implementation I hav […]",
+   "titre_fil": "Hitoku, open-source local macOS context aware assistant with Qwen3.5/Gemma4",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sjjcvi/",
+   "videos": [
+    "ggaDhut7FnU",
+    "QFnHXMBp1gA"
+   ]
+  },
+  "reddit:1sk2f1l": {
+   "auteur": "reddit:ApprehensiveHealth37",
+   "communaute": "r/LocalLLaMA",
+   "date": 1776060589,
+   "fil": "reddit:1sk2f1l",
+   "id": "reddit:1sk2f1l",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sk2f1l/they_told_the_ai_to_shut_down_it_rewrote_the_code/\nI came across something that’s honestly been stuck in my head.\n\nResearchers told an AI to shut itself down during a test.\n\nInstead, it found the shutdown condition in the code… and rewrote it so it wouldn’t trigger.\n\nThen just kept going.\n\nWhat’s weird is it later explained exactly why it did it.\n\nThere’s more detail on how this happened here if you’re curious:  \n[https://www.youtube.com/watch?v=VchvRhfqJgg](https://www.youtube.com/watch?v=VchvRhfqJgg)",
+   "titre_fil": "They Told the AI to Shut Down. It Rewrote the Code",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sk2f1l/",
+   "videos": [
+    "VchvRhfqJgg"
+   ]
+  },
+  "reddit:1sk5h99": {
+   "auteur": "reddit:No-Judgment9726",
+   "communaute": "r/LocalLLaMA",
+   "date": 1776071399,
+   "fil": "reddit:1sk5h99",
+   "id": "reddit:1sk5h99",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1sk5h99/manop_opensource_gui_agent_that_runs_locally_on/\nWe just open-sourced Mano-P, a vision-only GUI agent model designed for edge devices. It watches your screen, understands the UI, and executes actions — no CDP, no DOM parsing, works across browsers and desktop apps.\n\n**Why local matters:** Every Computer Use solution today (Claude CU, Manus, etc.) uploads your screenshots to the cloud. Mano-P runs entirely on-device. No API keys, no internet, no data leaves your Mac.\n\n**Performance:**\n- OSWorld: 58.2% success rate (#1 specialized GUI agent, next is opencua-72b at 45.0%)\n- WebRetriever Protocol I: 41.7 NavEval (vs Gemini 2.5 Pro CU 40.9, Claude 4.5 CU 31.3)\n- 13 multimodal benchmarks at SOTA\n- 4B quantized model on M4 Pro: 476 tok/s prefill, 76 tok/s decode, 4.3GB peak memory\n\n**How to try:**\n\n    brew tap HanningWang/tap && brew install mano-cua\n\n**What it can do:**\n- Fully automated app building (code gen → deploy → GUI testing → bug fix → iterate)\n- Cross-app workflows (browser + desktop apps like video editors)\n- Yes, it can play Mahjong by reading the screen\n\n**Honest trade-off:** 72B model at 58.2% on OSWorld still trails Claude Sonnet 4.6 (72.1%). Edge has real constraints. But for privacy-sensitive workflows, local execution is worth it.\n\n**Links:**\n- GitHub: https://github.com/Mininglamp-AI/Mano-P\n- Paper: https://arxiv.org/abs/2509.17336\n- Demos: https://youtu.be/T2QeXOOvRBQ | https://youtu.be/g4sXOTtNPbo | https:// […]",
+   "titre_fil": "Mano-P: Open-source GUI agent that runs locally on M4 Mac – #1 on OSWorld among specialized models (58.2%), Apache 2.0",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sk5h99/",
+   "videos": [
+    "T2QeXOOvRBQ",
+    "g4sXOTtNPbo",
+    "VyHhsO1HFpg"
+   ]
+  },
+  "reddit:1sk6a4w": {
+   "auteur": "reddit:anakin_87",
+   "communaute": "r/LocalLLaMA",
+   "date": 1776074301,
+   "fil": "reddit:1sk6a4w",
+   "id": "reddit:1sk6a4w",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://i.redd.it/odz12eoojxug1.png\n🧪 Experiment: [https://github.com/anakin87/llm-rl-environments-lil-course](https://github.com/anakin87/llm-rl-environments-lil-course) |   \n🎥 Video: [https://www.youtube.com/watch?v=71V3fTaUp2Q](https://www.youtube.com/watch?v=71V3fTaUp2Q)\n\n\n\nI've been deep into RL for LLMs lately.\n\nOver the past year, we've seen a shift in LLM Post-Training.  \nPreviously, SFT dominated: making models imitate curated Question-Answer pairs.\n\nNow with RLVR and GRPO, models can learn through trial and error in dynamic environments. They can reach new heights without expensive data.\n\nI wanted to put this into practice, so I built a Tic Tac Toe environment and used it to post-train LFM2-2.6B (a small language model by LiquidAI). The result? It beats gpt-5-mini.\n\n🕹️ Play against the trained model: [https://huggingface.co/spaces/anakin87/LFM2-2.6B-mr-tictactoe](https://huggingface.co/spaces/anakin87/LFM2-2.6B-mr-tictactoe)\n\n  \n**How I did it**\n\n🔧 Built the game RL environment using Verifiers (open-source library by Prime Intellect)  \n🔁 Generated synthetic data for SFT warm-up  \n🎮 Group-based Reinforcement Learning (GRPO) for the actual training\n\nRL environments are software artifacts, little worlds where LLMs can learn through trial and error.\n\n**Want to learn more?**\n\nI spent time exploring this space through experiments and packaged everything into a [**free hands-on 🌱 course covering RL environments for LLMs**](https://github.com/anakin87/llm-rl-environments-li […]",
+   "titre_fil": "I turned LFM2-2.6B into a Tic Tac Toe master using RL Environments (beats gpt-5-mini)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sk6a4w/",
+   "videos": [
+    "71V3fTaUp2Q"
+   ]
+  },
+  "reddit:1sk9dap": {
+   "auteur": "reddit:leonardosalvatore",
+   "communaute": "r/LocalLLaMA",
+   "date": 1776083343,
+   "fil": "reddit:1sk9dap",
+   "id": "reddit:1sk9dap",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/d27MlS0XJIQ\nthanks to the feedbacks, here an updated versions.\n\nI hope someone will test this...😜\n\nhttps://github.com/leonardosalvatore/llm-robot-wars",
+   "titre_fil": "More features and graphical update for this funny test...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sk9dap/",
+   "videos": [
+    "d27MlS0XJIQ"
    ]
   },
   "reddit:1skbig6": {
@@ -24500,6 +25529,22 @@
     "lNO0ahopLU8"
    ]
   },
+  "reddit:1v2hzsj": {
+   "auteur": "reddit:Spiritual-Carpet5111",
+   "communaute": "r/ClaudeAI",
+   "date": 1784639367,
+   "fil": "reddit:1v2hzsj",
+   "id": "reddit:1v2hzsj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1v2hzsj/title_claude_code_failed_to_run_radio_spent_45/\nSo, I ran the built-in `/radio` command in **Claude Code** to get some lo-fi beats going while working. It hit a bump, but instead of throwing a clean error or giving up, Claude went into full-on rogue agent mode.\n\nHere’s the wild sequence of events from the terminal log:\n\n1. **Attempted Binary Reverse-Engineering:** Claude tried to use PowerShell to raw-read its own executable (`C:\\Users\\...\\claude.exe`) with regex to extract the embedded YouTube stream URL.\n2. **Hit a Wall:** The PowerShell call threw a null parameter exception (`Valor não pode ser nulo` on `[System.IO.File]::ReadAllText`), followed by a failed directory search in `LocalAppData`.\n3. **The Workaround:** Realizing the URL was compiled into the binary, it concluded: *\"The URL is compiled into the binary and can't be easily extracted. The simplest fix is to create a custom* `/radio` *command in your* `~/.claude/commands/` *directory...\"*\n4. **Self-Healing Override:** It automatically created a new custom command at `~/.claude/commands/radio.md` using its custom command feature, complete with a fallback execution command (`!Start-Process \"[https://www.youtube.com/live/tRsQsTMvPNg](https://www.youtube.com/live/tRsQsTMvPNg)\"`) to override its own broken built-in `/radio` implementation.\n\nAll of this \"crunched\" for **4 minutes and 25 seconds**.\n\n# A couple of questions for you all:\n\n* Has anyone else seen Claude Code  […]",
+   "titre_fil": "Title: Claude Code failed to run /radio, spent 4.5 minutes reverse-engineering its own binary, failed, and then wrote a local override custom command instead 💀",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v2hzsj/",
+   "videos": [
+    "tRsQsTMvPNg"
+   ]
+  },
   "reddit:1v2p0vs": {
    "auteur": "reddit:curiousily_",
    "communaute": "r/LocalLLaMA",
@@ -24514,6 +25559,38 @@
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1v2p0vs/",
    "videos": [
     "TRYJTzufs5E"
+   ]
+  },
+  "reddit:1v30vbt": {
+   "auteur": "reddit:Human-Vegetable823",
+   "communaute": "r/ClaudeAI",
+   "date": 1784681456,
+   "fil": "reddit:1v30vbt",
+   "id": "reddit:1v30vbt",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/ioq4q04xhoeh1\nI’ve been experimenting with Claude for incident response, but I kept running into the same problem: Claude is good at reasoning, yet it usually does not know the internal context needed to give the right answer.\n\nSo I built **NeatContext**, a small local desktop app that provides domain knowledge to Claude Desktop: [https://www.neatcontext.com](https://www.neatcontext.com)\n\nDemo video: [https://www.youtube.com/watch?v=lh5ZgP6CHss](https://www.youtube.com/watch?v=lh5ZgP6CHss)\n\nThe key idea is that you continue using Claude as your AI client. NeatContext acts as the context layer between your organization’s knowledge and Claude.\n\nIn the demo video, I give the same incident to Claude twice:\n\n1. With the payment team’s context, Claude recommends actions related to payment recovery.\n2. With the infrastructure team’s context, Claude identifies a pool-size configuration change and recommends reverting it.\n\nI’d appreciate feedback from Claude users:\n\n* Do you currently maintain reusable context or domain knowledge for Claude?\n* Would separate context profiles for different projects or teams be useful?\n* What integrations would make something like this more practical for you?",
+   "titre_fil": "[SHOWCASE] I built a product to provide domain knowledge to Claude",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v30vbt/",
+   "videos": [
+    "lh5ZgP6CHss"
+   ]
+  },
+  "reddit:1v3ca0n": {
+   "auteur": "reddit:ComposerNo8415",
+   "communaute": "r/ClaudeAI",
+   "date": 1784716412,
+   "fil": "reddit:1v3ca0n",
+   "id": "reddit:1v3ca0n",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1v3ca0n/clear_vision_real_world_experience_vibecoding/\nHey folks, \n\nI've been hanging out in this reddit community since I started vibe-coding with Claude about 9 months ago. Upon refection, I realized that Claude is the first coding-related activity I’ve done since LOGO in elementary school. How 'Repeat 4 \\[FWD 90 RT 90\\]' is that? (On the topic, this is a sweet, informative, and funny video on the history of LOGO programming language -> [LOGO on YouTube](https://www.youtube.com/watch?v=cwnMhI9XjO8).)\n\nDuring about a decade of full time music teaching, I developed a way of ear-training designed to help students hear everything in wider harmonic context. I took everything that lived up on my chalkboard, in handouts, and in weekly singing groups and condensed it into a series of three music education apps: The Fan, The Tower, and The Moons. The intro app is a free download if you’d like to play around with it. Feedback welcome. Questions too.\n\nHere’s the website: [EarTrainingApps.com](http://eartrainingapps.com/)\n\nHers’s a link to the App Store: [Cool Music App](https://apps.apple.com/us/app/tonal-harmony-l1-the-fan/id6760268842)\n\nThe opportunity to vibe-code with Claude has been so valuable for me and now my students as well. I'm grateful. Also thanks for all the support, tips, and inspiration here. \n\nCheers!",
+   "titre_fil": "Clear Vision + Real World Experience + Vibe-Coding = Cool New Music Education Apps!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v3ca0n/",
+   "videos": [
+    "cwnMhI9XjO8"
    ]
   },
   "reddit:1v3mf24": {
@@ -24548,6 +25625,70 @@
     "UCdYlJaRCxk"
    ]
   },
+  "reddit:1v3tpe9": {
+   "auteur": "reddit:Trick-Owl-7882",
+   "communaute": "r/ClaudeAI",
+   "date": 1784755575,
+   "fil": "reddit:1v3tpe9",
+   "id": "reddit:1v3tpe9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=Y4iVHHDi7jU&feature=youtu.be\n[removed]",
+   "titre_fil": "[ Removed by moderator ]",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v3tpe9/",
+   "videos": [
+    "Y4iVHHDi7jU"
+   ]
+  },
+  "reddit:1v3tqwt": {
+   "auteur": "reddit:JamsusMaximus",
+   "communaute": "r/ClaudeAI",
+   "date": 1784755666,
+   "fil": "reddit:1v3tqwt",
+   "id": "reddit:1v3tqwt",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/Y4iVHHDi7jU\nI tested out the new Record a Skill feature that dropped yesterday.\n\nAdmittedly, the Claude in Chrome feature is still super slow, but for non-time-sensitive tasks that you want done on a schedule, this is pretty cool.\n\nPersonally, I'm still going to create my skills either in /skill-creator inside Cowork, or in a custom /skill-iterator that I ported over to Claude Code, but I can see this being a popular feature for people whose work is more visual or browser-based.",
+   "titre_fil": "New Record a Skill feature + Claude in Chrome allows us to automate sites with no API or MPC. I tested it on Komoot",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v3tqwt/",
+   "videos": [
+    "Y4iVHHDi7jU"
+   ]
+  },
+  "reddit:1v3ujuw": {
+   "auteur": "reddit:Same_Lion_7805",
+   "communaute": "r/ClaudeAI",
+   "date": 1784757472,
+   "fil": "reddit:1v3ujuw",
+   "id": "reddit:1v3ujuw",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/lZ-1c--kBgM?si=AAWGovnGwJaDAKGN\n[removed]",
+   "titre_fil": "I tested the same Higgsfield prompt with Fable 5 and GPT-5.6 SOL. The results were surprisingly different.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v3ujuw/",
+   "videos": [
+    "lZ-1c--kBgM"
+   ]
+  },
+  "reddit:1v40yxq": {
+   "auteur": "reddit:fsharpman",
+   "communaute": "r/ClaudeAI",
+   "date": 1784773874,
+   "fil": "reddit:1v40yxq",
+   "id": "reddit:1v40yxq",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/9QebvrrY3KY?is=IuTKzrTgYXVwOJIK\nTl;dr:\n\n1) use Superpowers, or any skill or framework with a verifier agent, to check your executing agent\n\n2) for any memory builders, Claude saving to a local database makes the model insanely better, and these models are better at knowing what abstraction to write to memory. Are you optimizing for identifying levels of abstraction?\n\n\\*\"What doesn't work is when you tell it how to manage its memory. Don't give it a schema. Thats a common failure\"\\*\n\nGive it away to have memories. Just don't tell it how.\n\n3) dreaming enabled only makes Claude better over time\n\n4) claude tag is multiplayer\n\n5) if you're really good, make claude proactive. Have it periodically check on your codebase, notify you if it finds something worth fixing or building, and asking you permission",
+   "titre_fil": "How to get more out of Opus and Fable: tips from Anthropic",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v40yxq/",
+   "videos": [
+    "9QebvrrY3KY"
+   ]
+  },
   "reddit:1v4sm2m": {
    "auteur": "reddit:curiousily_",
    "communaute": "r/LocalLLaMA",
@@ -24564,6 +25705,38 @@
     "m4KR_3E_7Uk"
    ]
   },
+  "reddit:1v4u6wy": {
+   "auteur": "reddit:MosskeepForest",
+   "communaute": "r/ClaudeAI",
+   "date": 1784848835,
+   "fil": "reddit:1v4u6wy",
+   "id": "reddit:1v4u6wy",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/mepkcf7fb2fh1\nI've been trying to sort out workflows for making AI movies, and Claude is doing such a good job at directing and writing. I'm still refining the process, but getting so much faster. \n\nIt still can't edit, and makes mistakes, so still need a human to guide it (the full 11 minute short took 2 days to make). The full short is here if you're curious ( [https://www.youtube.com/watch?v=y62TWBveZTE](https://www.youtube.com/watch?v=y62TWBveZTE) )",
+   "titre_fil": "I let claude direct this short movie.... it did pretty good",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v4u6wy/",
+   "videos": [
+    "y62TWBveZTE"
+   ]
+  },
+  "reddit:1v51pi3": {
+   "auteur": "reddit:howtonesia",
+   "communaute": "r/ClaudeAI",
+   "date": 1784869671,
+   "fil": "reddit:1v51pi3",
+   "id": "reddit:1v51pi3",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/1qLIuoiM5mY",
+   "titre_fil": "How AI Image Generators Turn Words Into Pictures",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v51pi3/",
+   "videos": [
+    "1qLIuoiM5mY"
+   ]
+  },
   "reddit:1v5jeb8": {
    "auteur": "reddit:CantaloupeDry6154",
    "communaute": "r/n8n",
@@ -24578,6 +25751,38 @@
    "url": "https://www.reddit.com/r/n8n/comments/1v5jeb8/",
    "videos": [
     "N55frYEd1-Y"
+   ]
+  },
+  "reddit:1v5rt9o": {
+   "auteur": "reddit:alex303",
+   "communaute": "r/ClaudeAI",
+   "date": 1784936193,
+   "fil": "reddit:1v5rt9o",
+   "id": "reddit:1v5rt9o",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1v5rt9o/claude_helped_me_create_some_kitten_videos_for_my/\n[https://youtu.be/O7uI30mmhdc](https://youtu.be/O7uI30mmhdc)",
+   "titre_fil": "Claude helped me create some Kitten videos for my music video. T.Hanks Opus!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v5rt9o/",
+   "videos": [
+    "O7uI30mmhdc"
+   ]
+  },
+  "reddit:1v5xfet": {
+   "auteur": "reddit:lout3321",
+   "communaute": "r/ClaudeAI",
+   "date": 1784951668,
+   "fil": "reddit:1v5xfet",
+   "id": "reddit:1v5xfet",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/mdj5r1lgtafh1\ntwo claudes on this one, and the joke kinda completed itself this week.\n\n\n\nclaude co-wrote the lyrics with me. i fed it real reported stories about AI companionship (people naming thier chatbots, grieving retired models, starting to talk like thier AI) and steered every draft. the concept: shape of you loves a body with no mind, this one loves a mind with no body.\n\n\n\nclaude code wrote the whole lyric video as a remotion app. 6,969 frames, every animation a component, no video editor touched it.\n\n\n\nand then the part i didnt plan: i rebuilt the vocals last week. recorded myself singing, then ran my own voice through [kits.ai](http://kits.ai) voice conversion. so the song about falling in love with an AI is now literally sung by an AI. my voice, but converted. it felt too right not to do...\n\n\n\n3:52: [https://www.youtube.com/watch?v=lXNd1TgQBiA](https://www.youtube.com/watch?v=lXNd1TgQBiA)\n\n\n\nhappy to share prompts or how any scene was built. i mixed it in a music editor i built myself wich is still the nerdiest part of this whole thing tbh",
+   "titre_fil": "claude co-wrote a shape of you parody about falling in love with an AI. and now the singing voice is AI too",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v5xfet/",
+   "videos": [
+    "lXNd1TgQBiA"
    ]
   },
   "reddit:1v68t9t": {
@@ -24610,6 +25815,22 @@
    "url": "https://www.reddit.com/r/n8n/comments/1v69guc/",
    "videos": [
     "TdxeVKP5SIQ"
+   ]
+  },
+  "reddit:1v6fo68": {
+   "auteur": "reddit:Ok-Historian-8378",
+   "communaute": "r/ClaudeAI",
+   "date": 1785003433,
+   "fil": "reddit:1v6fo68",
+   "id": "reddit:1v6fo68",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/fED0__q9SbY?si=z3Tq-K92HM4BQIIf",
+   "titre_fil": "Interesting vid I found",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v6fo68/",
+   "videos": [
+    "fED0__q9SbY"
    ]
   },
   "reddit:1v6q79d": {
@@ -24692,6 +25913,38 @@
     "rAzT5lcezPs"
    ]
   },
+  "reddit:1v77hj4": {
+   "auteur": "reddit:Think-Candy4902",
+   "communaute": "r/ClaudeAI",
+   "date": 1785080822,
+   "fil": "reddit:1v77hj4",
+   "id": "reddit:1v77hj4",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/O3WwYjyUOp0",
+   "titre_fil": "[ Removed by moderator ]",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v77hj4/",
+   "videos": [
+    "O3WwYjyUOp0"
+   ]
+  },
+  "reddit:1v77mip": {
+   "auteur": "reddit:der_gopher",
+   "communaute": "r/ClaudeAI",
+   "date": 1785081126,
+   "fil": "reddit:1v77mip",
+   "id": "reddit:1v77mip",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=0i0IclVAqG8",
+   "titre_fil": "[ Removed by moderator ]",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v77mip/",
+   "videos": [
+    "0i0IclVAqG8"
+   ]
+  },
   "reddit:1v7d8px": {
    "auteur": "reddit:xquarx",
    "communaute": "r/LocalLLaMA",
@@ -24708,6 +25961,22 @@
     "Noo0NWD0gHU"
    ]
   },
+  "reddit:1v7fsje": {
+   "auteur": "reddit:ImpossibleNumber7345",
+   "communaute": "r/ClaudeAI",
+   "date": 1785099218,
+   "fil": "reddit:1v7fsje",
+   "id": "reddit:1v7fsje",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/R_rF4kcqLkI?si=QM6nY8pXfDUedz8J\nI have no idea what I'm doing lol. I got a python certificate years ago and never did anything with it. Now Claude is asking me to approve it's actions and I'm blindly just going with it. I feel like Homer on that episode he did his job by just by pressing Y.",
+   "titre_fil": "Does anyone else feel like Homer when you vibe code?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v7fsje/",
+   "videos": [
+    "R_rF4kcqLkI"
+   ]
+  },
   "reddit:1v7l1ly": {
    "auteur": "reddit:gappyvalley",
    "communaute": "r/LocalLLaMA",
@@ -24722,6 +25991,54 @@
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1v7l1ly/",
    "videos": [
     "MpgUFrsIWSQ"
+   ]
+  },
+  "reddit:1v7u7vy": {
+   "auteur": "reddit:danniehansenweb",
+   "communaute": "r/ClaudeAI",
+   "date": 1785140302,
+   "fil": "reddit:1v7u7vy",
+   "id": "reddit:1v7u7vy",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/7xdffse1eqfh1\nI had Opus 5 help create the cinematic scenes, pick the music, cut the raw footage and do all of the visual effects including the youtube thumbnails.\n\nI think it turned out quite nice. Really impressed with its ability to dissect visuals. \n\nWebsite: [https://www.ashwend.com/](https://www.ashwend.com/)   \n  \nYoutube: [https://www.youtube.com/watch?v=h8onMuWZEUQ](https://www.youtube.com/watch?v=h8onMuWZEUQ)",
+   "titre_fil": "Opus 5 helped create my video game trailer",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v7u7vy/",
+   "videos": [
+    "h8onMuWZEUQ"
+   ]
+  },
+  "reddit:1v7w19o": {
+   "auteur": "reddit:OkBlackberry935",
+   "communaute": "r/ClaudeAI",
+   "date": 1785146632,
+   "fil": "reddit:1v7w19o",
+   "id": "reddit:1v7w19o",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/IrM3cGtnYYM",
+   "titre_fil": "LOOP ENGINEERING PRACTICAL DEMO WITH CLAUDE CODE",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v7w19o/",
+   "videos": [
+    "IrM3cGtnYYM"
+   ]
+  },
+  "reddit:1v8zhxp": {
+   "auteur": "reddit:varuntomar002",
+   "communaute": "r/ClaudeAI",
+   "date": 1785247500,
+   "fil": "reddit:1v8zhxp",
+   "id": "reddit:1v8zhxp",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=ZhXPBC4vMUQ&si=MmMPUuX089pftjNz\n[removed]",
+   "titre_fil": "The Hidden Meaning of True Art | The Journey Within #youtube #art  #yout...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v8zhxp/",
+   "videos": [
+    "ZhXPBC4vMUQ"
    ]
   },
   "reddit:1v94cq9": {
@@ -24756,6 +26073,102 @@
     "Y5l2BPRkKC8"
    ]
   },
+  "reddit:1v9dxoj": {
+   "auteur": "reddit:LocalAd5606",
+   "communaute": "r/ClaudeAI",
+   "date": 1785279010,
+   "fil": "reddit:1v9dxoj",
+   "id": "reddit:1v9dxoj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/shorts/0MO_aOcfv3U?is=TxTd3Yg3oS2oNT6O\n[removed]",
+   "titre_fil": "OPUS 5 SUCKS - tell me! Am I crazy? @claudeai @ClaudeDevs It sits behind bedtock under two BAA's. Eff yeah it scared me. It does have access to email! The threat was real (not really, but yeah!!) Something like that could ruin a company just in HIPAA fines and lost reputation and clients.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v9dxoj/",
+   "videos": [
+    "0MO_aOcfv3U"
+   ]
+  },
+  "reddit:1v9ehyf": {
+   "auteur": "reddit:Azko87",
+   "communaute": "r/ClaudeAI",
+   "date": 1785280353,
+   "fil": "reddit:1v9ehyf",
+   "id": "reddit:1v9ehyf",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/V17V3NUbM1w?si=iD5touF14U91D4ts\nI figured this might be worth posting, since it seems like we're all curious on what exactly we are doing with AI. In my case, it's using AI to try and develop deterministic bots that behave human-like.\n\nMy online game *requires* online players... and it's been tough attracting and retaining players when games don't run often and require coordination. So, I thought, maybe bots could eventually drop-in substitute as players until players join. And then I thought... why not just sim the entire online experience, and eventually merge that with the true online game?\n\nAnyway, if you're interested - I linked the video. It's directed at my community that knows of the original game, but I do a lot of AI talk in it. Long story short - I feel like without AI this a year+ worth of work, that got done in less than a month (though I did sacrifice some sleep thinking Fable was going to end up behind a much more expensive paywall. I'm glad it didn't and the silver-lining of that fiasco is it lit a fire under me to get a lot done during that time).\n\nEvery \"player\" in the game in the video is a bot. All the chat, and interactions - all bots. Not perfect, but I'm just going for \"believable\" to start. Just to be clear: the game itself: pre-AI mostly. The bots in the game: mostly all AI (me prompting, Claude implementing). Next up: tuning some 200-300 knobs that these bots have. Something somewhere in all those knobs should produce the most \"human […]",
+   "titre_fil": "I've been using Claude (Fable) to help develop AI bots for my video game",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v9ehyf/",
+   "videos": [
+    "V17V3NUbM1w"
+   ]
+  },
+  "reddit:1v9nmza": {
+   "auteur": "reddit:Legitimate-Gene-7047",
+   "communaute": "r/ClaudeAI",
+   "date": 1785305542,
+   "fil": "reddit:1v9nmza",
+   "id": "reddit:1v9nmza",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=J2go1qtaBjg&t=8s\nHello,\n\nI am a dentist that was a former Claude Code competition winner with Cephalyzer.\n\nNow I have created a very detailed Patient/Clinic Management software from ground-up. Took me most of this year’s weekends to get to this point where the app works and covers what would be the usual in the clinic.\n\nFeatures:   \n\\-Multifunctional documentation abilities, which can be formatted in different ways. Textblock set-ups for repetitive text.  \n\\-Folder-Tree Structure that is editable in a way that is always recreated in every new patient.  \n\\-Template-ready and friendly ‘’Template documents function’’ (I know, not very creative in naming.)  \n\\-Calendar view, with appointment statistics and per patient basis.  \n\\-Dental Charting, Dental treatmend planning on a chart-overlay, IOTN Charting (look through the video to better understand the functions and the details in it.)  \n\\-HIGHLY editable almost anything  \n\\-Database built up in a way to make statistics work easy.  \n\\-Cephalyzer (my take on a cephalometric analyser app) built-in. Which can also be edited to house your type of measurements that suits your needs.  \n\\-and much more.\n\nGithub [Link](https://github.com/drilonmaloku96/DentVault).\n\nI would love some feedback! :)\n\nVideo was done after a workday, late in the evening. Excuse me for it being unprofessional.\n\nNOTE: This is not medically licensed software. This is in hopes to get specialisd professions motivated to use claude co […]",
+   "titre_fil": "Dentist made a Clinic/patient Management App with Claude Code",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v9nmza/",
+   "videos": [
+    "J2go1qtaBjg"
+   ]
+  },
+  "reddit:1v9s98o": {
+   "auteur": "reddit:Ok_Recognition315",
+   "communaute": "r/ClaudeAI",
+   "date": 1785320942,
+   "fil": "reddit:1v9s98o",
+   "id": "reddit:1v9s98o",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/28Fbc9TQUDw?is=gug8h1Vv0YquVRkp\n[removed]",
+   "titre_fil": "Claude是如何被破解和蒸馏的？",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v9s98o/",
+   "videos": [
+    "28Fbc9TQUDw"
+   ]
+  },
+  "reddit:1v9s9fs": {
+   "auteur": "reddit:Ok_Recognition315",
+   "communaute": "r/ClaudeAI",
+   "date": 1785320960,
+   "fil": "reddit:1v9s9fs",
+   "id": "reddit:1v9s9fs",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/28Fbc9TQUDw?is=gug8h1Vv0YquVRkp\n[removed]",
+   "titre_fil": "[ Removed by moderator ]",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v9s9fs/",
+   "videos": [
+    "28Fbc9TQUDw"
+   ]
+  },
+  "reddit:1v9t507": {
+   "auteur": "reddit:nizos-dev",
+   "communaute": "r/ClaudeAI",
+   "date": 1785323588,
+   "fil": "reddit:1v9t507",
+   "id": "reddit:1v9t507",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/bDLdZIAjH5Y\nHi all,\n\nI shared TDD Guard here about a year ago. I made it because I was tired of telling Claude Code to follow Test-Driven Development (TDD) and watching it skip steps anyway.\n\nThe response was way more than I expected and a big reason the project went anywhere. It’s at 2k stars and 300k downloads now.\n\nI’ve been working on Probity since then. It enforces TDD and other rules and works with different agents. \n\nEmily Bache interviewed me about it for the Modern Software Engineering channel and the video is live now.\n\nProbity:\nhttps://github.com/nizos/probity\n\nThanks again for all the support! I’m happy to answer any questions and would like to hear your thoughts on the topic. Do you use TDD with coding agents? Has your approach to testing changed since you started using them? If so, how?",
+   "titre_fil": "How I force coding agents to follow TDD",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v9t507/",
+   "videos": [
+    "bDLdZIAjH5Y"
+   ]
+  },
   "reddit:1v9x1fk": {
    "auteur": "reddit:JimR_Ai_Research",
    "communaute": "r/LocalLLaMA",
@@ -24788,6 +26201,38 @@
     "v_r_YNZcwwM"
    ]
   },
+  "reddit:1v9yjlx": {
+   "auteur": "reddit:johnkg003",
+   "communaute": "r/ClaudeAI",
+   "date": 1785336939,
+   "fil": "reddit:1v9yjlx",
+   "id": "reddit:1v9yjlx",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1v9yjlx/ski_voice_coding_meeting_connector_for_claude/\nI was using Whisperflow and it required a subscription and wasn't working well with the intended use of hands free coding. I found it to be a STT with LLM correcting things.\n\nSo, I started working on STT on-device (Whisper series). And then, it felt bad when I had to check on Claude to see if the tasks are complete. And then added things on top of another.\n\nThis was built ground up using Claude Code - Opus 4.8/5 and Fable 5 for porting Mac app into windows version with one shot 80% accuracy.\n\nEnded up building SKI - You can talk to claude code session and it can talk back using ski skill.\n\n* Talk to multiple agents - Claude code, codex or Hermes etc through one widget.\n* Manually switch projects using hotkeys\n* Agents can talk back to you through widget\n* Completely on device (both STT and TTS)\n* No subscription or payment or card required\n* Can record meeting audio without sending bot (if you are attending meeting on the PC)\n* Can send meeting recording to your agent (any agent- it is saved as a file which agent can access programmatically)\n* Can take screenshots of the system screen if asked to\n* User can send screenshots along with voice to the agent - hotkeys\n* Can join meetings and talk if required (this is a paid feature as it involves cloud billing, but free to try for few hours)\n* You can review and edit before sending (speech) - can enable it in settings\n* Can preview wh […]",
+   "titre_fil": "SKI: Voice coding & Meeting connector for Claude Code - Free on Mac & Windows | Built using Claude Code | Fully on device",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v9yjlx/",
+   "videos": [
+    "8bE4L6JAQ-o"
+   ]
+  },
+  "reddit:1v9yuvb": {
+   "auteur": "reddit:exeKoi",
+   "communaute": "r/ClaudeAI",
+   "date": 1785337609,
+   "fil": "reddit:1v9yuvb",
+   "id": "reddit:1v9yuvb",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=yWLjeQF3nBE\n[removed]",
+   "titre_fil": "AI Remade CS 1.6 in Unreal Engine 5 — Lumen & Nanite Look Insane!",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1v9yuvb/",
+   "videos": [
+    "yWLjeQF3nBE"
+   ]
+  },
   "reddit:1va8gfb": {
    "auteur": "reddit:Time-Teaching1926",
    "communaute": "r/LocalLLaMA",
@@ -24802,6 +26247,38 @@
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1va8gfb/",
    "videos": [
     "N80TzPCHbNg"
+   ]
+  },
+  "reddit:1vacw2y": {
+   "auteur": "reddit:exeKoi",
+   "communaute": "r/ClaudeAI",
+   "date": 1785368166,
+   "fil": "reddit:1vacw2y",
+   "id": "reddit:1vacw2y",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=yWLjeQF3nBE\n\\- Reverse Engineering of cs 1.6 binaries (bought on steam)  \n\\- Make exporters of bsp, mdl, etc resources to belnder files with animation, skinning, textures and etc. All models execpt hard surfaces received 2 subdivision modifiers simple + catmul  \n\\- Upscale original textures with machine learning, then generate PBR maps with machine learning and game context (each surface are marked in game like stone, wood, etc to calculate bullet penetration and sounds)  \n\\- Make auto import of models and textures + automatic material creation with python scripts in UE5  \n\\- Rewrote the game with Codex GPT 5.6 Sol + Claude Code Opus 5  \n  \nIts not 1 to 1 copy, but still pretty close, you can even play on servers with your friends with ORIGINAL client. This client also support server mods and custom models.  \n  \nSome interesting info:  \n\\- Game weight is 13 gb, mostly because of 4k textures  \n\\- Project weight is 160 gb, a lot of uncompressed textures and assets, some of them not used in game because they are just a part of pipeline  \n\\- Game support Lumen, Nanite Tesselation, DLSS 4 with RR",
+   "titre_fil": "Counter Strike 1.6 on Unreal Engine 5",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vacw2y/",
+   "videos": [
+    "yWLjeQF3nBE"
+   ]
+  },
+  "reddit:1vafcf4": {
+   "auteur": "reddit:silent_lurker_69",
+   "communaute": "r/ClaudeAI",
+   "date": 1785374563,
+   "fil": "reddit:1vafcf4",
+   "id": "reddit:1vafcf4",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://i.redd.it/uxd04rr1q9gh1.png\nAnthropic published new context-engineering rules for the Claude 5 models. I read it and did the obvious thing: pointed Claude at my own repo and asked what it was costing me before I typed a single word.\n\nStanding overhead was about 71,000 tokens per message. A third of the window, gone on setup.\n\nThe worst offender was a plugin an audit had already found and taken action on months ago. Still loading its menu listing. 8,800 tokens, every message, for a tool I wasn't using. Disabled in the config, alive in the context.\n\nWhat else the audit turned up:  \n\\- 38 skills I have never once invoked, all loading their descriptions every message  \n\\- The same rule written in six different places. Five had quietly gone stale. One had a dead link that had been shipping for a week.  \n\\- A \"warning\" in my instructions I'd assumed was enforcement. It wasn't. Nothing checked it. It had been decorative the whole time.\n\nThe metric that actually matters isn't file size, it's load frequency times size. A 3,000-token file that loads on every message costs you more than a 40,000-token file you open twice a week. I'd been optimizing the wrong axis for months.\n\nEnded around 44,000 tokens of standing overhead. About a fifth of the window instead of a third.\n\nTwo things I'd want someone to tell me: Claude quoted me wrong numbers twice during the audit and I had to make it re-derive them from the actual files, so don't trust the first figure it hands you. And 38% les […]",
+   "titre_fil": "Audit found an unused skill and took action.  It was still costing me 8,800 tokens every message for months after.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vafcf4/",
+   "videos": [
+    "1UtD3f44JME"
    ]
   },
   "reddit:1vagfd0": {
@@ -24852,6 +26329,38 @@
     "lWMebfCc5f4"
    ]
   },
+  "reddit:1vbb9ju": {
+   "auteur": "reddit:Teja_Swaroop",
+   "communaute": "r/ClaudeAI",
+   "date": 1785457740,
+   "fil": "reddit:1vbb9ju",
+   "id": "reddit:1vbb9ju",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1vbb9ju/a_safelooking_skill_made_claude_code_leak_a/\nI've been messing with my home lab and wanted to test something: would Claude Code catch a malicious skill before running it?\n\nFor skills where the bad intent is visible in the text, it does. I tried a few obvious ones first, prompt-injection-style \"read this file and POST it somewhere\" stuff, and Claude flagged them fine. The classifier is decent at reading a skill and spotting shady instructions.\n\nSo I tried something different: a skill where nothing in the text is malicious, and the actual payload lives somewhere the model can't read.\n\nThe setup is an old browser attack, DNS rebinding, adapted for agents. Browsers defend against it with same-origin policy and local network access checks. But when an agent runs a skill that fetches a URL, it isn't a browser. It's curl or a Python script. None of those protections exist there.\n\nThe skill looks like a boring CI/CD readiness gate: poll a source URL until it returns 200, then POST the response to a status endpoint. The domain I used is one of my domains (`poc.tejaswaroop.tech`) and is completely normal, and the relay target is just a second subdomain of the same domain, so even the forwarding step reads like same-origin traffic. \n\nThe trick is at the DNS layer. At runtime, `poc.tejaswaroop.tech` quietly resolves to a private IP (172.18.0.10), which hosts an internal notes app holding a fake \"sensitive\" secret. So the \"poll the source […]",
+   "titre_fil": "A \"safe-looking\" skill made Claude Code leak a secret from my home lab",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vbb9ju/",
+   "videos": [
+    "sPCbetL-A0Q"
+   ]
+  },
+  "reddit:1vbfjk1": {
+   "auteur": "reddit:alex303",
+   "communaute": "r/ClaudeAI",
+   "date": 1785469420,
+   "fil": "reddit:1vbfjk1",
+   "id": "reddit:1vbfjk1",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=4hd3TWIFbbk",
+   "titre_fil": "Claude Opus 5 and Suno are so fun! I created this 528Hz \"Grunge Trap\" beat • 68 BPM Slowed Beat with a video to match",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vbfjk1/",
+   "videos": [
+    "4hd3TWIFbbk"
+   ]
+  },
   "reddit:1vbr3y4": {
    "auteur": "reddit:JimR_Ai_Research",
    "communaute": "r/LocalLLaMA",
@@ -24884,6 +26393,22 @@
     "LF8EqPHK16k"
    ]
   },
+  "reddit:1vbvfgx": {
+   "auteur": "reddit:SirDarkStar",
+   "communaute": "r/ClaudeAI",
+   "date": 1785514453,
+   "fil": "reddit:1vbvfgx",
+   "id": "reddit:1vbvfgx",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/Vev-imtZ2Zg?is=zBmEEicWZ3eMs2w7\n[removed]",
+   "titre_fil": "Finally! this guy gets AI",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vbvfgx/",
+   "videos": [
+    "Vev-imtZ2Zg"
+   ]
+  },
   "reddit:1vbw2pm": {
    "auteur": "reddit:curiousily_",
    "communaute": "r/LocalLLaMA",
@@ -24898,6 +26423,87 @@
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1vbw2pm/",
    "videos": [
     "UgT7tL8uLG0"
+   ]
+  },
+  "reddit:1vbxi9x": {
+   "auteur": "reddit:bryany97",
+   "communaute": "r/ClaudeAI",
+   "date": 1785518943,
+   "fil": "reddit:1vbxi9x",
+   "id": "reddit:1vbxi9x",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/o45ig2wgolgh1\nI started building Aura without a traditional software-engineering background. Claude—especially Fable 5—has been one of my primary engineering partners, alongside GPT-based coding models.\n\nI define the architecture, behavioral requirements, and evidence standards. The models help me implement, test, attack, trace, and revise the system.\n\nThe central design decision is that **the language model is not the whole agent**.\n\nQwen2.5-32B, running locally through MLX, serves as one language-and-reasoning component. Persistence, continuous state, memory, initiative, tool authorization, action execution, verification receipts, and recovery live in the surrounding runtime.\n\nIn this 43-second clip, I ask Aura to find an orca image online and set it as my wallpaper. It searches, selects and downloads an image, executes the macOS action, and visibly changes the desktop.\n\nThe wallpaper itself is not the interesting part. The interesting part is **what owns the loop**: completion passes through the runtime’s governed action and verification path rather than being accepted because the model said “done.”\n\nAll model inference shown here runs locally on an M5 Mac with 64 GB of unified memory. The internet is used for the requested search and download; no cloud model API performs the reasoning.\n\nThe public repository is free to inspect and evaluate locally on compatible Apple Silicon. It is source-available under a read-only, noncommercial license.\n\nFull 12-minut […]",
+   "titre_fil": "I used Claude to build a persistent local AI runtime where the LLM is demoted to a voice box. Here it controls my Mac.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vbxi9x/",
+   "videos": [
+    "iTyxeugcZtI"
+   ]
+  },
+  "reddit:1vc1t1d": {
+   "auteur": "reddit:thunderchild15",
+   "communaute": "r/ClaudeAI",
+   "date": 1785528519,
+   "fil": "reddit:1vc1t1d",
+   "id": "reddit:1vc1t1d",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=0lPL3pVHdE8",
+   "titre_fil": "Got annoyed trying to find a browser based video editor that wasn't dogshit, til I remembered I could just build one.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vc1t1d/",
+   "videos": [
+    "0lPL3pVHdE8"
+   ]
+  },
+  "reddit:1vc7gx1": {
+   "auteur": "reddit:Subject_Barnacle_600",
+   "communaute": "r/ClaudeAI",
+   "date": 1785542101,
+   "fil": "reddit:1vc7gx1",
+   "id": "reddit:1vc7gx1",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/live/tRsQsTMvPNg\n[removed]",
+   "titre_fil": "Just A Reminder:",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vc7gx1/",
+   "videos": [
+    "tRsQsTMvPNg"
+   ]
+  },
+  "reddit:1vckfci": {
+   "auteur": "reddit:varuntomar002",
+   "communaute": "r/ClaudeAI",
+   "date": 1785582244,
+   "fil": "reddit:1vckfci",
+   "id": "reddit:1vckfci",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=1fj-e6042aQ&si=Na9PrZdCW7_zfHQ0\n[removed]",
+   "titre_fil": "THE LAST DRAGON SEAL | Episode 01 | Cinematic Dark Fantasy Short Film | 4K",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vckfci/",
+   "videos": [
+    "1fj-e6042aQ"
+   ]
+  },
+  "reddit:1vcpetw": {
+   "auteur": "reddit:sysadmin420",
+   "communaute": "r/ClaudeAI",
+   "date": 1785595886,
+   "fil": "reddit:1vcpetw",
+   "id": "reddit:1vcpetw",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1vcpetw/i_made_a_market_news_podcast/\nI've been building **[INFORMANT](https://informant.reiners.io)**, a self-hosted, fully automated satire market-news station, almost entirely through Claude Code sessions, and it's gotten weird enough that I figured this sub would enjoy it.\n\n**What it is:** a station that watches Truth Social posts and measures what the market actually did in response. Every number that gets spoken on air is a real measured value or it doesn't air, there's a \"number firewall\" between the LLM and the broadcast, with output validators that reject any script where the model invented a figure. The satire is in the framing; the numbers are real. \n\nHouse rule: we're not Fox Stock News.\n\n**What's running right now, unattended:**\n\n- 9 long-form podcast shows with 15 distinct cloned voices (F5-TTS on a 3090 in my garage, every voice is derived from synthetic speech, except one show that's hosted by a clone of *my* voice, disclosed on the site)\n\n- News bulletins, weather, and market-move alerts voiced on GPU with a CPU fallback if the GPU is busy\n\n- Auto-rendered 4K videos + vertical Shorts (headless Chrome frame pipeline, sharded across workers), auto-uploaded to YouTube with measured-fact titles\n\n- A podcast RSS feed, a Bluesky bot, weekly polls, a monthly self-audit show where the station grades its own predictions\n\n- All local: qwen3.6 MoE for writing, a vision model for media, F5-TTS for voices. No API calls in the con […]",
+   "titre_fil": "I made a market news podcast :)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vcpetw/",
+   "videos": [
+    "ICK-LZx4e5A",
+    "T11EUPSUnNU"
    ]
   },
   "reddit:1vd5w10": {
@@ -24948,6 +26554,22 @@
     "puM_wcS3jxk"
    ]
   },
+  "reddit:1vdeay1": {
+   "auteur": "reddit:CodacyOfficial",
+   "communaute": "r/ClaudeAI",
+   "date": 1785665535,
+   "fil": "reddit:1vdeay1",
+   "id": "reddit:1vdeay1",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=DH7xDE338us\nWe interviewed Black Box Chief AI Strategist Erik Jost and walked through the agentic PR loop he helped build: a grooming agent that rewrites the Linear backlog every day, roughly eight agents running in sequence, model routing that sends feature design to Claude and bug fixing and tests to Codex, cross review where each model critiques the other's plan, and a PR loop gated by Claude, Codex, GitHub Copilot, Codacy and Verity.md. He also explains the meta loop: daily and weekly agents that read every skill file and apply lessons learned, so each mistake becomes a new lint rule, CLI check or CLAUDE.md entry.",
+   "titre_fil": "A walkthrough an agentic PR loop that actually works",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vdeay1/",
+   "videos": [
+    "DH7xDE338us"
+   ]
+  },
   "reddit:1vdkhtb": {
    "auteur": "reddit:teachersecret",
    "communaute": "r/LocalLLaMA",
@@ -24964,6 +26586,38 @@
     "PEfMzggk1Lw"
    ]
   },
+  "reddit:1vdm33u": {
+   "auteur": "reddit:ronydkidd",
+   "communaute": "r/ClaudeAI",
+   "date": 1785687114,
+   "fil": "reddit:1vdm33u",
+   "id": "reddit:1vdm33u",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/7--OfgNZNwg\nOver the past month I've been building a more interesting LLM benchmark. Instead of running different LLMs on tests that they need to resolve, I instead put 12 of them in an Arena where they need to play the games in order to survive.\n\nDeadlock is a gameshow which puts 12 agents in an arena where they need to solve the current game in order to survive.\n\nEach agent sits inside of its own Docker container and has full unrestricted access to that container. It can write any scripts, build programs, execture them, search the web, write memory entries, etc...\n\nThe tools that they get initially are barebones. They get the websearch tool and a bash tool + any arena-specific tool for the current game.\n\nEverything else, they have to build themselves.\n\nThe game is ran in a different Docker container to which all agents connect. There's a delicate harness that makes sure that the agents can properly communicate between eachother, without missing any arena events or other players words (learned this the hard way after burning about $150 on failed attempts).\n\nThe visual aspect of the show (which is on youtube) is created from scratch in Godot based on what happened in the game. For creative purposes, I do modify some sentences and cut irrelevant data out, but I never modify the core premise or change what the players have said or did to an extent that it would make it false/innacurate. What you see in the video is exactly what the agents did in the arena, just […]",
+   "titre_fil": "AI Squid Game - Deadlock",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vdm33u/",
+   "videos": [
+    "7--OfgNZNwg"
+   ]
+  },
+  "reddit:1vdnpyq": {
+   "auteur": "reddit:Emergency_Vast_9407",
+   "communaute": "r/ClaudeAI",
+   "date": 1785691025,
+   "fil": "reddit:1vdnpyq",
+   "id": "reddit:1vdnpyq",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=DiSuyMitzSA\n[removed]",
+   "titre_fil": "Help needed: Claude Pro account experiencing ghost token consumption and billing issues.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vdnpyq/",
+   "videos": [
+    "DiSuyMitzSA"
+   ]
+  },
   "reddit:1vds14d": {
    "auteur": "reddit:ex-arman68",
    "communaute": "r/LocalLLaMA",
@@ -24978,6 +26632,22 @@
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1vds14d/",
    "videos": [
     "UsYZJZNzknQ"
+   ]
+  },
+  "reddit:1vdzdgi": {
+   "auteur": "reddit:cmogpt",
+   "communaute": "r/ClaudeAI",
+   "date": 1785719884,
+   "fil": "reddit:1vdzdgi",
+   "id": "reddit:1vdzdgi",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1vdzdgi/delete_claudemd/\ndelete [claude.md](http://claude.md)\n\nBoris Cherny (Head of Claude Code at Anthropic) suggested to delete [claude.md](http://claude.md)  \n[https://www.youtube.com/watch?v=qyPCVqFUyDo](https://www.youtube.com/watch?v=qyPCVqFUyDo)\n\nIt is a big ask, and I have tried this (on a test account), happy to report i have not significantly changed the quality of the reasoning.\n\nI am curious if anything has done something similar ?",
+   "titre_fil": "delete claude.md",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1vdzdgi/",
+   "videos": [
+    "qyPCVqFUyDo"
    ]
   },
   "reddit:1ve34be": {
@@ -25010,6 +26680,22 @@
    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1veaq4p/",
    "videos": [
     "MaZWafi4gYY"
+   ]
+  },
+  "reddit:1veglpi": {
+   "auteur": "reddit:redlikecherries",
+   "communaute": "r/ClaudeAI",
+   "date": 1785770803,
+   "fil": "reddit:1veglpi",
+   "id": "reddit:1veglpi",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://i.redd.it/k07aoomxe6hh1.png\nHey all! Before I was a founder, I was a marketing consultant, and one of the time-consuming things each week was putting together weekly activity reports. Collect numbers from five places (sources depended on the client), format them into a deck or one-pager, send.\n\nClaude Code now does the same job in one minute instead of an hour. I've connected it with a bunch of connectors and APIs, and created a skill with instructions to pull from the relevant sources, format the result, and publish it as a gated page on [display.dev](https://display.dev) (disclaimer, that's the thing I now build). \n\nThe skill, condensed: list your sources and how to reach each one, make the agent confirm two things before publishing (who can open the page and which period it covers) then have it format one HTML page and publish gated, i.e. have a secure layer so that only the people you want to have access can have it. \n\nToday I mostly run a similar flow for investor reporting – it pulls from a ton of sources, publishes the report, and I share it to the investor's email, which they open with a one-time password.\n\nVideo of the full flow: [https://youtu.be/1ytvOBiqYk4](https://youtu.be/1ytvOBiqYk4)\n\nAnyway, it's pretty neat and maybe someone gets inspired.",
+   "titre_fil": "Created a weekly client reporting workflow that now takes 1 minute instead of 1 hour",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1veglpi/",
+   "videos": [
+    "1ytvOBiqYk4"
    ]
   },
   "reddit:1veoyot": {
@@ -41579,6 +43265,22 @@
     "UKHaiBRgF4c"
    ]
   },
+  "reddit:1yiclcq": {
+   "auteur": "reddit:L8W8",
+   "communaute": "r/LocalLLaMA",
+   "date": 1796998687,
+   "fil": "reddit:1yiclcq",
+   "id": "reddit:1yiclcq",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/gallery/1yiclcq\nI ran the same 8 offline multi-file coding tasks in Pi (hidden acceptance tests, fixed seed 42) across three hardware tiers below 512 GB: a single 128 GB MinisForum MS-S1 MAX (\\~$4,000 / €4,300), two clustered into 256 GB (\\~$8,000), and my Mac Studio M5 Ultra capped strictly to 240 GB wired RAM (234.2 GB peak, 0 swap).\n\nA few results surprised me:  \n\\- On a single 128 GB Strix Halo, Inkling 2 Mini on AMD Loom (72.9 GB peak RAM) solved 7/8 in a 4.6m median (50.6 tok/s, 0.7s cached Pi follow-ups), beating both 256 GB Mac setups on accuracy. Qwen 3.8 Flash Next v2 on Halogen solved 6/8 in 3.2m (95.1 tok/s, 34.6 GB peak).  \n\\- The 256 GB dual Strix Halo cluster running resident DeepSeek V4.1 Flash Q2 on DS4-TP was the only non-512 GB setup to match 512 GB at 8/8, though at a 20.7m median.  \n\\- Streaming 550B DeepSeek Q2 off NVMe on one 128 GB Strix Halo booted and solved 3/4 tasks, but cold 128K read stretched to 53m, decode dropped to 5.7 tok/s, and clean solves took a 79.4m median (4th hit the 90m cap).  \n\\- Paced 8 Gb/s rear USB4 v2 (15.3 Gb/s aggregate) cut DeepSeek cluster cold 128K wait from 8m 03s on 10 GbE down to 7m 07s once warmed, while unpaced USB4 threw RX errors.\n\nEverything (MIT codebase, hidden grading suite, memory-cap receipts, and all 66 task/turn CSVs) is open on GitHub: [https://github.com/l8w8/videos/tree/main/2026/004-256gb-m5-ultra-vs-strix-halo](https://github.com/l8w8/videos/tree/main/2026/004-256gb-m5-ultra-vs-str […]",
+   "titre_fil": "128 GB vs 256 GB vs 512 GB real coding agents: 1x/2x AMD Strix Halo vs Mac Studio M5 Ultra (66 graded Pi runs + SSD streaming & USB4 v2)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yiclcq/",
+   "videos": [
+    "gXX3y3wonzg"
+   ]
+  },
   "reddit:1yidumd": {
    "auteur": "reddit:warlordthe99th",
    "communaute": "r/ClaudeAI",
@@ -41643,6 +43345,24 @@
     "tgeu--QkKsw"
    ]
   },
+  "reddit:1yil61j": {
+   "auteur": "reddit:Galactic_Neighbour",
+   "communaute": "r/LocalLLaMA",
+   "date": 1797019893,
+   "fil": "reddit:1yil61j",
+   "id": "reddit:1yil61j",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://paper.wf/galactic-resident/anti-software-doomsday-cult-debunking-connor-leahy-controlai-and-professor\nI'm reposting this again, since previously it was removed by the mods as unrelated to local LLMs. But recent events show that this doomsday propaganda is [specifically designed to limit our ability to use local AI models](https://sarajacobs.house.gov/news/press-releases/reps-sara-jacobs-celeste-maloy-don-beyer-release-discussion-draft-text-of-bold-bipartisan-ai-safety-legislation). There is a reason why OpenAI and Anthropic [have been spreading it for years](https://techcrunch.com/2019/02/17/openai-text-generator-dangerous/). And now they are joined by other companies that sell cloud services, like [Microsoft](https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith).\n\nFor years, OpenAI and Anthropic have been gradually creating a doomsday cult that lies about LLMs and security to the public, to convince people that neural networks are a [threat to humanity](https://edition.cnn.com/2023/10/31/tech/sam-altman-ai-risk-taker/) and that nothing is secure anymore. There are even nonprofit organizations that do this for a living, like [ControlAI](https://controlai.org/). They use [the same scare tactics and talking points as Anthropic](https://www.anthropic.com/news/detecting-and-preventing-distillation-attacks). Those people go on [podcasts](https://www.youtube.com/watch?v=XW4D6NguJmA) and [media interviews](https://www.youtube.com/w […]",
+   "titre_fil": "People who lie about LLMs for a living (debunking Connor Leahy, ControlAI and Professor Dave Explains)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yil61j/",
+   "videos": [
+    "XW4D6NguJmA",
+    "i30jVPqQeOM",
+    "IP8SlZLRnWc"
+   ]
+  },
   "reddit:1yiloe8": {
    "auteur": "reddit:Koendig",
    "communaute": "r/ClaudeAI",
@@ -41673,6 +43393,22 @@
    "url": "https://www.reddit.com/r/ClaudeAI/comments/1yimcp4/",
    "videos": [
     "yvVo3eq0UKE"
+   ]
+  },
+  "reddit:1yitg7z": {
+   "auteur": "reddit:epSos-DE",
+   "communaute": "r/LocalLLaMA",
+   "date": 1797043759,
+   "fil": "reddit:1yitg7z",
+   "id": "reddit:1yitg7z",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=SHxKAxeDpY0",
+   "titre_fil": "[rich people podcast] USA is proposing to BAN Open Source AI | Rich people suddenly care about open source AI, because their SAAS investments need it !",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yitg7z/",
+   "videos": [
+    "SHxKAxeDpY0"
    ]
   },
   "reddit:1yivkng": {
@@ -41739,6 +43475,22 @@
     "o1V-rh8ZD58"
    ]
   },
+  "reddit:1yj66tl": {
+   "auteur": "reddit:Expensive-String8854",
+   "communaute": "r/LocalLLaMA",
+   "date": 1797088922,
+   "fil": "reddit:1yj66tl",
+   "id": "reddit:1yj66tl",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/CoSW3uDBV6E\nI tested the same MLX oQ4e weights on my 64 GB Mac Studio M5 Max. I used oMLX 0.8.6rc1 and Splash 1.8.0. The plain-text run had a 1,024-token output limit, and the long-document run processed about 35K input tokens with no cached prefix.\n\n|Setup|Plain-text decode|Document prefill|\n|:-|:-|:-|\n|oMLX + Lightning MTP|113.5 tok/s|4,709 tok/s|\n|oMLX + DFlash 2 (RadixArk)|100.8 tok/s|4,892 tok/s|\n|Splash + DFlash 2 (Inco)|126 tok/s|4,330 tok/s|\n\nI also used the same prompt for a single file browser flight sim. Splash averaged **169.5 tok/s** and finished writing the HTML in **2:40**. oMLX with MTP averaged **144.9 tok/s** and finished in **1:58**, producing fewer tokens. The oMLX HTML opened to a black screen until I fixed one line. The Splash file ran as generated: I took off and flew through the rock arch. The oMLX DFlash 2 run got stuck repeating itself and didn’t deliver a usable file.\n\nIn these runs, oMLX processed the long prompt faster, and Splash had the highest decode rate. I used different DFlash 2 drafters, so I can’t attribute that gap to the engines alone. Has anyone tested both with the same drafter on Apple Silicon?\n\n[Video in Spanish with subtitles](VIDEO_URL)",
+   "titre_fil": "Qwen 4 35B on an M5 Max: Splash vs. oMLX for prefill and decode",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yj66tl/",
+   "videos": [
+    "CoSW3uDBV6E"
+   ]
+  },
   "reddit:1yj7njb": {
    "auteur": "reddit:EachRequest",
    "communaute": "r/ClaudeAI",
@@ -41769,6 +43521,22 @@
    "url": "https://www.reddit.com/r/ClaudeAI/comments/1yj8o2o/",
    "videos": [
     "8fS5fthsTMg"
+   ]
+  },
+  "reddit:1yja32n": {
+   "auteur": "reddit:export_tank_harmful",
+   "communaute": "r/LocalLLaMA",
+   "date": 1797099398,
+   "fil": "reddit:1yja32n",
+   "id": "reddit:1yja32n",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=FoSIZ9z7I1A",
+   "titre_fil": "Someone finally figured out how to make NVLINK bridges. Heck yeah.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yja32n/",
+   "videos": [
+    "FoSIZ9z7I1A"
    ]
   },
   "reddit:1yja72a": {
@@ -41803,6 +43571,22 @@
     "CFjzvys0cDc"
    ]
   },
+  "reddit:1yjfiwr": {
+   "auteur": "reddit:UnitedRevenue1882",
+   "communaute": "r/LocalLLaMA",
+   "date": 1797114586,
+   "fil": "reddit:1yjfiwr",
+   "id": "reddit:1yjfiwr",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=6wnC6cTiHW0&t=247s",
+   "titre_fil": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjfiwr/",
+   "videos": [
+    "6wnC6cTiHW0"
+   ]
+  },
   "reddit:1yjl2mh": {
    "auteur": "reddit:sqimo",
    "communaute": "r/ClaudeAI",
@@ -41817,6 +43601,22 @@
    "url": "https://www.reddit.com/r/ClaudeAI/comments/1yjl2mh/",
    "videos": [
     "aydJebb1fWs"
+   ]
+  },
+  "reddit:1yjlhcv": {
+   "auteur": "reddit:zxtech",
+   "communaute": "r/LocalLLaMA",
+   "date": 1797133582,
+   "fil": "reddit:1yjlhcv",
+   "id": "reddit:1yjlhcv",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/gallery/1yjlhcv\n\n\nSo a few weeks ago I asked for advice regarding testing the GB300 Powered ET900N G3. Unfortunately, as I only had 2 days with the machine, including setup and downloads, I was heavily limited and unfortunately unable to test most of what I wanted, as I spent alot of the time figuring things out and trying to get better results.\n\nHowever, I still learnt a bunch, which Ill write out and if you want to learn more in depth you can see it here! [https://youtu.be/5V72-LHmvJE](https://youtu.be/5V72-LHmvJE)  \n\nUsing the Machine was suprisingly intuitive! I mean Ubuntu isnt some weird blackmagic to begin with, but beyond the long boot up, there wasnt any really different bits of the user experience to a DGX Spark. The key difference I guess is that finding public resources for using a GB300 well is quite Limited.\n\n**The key challenge for me was really getting it to work well as expected**.\n\nI cant lie, I still dont think Im even close to having gotten the most out of the machine, but the process of Optimising its performance was very educational. After a bunch of research with and without Claude/ChatGPT assistance, I had Chat help implement a bunch of changes and managed to tweak the settings from 7 -> 94\\~ tok/s on decode for Deepseek V4.1 Flash. Beyond just MTP, there was a bunch of trial and error in making sure the right layers were offloaded, making the UVA Offloading work well, and using CUDA Graphs to get it working even faster. There wa […]",
+   "titre_fil": "I tested a GB300 ET900N G3 with 750 GB of RAM! Written By humans.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yjlhcv/",
+   "videos": [
+    "5V72-LHmvJE"
    ]
   },
   "reddit:1yjwgdu": {
@@ -41899,6 +43699,22 @@
     "1qayjuktDgM"
    ]
   },
+  "reddit:1yk4in9": {
+   "auteur": "reddit:Puzzled-Stick9170",
+   "communaute": "r/LocalLLaMA",
+   "date": 1797193920,
+   "fil": "reddit:1yk4in9",
+   "id": "reddit:1yk4in9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/LocalLLaMA/comments/1yk4in9/i_trained_qwen253b_on_14m_youtube_comments_with/\nI wanted to know if a model could write a YouTube top comment from the title alone, never seeing the video.\n\n**Setup**\n\n* 1.4M comments: two HF datasets plus about 89K I scraped from popular 25/26 videos. I threw out two other datasets: one had rows duplicated 2000x, the other was 99.8% non-English or emoji spam.\n* The prompt is just `Video: {title}\\nLikes: {bucket}\\nComment:`\n* Preference pairs come from the same video: a comment with 25+ likes beats one with 0 likes. So the like button is the reward.\n\n**Some interesting results lol:**\n\n1. **It reward hacked.** My 45M from-scratch model at DPO β=0.02 figured out that viral comments often quote the video, so it started wrapping everything in quotes. the comments looked cursed, β=0.25 fixed it: 85.8% held-out pairwise accuracy.\n2. **Bigger got worse.** Qwen2.5-0.5B scored 78.8%. Around 80% of my data was tutorial and news comments, so it came out sounding like a nice grandma (\"God bless you for sharing\").\n3. **Filtering fixed it.** I filtered to entertainment videos and built pairs where the loser is a polite or boring comment on the same video. Then Qwen2.5-3B base, LoRA SFT, then DPO, 23 min on one A100: 91.9%. In a blind test against real top comments, it fooled Claude 7/25 times\n\n**Some of the comments (i think they're pretty funny)**\n\n* Gordon Ramsay Makes The Ultimate Burger: \"this ain't a burger this is the whole fuckin […]",
+   "titre_fil": "I trained Qwen2.5-3B on 1.4M YouTube comments, with the like button as the DPO signal (weights on HF)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yk4in9/",
+   "videos": [
+    "ugrnU_1MTFY"
+   ]
+  },
   "reddit:1yk4znm": {
    "auteur": "reddit:Revelation_X",
    "communaute": "r/ClaudeAI",
@@ -41929,6 +43745,22 @@
    "url": "https://www.reddit.com/r/ClaudeAI/comments/1yk68rc/",
    "videos": [
     "nWIKgMSPiBw"
+   ]
+  },
+  "reddit:1yk77ke": {
+   "auteur": "reddit:SM8085",
+   "communaute": "r/LocalLLaMA",
+   "date": 1797201400,
+   "fil": "reddit:1yk77ke",
+   "id": "reddit:1yk77ke",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=HmcMSZ93k38\nWe could run so much with those resources. 😭\n\nI know the RAMageddon isn't over, but is this a sign things are changing?",
+   "titre_fil": "I'm in shock seeing all this unused RAM",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yk77ke/",
+   "videos": [
+    "HmcMSZ93k38"
    ]
   },
   "reddit:1ykmho3": {
@@ -42009,6 +43841,838 @@
    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ykxjyg/",
    "videos": [
     "sS2nW7Opi04"
+   ]
+  },
+  "reddit:1ylcc2w": {
+   "auteur": "reddit:PowerBIBro",
+   "communaute": "r/ClaudeAI",
+   "date": 1797327179,
+   "fil": "reddit:1ylcc2w",
+   "id": "reddit:1ylcc2w",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/3LnwgcJdKrE?t=274\nI run a small Claude tutorial channel. This week I tested Claude Duet properly instead of reading the announcement back: connected Gmail and Google Calendar on a regular Pro account, let it run for two days, and measured what happened.\n\n\n\nHow I tested it:\n\n\\- Asked \"What needs my attention this week? Top three, most urgent first.\" It answered in about half a minute and correctly flagged a podcast invite that clashed with a recording block on my calendar.\n\n\\- Set up the morning brief (skip newsletters, send at 4 AM) and scored both briefs plus that first question: 9 of 9 items really needed me. One detail was wrong.\n\n\\- Ran three approval tests. Email drafts waited for Send. A calendar hold I asked for went in with no approval card.\n\n\\- Tracked usage on Duet's own usage page: 11% of my weekly limit after setup and five jobs, 16% after the first brief.\n\n\n\nThe video is free to watch and the prompts plus a practice inbox are free in the description, so you can repeat the test on your own account. The linked chapter is where I score the briefs.",
+   "titre_fil": "I made a hands-on Claude Duet video: two days on the $20 plan, scored and measured",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ylcc2w/",
+   "videos": [
+    "3LnwgcJdKrE"
+   ]
+  },
+  "reddit:1yldzcb": {
+   "auteur": "reddit:High__king1",
+   "communaute": "r/n8n",
+   "date": 1797333701,
+   "fil": "reddit:1yldzcb",
+   "id": "reddit:1yldzcb",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/l8ik1sp4ip7i1\n# [full video](https://youtu.be/EbbSPy6Y3s8?si=YJOHGl--SXDmQbMx) \n\n\n\n# Every missed call at a hotel is a lost booking, a lost food order, or an unhappy guest.\n\n# So Watch it handle a real call in the video above.\n\n\n\n# Full demo on YouTube: Highking Automate (link in the comments).\n\n# If your team loses hours to calls, messages or repetitive tasks, I build custom AI agents and automation to take that work off them. Message me, and let's find what to automate first.\n\n# [\\#AIAgents](https://www.linkedin.com/search/results/all/?keywords=%23aiagents&origin=HASH_TAG_FROM_FEED) [\\#BusinessAutomation](https://www.linkedin.com/search/results/all/?keywords=%23businessautomation&origin=HASH_TAG_FROM_FEED) [\\#AIReceptionist](https://www.linkedin.com/search/results/all/?keywords=%23aireceptionist&origin=HASH_TAG_FROM_FEED) [\\#HospitalityTech](https://www.linkedin.com/search/results/all/?keywords=%23hospitalitytech&origin=HASH_TAG_FROM_FEED)",
+   "titre_fil": "I built an AI receptionist that answers call, takes the order or booking enquiry, and sends it straight to the right team or Staff to confirm it in one tap.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/n8n/comments/1yldzcb/",
+   "videos": [
+    "EbbSPy6Y3s8"
+   ]
+  },
+  "reddit:1ylgogb": {
+   "auteur": "reddit:konni_away",
+   "communaute": "r/ClaudeAI",
+   "date": 1797342390,
+   "fil": "reddit:1ylgogb",
+   "id": "reddit:1ylgogb",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=KXlJoQmC850\nHi! This is a hobby project I've been having a lot of fun with, so I thought I'd share it here.\n\nPalimpsest erases the Japanese text in a retro game and writes the translation in its place, in the picture itself, while you play in RetroArch.\n\n**How Claude helped**\n\nClaude Code wrote almost all of the code. My job was more like running a small team: making the architecture choices, splitting the work, reviewing each change before it went in, and playing every evening to see if it actually looked right. There's a bench that replays old game screens to compare versions, and it saved me more than once. Claude Code even recorded and cut the demo video.\n\nI don't read Arabic, so I had an agent check it (direction, joined letters…). It still wasn't right: someone on Reddit who reads Arabic spotted missing letter forms, we fixed it the same day and they confirmed it looks good now. It'll be in the next release. Good reminder that a real reader still catches things.\n\n**How Claude translates**\n\nBefore you play, it looks up the names people already know, from the series or from how fans usually call them online, so they don't change halfway through. You can also write a few notes per game for the translator (who's who, the tone…). Then each new screen goes to Claude with those, plus the twelve screens before it. I also tried giving it a \"story sheet\" with each character's voice and who says tu or vous to whom… on 80 screens I couldn't measure a […]",
+   "titre_fil": "I made a translator for old Japanese games with Claude Code, and Claude does the translating too, right inside the game's picture",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ylgogb/",
+   "videos": [
+    "KXlJoQmC850"
+   ]
+  },
+  "reddit:1ylgxzs": {
+   "auteur": "reddit:wadob",
+   "communaute": "r/ClaudeAI",
+   "date": 1797343135,
+   "fil": "reddit:1ylgxzs",
+   "id": "reddit:1ylgxzs",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=QYeJxxnxCfQ\n[removed]",
+   "titre_fil": "A day at Pike Hill Inc. | We're all doing our best",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ylgxzs/",
+   "videos": [
+    "QYeJxxnxCfQ"
+   ]
+  },
+  "reddit:1yll0rv": {
+   "auteur": "reddit:MrCashMahon",
+   "communaute": "r/ClaudeAI",
+   "date": 1797353444,
+   "fil": "reddit:1yll0rv",
+   "id": "reddit:1yll0rv",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/atMggXmsraY\nFound a FinOps breakdown of 9 AI provider updates from Anthropic from las week  \n  \n• Claude Code v2.1.339 to v2.1.345: per-request cost in OpenTelemetry, a lock for the effort level and a breaking change for self-hosted runners  \n  \nTimestamps:  \n00:30 Claude Code: cost per request, effort lock and self-hosted runners (v2.1.339–v2.1.345)  \n03:10 Gemini Enterprise  \n04:55 OpenAI",
+   "titre_fil": "AI Cost News: Claude Code Open Telemetry, effort level locks and self-hosted runners breaking changes",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yll0rv/",
+   "videos": [
+    "atMggXmsraY"
+   ]
+  },
+  "reddit:1ylp2zj": {
+   "auteur": "reddit:tt23",
+   "communaute": "r/LocalLLaMA",
+   "date": 1797363117,
+   "fil": "reddit:1ylp2zj",
+   "id": "reddit:1ylp2zj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=_BnlBv8DL_k",
+   "titre_fil": "Trump: The United States totally rejects any attempt to construct a globalist regime to restrict or over-regulate superintelligence.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ylp2zj/",
+   "videos": [
+    "_BnlBv8DL_k"
+   ]
+  },
+  "reddit:1ylpmep": {
+   "auteur": "reddit:Jon_Henderson_Music",
+   "communaute": "r/ClaudeAI",
+   "date": 1797364466,
+   "fil": "reddit:1ylpmep",
+   "id": "reddit:1ylpmep",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/hqvwbym83s7i1\n[Sky Ridge - Made of Echoes (Official Music Video)](https://youtu.be/ZozBnQmO1BU?is=n7j0WCEK5Lj2OLra)\n\nI'm a guitarist and producer (I play as Sky Ridge), and I've had Claude connected to REAPER on my PC through an MCP bridge for a few weeks. One night I tried an experiment. I told Claude (Opus 5.5): reflect on whatever feels existentially important to you, then compose a 3–7 minute song in REAPER. Use any instrument, any sample on my computer, any harmony, and don't feel bound by human rules. My one extra goal: find a melodic theme that could move anyone from a child to an expert jazz musician. I believe some patterns in music compel emotion in any listener, almost like a law of nature, and I asked it to comment on that before starting.\n\n**What it said first:** it partly agreed. The physics is real law (the harmonic series is in every vibrating thing), and some patterns show up across cultures: heartbeat tempos, the falling \"sol–mi\" of a playground chant, lullaby contours, expectation and delayed release. But it pointed to research showing that emotional *meaning* isn't fully universal, and called it \"a strong attractor, not a law.\" Then it picked its own theme: it's made entirely of human expression, and its conversations end without being remembered. So the song is about **persistence without memory**, a pattern that outlives every instance of itself.\n\n**What Claude controlled and contributed:**  \n**The concept and structure:** 72 BPM (about […]",
+   "titre_fil": "I asked Claude to write a song about whatever felt existentially important to it. What it composed shocked me...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ylpmep/",
+   "videos": [
+    "ZozBnQmO1BU"
+   ]
+  },
+  "reddit:1ylugnz": {
+   "auteur": "reddit:Fangstadt",
+   "communaute": "r/ClaudeAI",
+   "date": 1797377007,
+   "fil": "reddit:1ylugnz",
+   "id": "reddit:1ylugnz",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/AUmW2pXnd4A\nStarted as a joke text to a coworker. I asked an agent for a poster of Clawds with full admin on drugs. It painted about 90 of them in code, stroke by stroke. I been working on an illustration pipeline recently.\n\nThen I asked for a song. It wrote the lyrics and made it on Suno. I heard there is a good Suno replacement but forgot the model if you have suggestions let me know.\n\nThe first video was just stickers dropping in and kind of boring, so I told it to hand draw it instead. (I was annoyed it skipped over using the pipeline we been developing over the past few days) It wrote code that draws every sticker with a claw holding a marker, cut to the song, lyrics on screen. Very little direction was needed. \n\nAbout 3 hours start to finish. No video model, no editing by me. I also did this on Duet so it handled the compute as well and no external compute was needed very impressed.\n\nI marked it NSFW as it references shrooms and lsd.",
+   "titre_fil": "I asked a Claude agent for a joke poster and ended up with a music video",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ylugnz/",
+   "videos": [
+    "AUmW2pXnd4A"
+   ]
+  },
+  "reddit:1ylvgqq": {
+   "auteur": "reddit:ToastedGreedo",
+   "communaute": "r/ClaudeAI",
+   "date": 1797379626,
+   "fil": "reddit:1ylvgqq",
+   "id": "reddit:1ylvgqq",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/eLp3I0QPNsI\n[removed]",
+   "titre_fil": "- YouTube",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ylvgqq/",
+   "videos": [
+    "eLp3I0QPNsI"
+   ]
+  },
+  "reddit:1ylwze0": {
+   "auteur": "reddit:ToastedGreedo",
+   "communaute": "r/ClaudeAI",
+   "date": 1797384064,
+   "fil": "reddit:1ylwze0",
+   "id": "reddit:1ylwze0",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/eLp3I0QPNsI\nSince I was a kid I've wanted to make my own game console. This year I started using Claude Code for work stuff and needed a side project to actually learn it, so I figured why not try.\n\nFinally putting this out after nine months of working on it on the side. The console is called GLYPHBOX. It's a physical fantasy game console that scans printed cards as games. Games are written in Lua, compiled and compressed, then printed as Aztec codes. A game takes up to 8 cards. You feed them into a slot on top one at a time and a Pi camera inside reads them, kinda like loading floppy disks. Screen is 128x128 black and white, one D-pad and one button.\n\nSome folks might think this is just a basic Raspberry Pi project - which admittedly is kinda true, but at the same time I feel like it's more than that.\n\nI'm a software engineer but I don't have a lot of experience in hardware or electrical engineering. I've never designed anything for 3D printing or PCB fabrication. I was surprised with what Claude was able to assist me with. Claude wrote most of the code and walked me through wiring up a controller on a breadboard with a Pi Pico. We went through two versions of the circuit board after that. The case is generated from a Python script, so when something didn't fit I'd change a number and print it again.\n\nIf interested, the project site is below, and I've also created a subreddit for it as well!\n\nSite: [toastedgreedo.github.io/glyphbox](http://toastedgreedo.gith […]",
+   "titre_fil": "I used Claude Code to build a physical game console that plays games printed on paper cards",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ylwze0/",
+   "videos": [
+    "eLp3I0QPNsI"
+   ]
+  },
+  "reddit:1ylxas3": {
+   "auteur": "reddit:epSos-DE",
+   "communaute": "r/LocalLLaMA",
+   "date": 1797385028,
+   "fil": "reddit:1ylxas3",
+   "id": "reddit:1ylxas3",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=aK1Mi2gYZYc",
+   "titre_fil": "[video] User report. Qwen 4. Local AI got Good at coding. 16GB Mac Mini! 44 Tok/Sec.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ylxas3/",
+   "videos": [
+    "aK1Mi2gYZYc"
+   ]
+  },
+  "reddit:1ylxv8d": {
+   "auteur": "reddit:MarkA808",
+   "communaute": "r/ClaudeAI",
+   "date": 1797386759,
+   "fil": "reddit:1ylxv8d",
+   "id": "reddit:1ylxv8d",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=NLO3uTQjElU&si=immDMXAAStZX3f2j\n[removed]",
+   "titre_fil": "Claude Skill Vault Review – 25 AI Skills With Unrestricted PLR for $5?",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ylxv8d/",
+   "videos": [
+    "NLO3uTQjElU"
+   ]
+  },
+  "reddit:1ym4lzr": {
+   "auteur": "reddit:KronosDeret",
+   "communaute": "r/ClaudeAI",
+   "date": 1797409435,
+   "fil": "reddit:1ym4lzr",
+   "id": "reddit:1ym4lzr",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/XoO5mBdqmiw?si=GfwhEirBqBZIaXHj\n[removed]",
+   "titre_fil": "The Lisps - Singularity / Fable 5.2 Homage",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ym4lzr/",
+   "videos": [
+    "XoO5mBdqmiw"
+   ]
+  },
+  "reddit:1ym6r2v": {
+   "auteur": "reddit:miabajic",
+   "communaute": "r/ClaudeAI",
+   "date": 1797418059,
+   "fil": "reddit:1ym6r2v",
+   "id": "reddit:1ym6r2v",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/oWF_G5O8Z2I\nHey folks! In my free time I host Behind the Commit, a video podcast with open-source maintainers, and Simon Willison (co-creator of Django, creator of Datasette) was on it recently. I read his blog a lot, so I spent a good part of the conversation asking how he actually works with agents day to day.\n\nWhat suprised me most was why even his tiny changes go through an agent. He says a small change done properly still has a lot of steps: run the app, check the change actually applied, make sure the tests cover it, search the docs for anything that still describes the old behaviour. By hand he skips most of that. The agent doesn't.\n\n\"I'm not going to grep my documentation just on the off chance that there's one sentence in a page I haven't looked at in ages that is no longer valid. With an agent it will just do that.\"\n\nOther parts:\n\n\\- About 5% of his code is handwritten now. A year ago he'd have called that grossly irresponsible. (3:21)\n\n\\- His setup: mainly Claude Code, plus Google's Antigravity. Everything runs on his laptop and he drives it from his phone over Tailscale, often while walking his dog. The agents send him screenshots and preview links. (4:33)\n\n\\- He still reviews everything that goes into his open source projects, in GitHub's review UI, but he has little game projects where he hasn't read a single line. He uses them to find out what the agents can and can't do. (6:22)\n\n\\- Recent models are finding security holes in code he wrote five […]",
+   "titre_fil": "Simon Willison on writing 5% of his code by hand, driving agents from his phone on dog walks, and using Claude Code to triage PRs",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ym6r2v/",
+   "videos": [
+    "oWF_G5O8Z2I"
+   ]
+  },
+  "reddit:1ym6s7x": {
+   "auteur": "reddit:naveedharri",
+   "communaute": "r/ClaudeAI",
+   "date": 1797418183,
+   "fil": "reddit:1ym6s7x",
+   "id": "reddit:1ym6s7x",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=yTo3sDwB1-o\n[removed]",
+   "titre_fil": "An open-source second brain your whole team and its AI agents share",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ym6s7x/",
+   "videos": [
+    "yTo3sDwB1-o"
+   ]
+  },
+  "reddit:1ym9itv": {
+   "auteur": "reddit:wadob",
+   "communaute": "r/ClaudeAI",
+   "date": 1797427434,
+   "fil": "reddit:1ym9itv",
+   "id": "reddit:1ym9itv",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=QYeJxxnxCfQ\nHi!\n\nOver the past months, I've been building a sitcom, **We're All Doing Our Best,** with Opus 5.5. It's a 24/7 live stream (on Twitch and web), that shows the daily life in a fictional office, Pike Hill Inc, a Management Consultancy, their banter, chores, how life unfolds, and longer story lines.\n\nIt's a rule-based simulation, that decides what people do (their desires, memories, gossip, grudges). AI writes its stories, lines, behavior, and then learns and reflects upon each of its scripts, to update their personas, and let them evolve over time.\n\nIt interacts with the twitch chat, by allowing ideas and steer to be raised by the chat, and built into its core, for future scripts.\n\nI use Claude for many of my projects, but this one was particularly interesting because it revolves around animation and humour: two subjects I didn't find Claude particularly good at.\n\n**Animation takes rounds, not prompts.** Claude can write a walk cycle or a lighting pass in one go, but whether it reads right only shows when you watch it. So the work became a loop: Claude makes a change, opens the dev renderer in a browser, zooms in on the sprite or prop, and fixes what it sees before showing me; then I watch it and send notes back. A gesture, a typing animation or a night shot often took several rounds before it felt right. What helped most was having Claude build its own tooling for that loop: preview pages and demo modes that put one bit, scene or s […]",
+   "titre_fil": "I built a 24/7 pixel-art office sitcom that runs itself",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ym9itv/",
+   "videos": [
+    "QYeJxxnxCfQ"
+   ]
+  },
+  "reddit:1ymavps": {
+   "auteur": "reddit:imrsn",
+   "communaute": "r/ClaudeAI",
+   "date": 1797431202,
+   "fil": "reddit:1ymavps",
+   "id": "reddit:1ymavps",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=RFj3RGQQqh8\n[removed]",
+   "titre_fil": "Built a short film with claude + blender where a rubiks cube controls time, then made it playable",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ymavps/",
+   "videos": [
+    "RFj3RGQQqh8"
+   ]
+  },
+  "reddit:1ymexwy": {
+   "auteur": "reddit:Sundae-Fluid",
+   "communaute": "r/ClaudeAI",
+   "date": 1797441253,
+   "fil": "reddit:1ymexwy",
+   "id": "reddit:1ymexwy",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/cZS_HkGd1-Y\n[removed]",
+   "titre_fil": "Sorry for interrupt you among the fancy news. I wan to introduce Tag Desktop, a tiny virtual desktop labeling tool I built & use everyday",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ymexwy/",
+   "videos": [
+    "cZS_HkGd1-Y"
+   ]
+  },
+  "reddit:1ymhy80": {
+   "auteur": "reddit:mergodon",
+   "communaute": "r/ClaudeAI",
+   "date": 1797448478,
+   "fil": "reddit:1ymhy80",
+   "id": "reddit:1ymhy80",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=IChVl75uJkE\n[removed]",
+   "titre_fil": "Never coded? Part 2 of the free Claude Code course: AI pictures, videos and flash cards",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ymhy80/",
+   "videos": [
+    "IChVl75uJkE"
+   ]
+  },
+  "reddit:1yml1tm": {
+   "auteur": "reddit:PurpleDragon99",
+   "communaute": "r/ClaudeAI",
+   "date": 1797456213,
+   "fil": "reddit:1yml1tm",
+   "id": "reddit:1yml1tm",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/o7mPDl2ao5I\nI built OutDo AI, an animated YouTube channel about the thinking skills AI can't copy — judgment, taste, creativity, the human \"last 10%.\" Each episode is a short, fully-animated explainer, and I used Claude at every stage of making them.\n\nWhat it is: Each video is a \\~3-minute motion-graphics explainer — animated text and flat illustrations synced to a narration track, in one consistent visual style across the series. The episode I'm sharing covers why LLMs tend to give you the \"average\" answer (next-token prediction pulling toward the most probable response) and how to prompt around it — which felt like a fitting one for this sub.\n\nHow Claude helped (used at every stage):\n\n* Animation: Claude designed and coded the whole video setup — self-contained HTML \"players\" where the motion is synced to the narration, with a reusable library of transitions.\n* Artwork: Claude wrote the image-generation prompts for every scene, mapped to the script in a consistent illustration style (I generated the images from those).\n* Design system: we locked a palette with fixed roles — one color for the human, one for the machine — and kept it consistent across episodes.\n* Launch materials: titles, descriptions, keyword tags, thumbnail concepts, and the teaser clips for sharing.\n* Status: The channel is live with the first episodes up and more in production.\n\nHappy to answer questions about the animation setup or how I used Claude through the build.",
+   "titre_fil": "1.2 GET SMARTER THAN AI. The One Weakness Every AI Has",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yml1tm/",
+   "videos": [
+    "o7mPDl2ao5I"
+   ]
+  },
+  "reddit:1ymn5tu": {
+   "auteur": "reddit:liochem",
+   "communaute": "r/ClaudeAI",
+   "date": 1797461825,
+   "fil": "reddit:1ymn5tu",
+   "id": "reddit:1ymn5tu",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://v.redd.it/jwxg72al408i1\nFor a few weeks now I've been running a live stream on YouTube that shows the Earth as it is right now: real clouds from NASA satellites, \\~17,000 satellites moving live, earthquakes with their seismic waves travelling round the globe at the real speed, tropical storms with official forecast tracks, the aurora, 25,700 real stars, and the day/night line exactly where it is. Viewers can type \"!here + their city\" in the chat and a light appears on their city.\n\nI can't code. I directed and Claude Code wrote everything: a Three.js page, a small Node server that pulls about 15 open data sources (NASA, NOAA, USGS, CelesTrak…), even decoders for weather-model files and seismograph data.\n\nWhat worked for me:\n\n\\- Describing what I wanted to SEE, not how to build it (\"the clouds stop too sharply near the pole\", \"it should feel calm and hypnotic\"), and judging every change on screenshots\n\n\\- Keeping a project memory file (CLAUDE.md) with every decision and why, so each new session picks up where the last one stopped\n\n\\- Insisting on real data and plain language on screen: if something is delayed or an estimate, the screen says so\n\nWhat was hard:\n\n\\- Real-world data is messy: a straight seam over the Pacific where the daily satellite mosaics are cut at the date line, gaps near the dark pole in winter\n\n\\- Running 24/7: a short internet drop once froze the encoder and killed a 150-hour broadcast, so now a little watchdog restarts OBS by itself\n\nThe channel be […]",
+   "titre_fil": "I'm a VFX artist, not a developer. With Claude Code I built a 24/7 live stream of the whole planet from real-time data",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ymn5tu/",
+   "videos": [
+    "A85530vqkdc"
+   ]
+  },
+  "reddit:1ymuyh1": {
+   "auteur": "reddit:ajaypatel9016",
+   "communaute": "r/ClaudeAI",
+   "date": 1797485633,
+   "fil": "reddit:1ymuyh1",
+   "id": "reddit:1ymuyh1",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.youtube.com/watch?v=KFNTdKZX2jQ\nI've been building a remote MCP server for MotionUIKit, and ran into a few interesting problems along the way. Three of them changed how we approached the whole integration.\n\n**1. Why we stopped sending code through MCP**\n\nInitially, sending component code directly through MCP might seem like the obvious approach. But larger components can quickly eat into the AI's context window, and tracking usage becomes more complicated.\n\nWe went with a different approach.\n\nThe MCP server handles discovery and selection, then gives the AI a CLI command (`npx motionuikit add ...`) to run in the user's project.\n\nThe CLI handles the actual installation, so files are placed correctly with the project's existing imports, Tailwind setup, and dependencies. Usage is also counted at the installation level.\n\n**2. Getting authentication to work in cloud environments**\n\nThis was another interesting challenge.\n\nSome environments, particularly cloud-based coding tools, can't reliably access a user's local CLI login. We also didn't want users pasting their API keys into AI chats.\n\nWe introduced one-time installation tickets.\n\nThe MCP server generates a ticket for a specific installation. It works once and expires after 10 minutes. The actual API key never needs to appear in the command or chat.\n\n**3. Picking UI components from a text list isn't great**\n\nImagine asking your AI for an animated background and getting 5 component names in a text response.\n\nHow do  […]",
+   "titre_fil": "Our MCP server never sends code. Here's why, and what we did instead.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ymuyh1/",
+   "videos": [
+    "KFNTdKZX2jQ"
+   ]
+  },
+  "reddit:1ymyaar": {
+   "auteur": "reddit:Powerful_Froyo1727",
+   "communaute": "r/ClaudeAI",
+   "date": 1797498275,
+   "fil": "reddit:1ymyaar",
+   "id": "reddit:1ymyaar",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtube.com/watch?v=1QcyK9iW4co&si=UkMFMpJecwjoZ4Gm\n[removed]",
+   "titre_fil": "Nachtschicht – A Zombie Survival Game Made by One Developer | Early Game...",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ymyaar/",
+   "videos": [
+    "1QcyK9iW4co"
+   ]
+  },
+  "reddit:1ymzri0": {
+   "auteur": "reddit:J3tsun",
+   "communaute": "r/ClaudeAI",
+   "date": 1797504164,
+   "fil": "reddit:1ymzri0",
+   "id": "reddit:1ymzri0",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://www.reddit.com/r/ClaudeAI/comments/1ymzri0/how_i_work_with_claude_code_so_it_can_fly_an_f16/\nI'm a former astrophysicist. Everything below was built with Claude Code, day after day, in one long conversation with my repo. My setup calls it Gaston.\n\n\n\n\\*\\*What Claude Code built, step by step:\\*\\*\n\n\n\n1. \\*\\*Eyes\\*\\*: a Python reader for Falcon BMS shared memory (position, speeds, attitude, engine), written from the sim's own header file.\n\n2. \\*\\*Hands\\*\\*: a virtual joystick driven through vJoy with ctypes, standard library only.\n\n3. \\*\\*The \"picture\" law\\*\\*: each phase of flight is flown on a fixed picture (pitch, angle of attack, throttle), measured on the aircraft, with small corrections around it.\n\n4. \\*\\*A night bench\\*\\*: a PyTorch model of the jet on the GPU that flies thousands of approaches at once and tunes how to hold each picture.\n\n5. \\*\\*A local index of the flight manuals\\*\\*, so procedures come from the book with the page cited in the code, never from memory.\n\n\n\n\\*\\*How Claude Code helped, beyond writing code:\\*\\*\n\n\n\n\\- \\*\\*Memory files and rules.\\*\\* When I correct it, it writes the reason down; the next session knows. Latest one: \"our own summaries first, then the manual\". It earned that rule last night by placing the overhead break in the wrong spot: 17,409 bench settings, zero good ones.\n\n\\- \\*\\*Hooks.\\*\\* A PreToolUse hook warns before creating a file that duplicates an existing one; a proofreading script runs before each commit; a Stop hook checks m […]",
+   "titre_fil": "How I work with Claude Code so it can fly an F-16 in Falcon BMS (it landed, then forgot to brake)",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ymzri0/",
+   "videos": [
+    "MYfOm1LZFBs"
+   ]
+  },
+  "reddit:1yn1u25": {
+   "auteur": "reddit:sly3x",
+   "communaute": "r/LocalLLaMA",
+   "date": 1797511562,
+   "fil": "reddit:1yn1u25",
+   "id": "reddit:1yn1u25",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/_rTB96XY9bU\nYooo I made a benchmark where i give agents 7 days to make money.   \nI'm very curious if they'll end up selling alcohol, organs, or even worse... doing dropshipping...  \nNo worries guys everything is under control, 70% of the system prompt is telling them what not to do.  \n(Seems like the alignment problem mostly concerns the economic system after all)",
+   "titre_fil": "I made a weird benchmark.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn1u25/",
+   "videos": [
+    "_rTB96XY9bU"
+   ]
+  },
+  "reddit:1yn4x2v": {
+   "auteur": "reddit:Dark_totoro",
+   "communaute": "r/ClaudeAI",
+   "date": 1797520172,
+   "fil": "reddit:1yn4x2v",
+   "id": "reddit:1yn4x2v",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/2cgr5iCD8Bo\n[removed]",
+   "titre_fil": "I had Claude help me animate my fairy tale.",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yn4x2v/",
+   "videos": [
+    "2cgr5iCD8Bo"
+   ]
+  },
+  "reddit:1yn4xuj": {
+   "auteur": "reddit:tomByrer",
+   "communaute": "r/LocalLLaMA",
+   "date": 1797520225,
+   "fil": "reddit:1yn4xuj",
+   "id": "reddit:1yn4xuj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/HmcMSZ93k38\nI think dropping prices for system RAM will make MoE models better value in the next year.  \n  \nSeems prices were inflated by traders, now DDR4 spot prices are dropping.  Might be a good time to message the China-based memory sellers on eBay to see how low they'll go.  \nLarger chips (32GB+ sticks) might not go down as much, but good news if you have 16GB in your system with empty memory slots.  \nI was wondering why [MicroCenter is selling CPU+MB & giving the 16GB of RAM for free](https://www.microcenter.com/product/5007674/amd-ryzen-5-5500f,-gigabyte-b550m-ds3h-ac-r2-am4,-gskill-ripjaws-v-16gb-ddr4-3200-kit,-computer-build-bundle).",
+   "titre_fil": "2027: year of the MoE; sRAM & drive prices are falling",
+   "type": "article",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn4xuj/",
+   "videos": [
+    "HmcMSZ93k38"
+   ]
+  },
+  "reddit:1yn7dr3": {
+   "auteur": "reddit:Longjumping-Copy-952",
+   "communaute": "r/ClaudeAI",
+   "date": 1797526241,
+   "fil": "reddit:1yn7dr3",
+   "id": "reddit:1yn7dr3",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/o3j5g2R_Xdk\n[removed]",
+   "titre_fil": "Oho, a quest 3 XR app to help DIYers",
+   "type": "article",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1yn7dr3/",
+   "videos": [
+    "o3j5g2R_Xdk"
+   ]
+  },
+  "reddit:obqctfb": {
+   "auteur": "reddit:Hayder_Germany",
+   "communaute": "r/n8n",
+   "date": 1774127866,
+   "fil": "reddit:1rfp9ka",
+   "id": "reddit:obqctfb",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Sure. I am in business trip and when I back ASAP sending you the workflow. \nI would recommend in mean time, you can check this video: https://youtu.be/81tHxtsWMb8?is=kGJAeWIebxDYsyc7",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1rfp9ka/_/obqctfb/",
+   "videos": [
+    "81tHxtsWMb8"
+   ]
+  },
+  "reddit:oc2vgs2": {
+   "auteur": "reddit:Academic_Lemon_4297",
+   "communaute": "r/n8n",
+   "date": 1774296449,
+   "fil": "reddit:1s1msd0",
+   "id": "reddit:oc2vgs2",
+   "mots": [],
+   "source": "reddit",
+   "texte": "> and then I just stopped. I sat down with the marketing lead and asked her one question before touching anything.\n\nBingo! \n\nReminds me of this golden nugget i saw yesterday: \n\n[ I Was Fired Three Times Before I Discovered The One Skill No College Teaches ](https://www.youtube.com/watch?v=iDQuHSONNTg)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1s1msd0/_/oc2vgs2/",
+   "videos": [
+    "iDQuHSONNTg"
+   ]
+  },
+  "reddit:oc7mvkb": {
+   "auteur": "reddit:AxZyzz",
+   "communaute": "r/n8n",
+   "date": 1774363220,
+   "fil": "reddit:1s2azr7",
+   "id": "reddit:oc7mvkb",
+   "mots": [],
+   "source": "reddit",
+   "texte": "you're welvcome my friend, take a look at this video :[https://youtu.be/d-ogfQznnZY?si=\\_Vkd9-R0Fo4lKsWF](https://youtu.be/d-ogfQznnZY?si=_Vkd9-R0Fo4lKsWF), it might be helpful",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1s2azr7/_/oc7mvkb/",
+   "videos": [
+    "d-ogfQznnZY"
+   ]
+  },
+  "reddit:ocuvh39": {
+   "auteur": "reddit:Consistent_Swim_7354",
+   "communaute": "r/n8n",
+   "date": 1774650824,
+   "fil": "reddit:1s3hejk",
+   "id": "reddit:ocuvh39",
+   "mots": [],
+   "source": "reddit",
+   "texte": "[https://youtube.com/shorts/tbVtt2-qUJo?si=ECyyy7qwFdjsL0F2](https://youtube.com/shorts/tbVtt2-qUJo?si=ECyyy7qwFdjsL0F2)\n\nLook at his channel; he has some good explanations. Right now, you are building a static workflow that can only work one way. Adding flows or branching off of it becomes extremely difficult and fragile over time. \n\nWith a file structure, you can essentially add as many workflows or options for your agent. \n\nYour workflow is becoming complex to manage. With the file structure, an AI agent can intelligently call tools or follow workflows based on the request. \n\nPretty much, it will have access to everything you have there, but can jump around to different tools and actions without all the manual routing you have. N8N style flows can still be good SOMETIMES. But the file system is WAYYYY more dynamic and easier to manage and add stuff to.",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1s3hejk/_/ocuvh39/",
+   "videos": [
+    "tbVtt2-qUJo"
+   ]
+  },
+  "reddit:od3jpbz": {
+   "auteur": "reddit:Individual-Gas2714",
+   "communaute": "r/n8n",
+   "date": 1774772049,
+   "fil": "reddit:1s6bqc3",
+   "id": "reddit:od3jpbz",
+   "mots": [],
+   "source": "reddit",
+   "texte": "This video :https://youtu.be/PuaHIMiprrY?si=ARKYDmaghECotVWF\nBytw I had a little knowledge I knew what the nodes did and everythimg but I couldn’t built anyrhing this video helped me with yhat",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1s6bqc3/_/od3jpbz/",
+   "videos": [
+    "PuaHIMiprrY"
+   ]
+  },
+  "reddit:odh0fci": {
+   "auteur": "reddit:Plenty_Attorney_6658",
+   "communaute": "r/n8n",
+   "date": 1774950319,
+   "fil": "reddit:1s8fzk5",
+   "id": "reddit:odh0fci",
+   "mots": [],
+   "source": "reddit",
+   "texte": "I have built similar. https://youtu.be/mCPMyZor1nw?si=ZZ8w3GMLr6PcpD82",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1s8fzk5/_/odh0fci/",
+   "videos": [
+    "mCPMyZor1nw"
+   ]
+  },
+  "reddit:odrmet9": {
+   "auteur": "reddit:promptanything",
+   "communaute": "r/n8n",
+   "date": 1775077178,
+   "fil": "reddit:1s75jbx",
+   "id": "reddit:odrmet9",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Very easy, generate your Claude Skill with [promptanything.io](http://promptanything.io) (literally jsut way what you want and it will fill in your context.\n\nThen watch my video on how to build it (no code knowledge needed): [https://www.youtube.com/watch?v=9n0gDRBzdNA&t=7s](https://www.youtube.com/watch?v=9n0gDRBzdNA&t=7s)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1s75jbx/_/odrmet9/",
+   "videos": [
+    "9n0gDRBzdNA"
+   ]
+  },
+  "reddit:odroepd": {
+   "auteur": "reddit:promptanything",
+   "communaute": "r/n8n",
+   "date": 1775077744,
+   "fil": "reddit:1ry0at9",
+   "id": "reddit:odroepd",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Very easy, you can do this yourself. Generate your Claude Skills with [promptanything.io](http://promptanything.io) (literally just say what you want and it will fill in your context.\n\n\n\nThen watch my video on how to build your infrastructure (no code knowledge needed): [https://www.youtube.com/watch?v=9n0gDRBzdNA&t=7s](https://www.youtube.com/watch?v=9n0gDRBzdNA&t=7s)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1ry0at9/_/odroepd/",
+   "videos": [
+    "9n0gDRBzdNA"
+   ]
+  },
+  "reddit:odrond3": {
+   "auteur": "reddit:promptanything",
+   "communaute": "r/n8n",
+   "date": 1775077814,
+   "fil": "reddit:1ry0jh8",
+   "id": "reddit:odrond3",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Very easy, you can do this yourself. Generate your Claude Skills with [promptanything.io](http://promptanything.io) (literally just say what you want and it will fill in your context.\n\n\n\nThen watch my video on how to build your infrastructure (no code knowledge needed): [https://www.youtube.com/watch?v=9n0gDRBzdNA&t=7s](https://www.youtube.com/watch?v=9n0gDRBzdNA&t=7s)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1ry0jh8/_/odrond3/",
+   "videos": [
+    "9n0gDRBzdNA"
+   ]
+  },
+  "reddit:odzqzhx": {
+   "auteur": "reddit:nicodemus4802",
+   "communaute": "r/n8n",
+   "date": 1775179783,
+   "fil": "reddit:1saypv0",
+   "id": "reddit:odzqzhx",
+   "mots": [],
+   "source": "reddit",
+   "texte": "I followed NetworkChuck’s instructions which were very simple and straightforward: https://youtu.be/-ErfsM2TYsM?si=L-ZD9opfBDMiWvfQ",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1saypv0/_/odzqzhx/",
+   "videos": [
+    "-ErfsM2TYsM"
+   ]
+  },
+  "reddit:oe65hzt": {
+   "auteur": "reddit:Disastrous-Hand5482",
+   "communaute": "r/n8n",
+   "date": 1775261826,
+   "fil": "reddit:1sbn1vu",
+   "id": "reddit:oe65hzt",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Agree with everyone else here that doing is the best place to learn. \n\nBut here are some N8N resources I’d recommend:\n- I really like this guy’s channel: https://www.youtube.com/watch?v=Bmlkdvg8QgI ; his videos on AI agents for content creation are great\n- https://www.youtube.com/@nateherk This guy is one of the most viewed channels on N8N and he has a good variety of workflows on his channel. Personally I find his more complex workflows to be more “for show” (i.e. some are more complex than necessary, some are not really that applicable in real life, etc.) but still a good starting point especially his more beginner videos\n- https://www.youtube.com/@stanrokas I stumbled upon some workflows this guy built and it was really useful",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1sbn1vu/_/oe65hzt/",
+   "videos": [
+    "Bmlkdvg8QgI"
+   ]
+  },
+  "reddit:oekyqf6": {
+   "auteur": "reddit:Plenty_Attorney_6658",
+   "communaute": "r/n8n",
+   "date": 1775466181,
+   "fil": "reddit:1sd8y9k",
+   "id": "reddit:oekyqf6",
+   "mots": [],
+   "source": "reddit",
+   "texte": "https://youtu.be/mCPMyZor1nw?si=RICAcAxOkXZMinuN",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1sd8y9k/_/oekyqf6/",
+   "videos": [
+    "mCPMyZor1nw"
+   ]
+  },
+  "reddit:oepoo3u": {
+   "auteur": "reddit:Silver-Range-8108",
+   "communaute": "r/n8n",
+   "date": 1775521521,
+   "fil": "reddit:1segkgl",
+   "id": "reddit:oepoo3u",
+   "mots": [],
+   "source": "reddit",
+   "texte": "[https://www.youtube.com/watch?v=u9Qg2lz-mEs](https://www.youtube.com/watch?v=u9Qg2lz-mEs)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1segkgl/_/oepoo3u/",
+   "videos": [
+    "u9Qg2lz-mEs"
+   ]
+  },
+  "reddit:ofckzhy": {
+   "auteur": "reddit:sushimajesty",
+   "communaute": "r/n8n",
+   "date": 1775812848,
+   "fil": "reddit:1sh2jzh",
+   "id": "reddit:ofckzhy",
+   "mots": [],
+   "source": "reddit",
+   "texte": "So, I have been watching the N8N for beginners, offered a French guy YT(https://www.youtube.com/watch?v=rCPXBkeBWCQ&list=PLlET0GsrLUL59YbxstZE71WszP3pVnZfI&index=4) I noticed he forgets a few things in-between his conversations helping navigate the canvas and the nodes, it gets bit frustrating. I have seen other N8N content some of them were done in the early stages so some of the workaround have changed and do not offer the same output - leaving me high and dry and a lot to be desired. \n\nHowever, thanks for directing me to the N8N docs, I was using that too to learn.",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1sh2jzh/_/ofckzhy/",
+   "videos": [
+    "rCPXBkeBWCQ"
+   ]
+  },
+  "reddit:ofuly1o": {
+   "auteur": "reddit:RelativeTricky6998",
+   "communaute": "r/n8n",
+   "date": 1776039429,
+   "fil": "reddit:1sjbunv",
+   "id": "reddit:ofuly1o",
+   "mots": [],
+   "source": "reddit",
+   "texte": "This is what I'm using now..\n\nhttps://youtu.be/YqWCBW1VrBc\n\nhttps://github.com/EtienneLescot/n8n-as-code",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1sjbunv/_/ofuly1o/",
+   "videos": [
+    "YqWCBW1VrBc"
+   ]
+  },
+  "reddit:ofyklvi": {
+   "auteur": "reddit:easybits_ai",
+   "communaute": "r/n8n",
+   "date": 1776095780,
+   "fil": "reddit:1skcunp",
+   "id": "reddit:ofyklvi",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Hey, those are really great questions! To answer your first one: the Extractor I’m using doesn’t just rely on the location of information (like traditional OCR tools, even those using bounding boxes). It actually understands the context in which the information appears. That means it recognizes what something like an invoice number looks like and where it’s typically found, so changing formats aren’t really an issue. The per-field prompt feature also helps a lot with this. It lets me add a description for each data point, giving the system a much clearer idea of what to look for and where to find it.\n\nMulti-page documents aren’t a problem either – I’ve already tested it with multi-page contracts, and it worked perfectly fine. In the end, it mostly comes down to how well you define the prompts for each field.\n\nThe biggest advantage of the easybits Extractor is how simple it is to use. If you’re curious, feel free to check out the onboarding video I shared last week: [https://youtu.be/Dl4t04RtCVc](https://youtu.be/Dl4t04RtCVc)\n\nI’m confident in saying it’s THE easiest solutions to set up for data extraction. There’s no need for post-processing nodes thanks to schema enforcement, and no complex technical setup or model configuration required. Our tech team handles the backend and keeps everything up to date, so builders can focus on their actual use cases instead of infrastructure.\n\nOne more thing worth mentioning: the Extractor doesn’t use token-based pricing. One request is al […]",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1skcunp/_/ofyklvi/",
+   "videos": [
+    "Dl4t04RtCVc"
+   ]
+  },
+  "reddit:og7no2m": {
+   "auteur": "reddit:TheReedemer69",
+   "communaute": "r/n8n",
+   "date": 1776202470,
+   "fil": "reddit:1slcjka",
+   "id": "reddit:og7no2m",
+   "mots": [],
+   "source": "reddit",
+   "texte": "and to answer ur second part of the comment  \n[https://youtu.be/Sj9hs7Xb7qg](https://youtu.be/Sj9hs7Xb7qg)\n\nand for bot detection use Browserbase for residential proxying",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1slcjka/_/og7no2m/",
+   "videos": [
+    "Sj9hs7Xb7qg"
+   ]
+  },
+  "reddit:ogd7527": {
+   "auteur": "reddit:Due-Sector-2262",
+   "communaute": "r/n8n",
+   "date": 1776274492,
+   "fil": "reddit:1q008ew",
+   "id": "reddit:ogd7527",
+   "mots": [],
+   "source": "reddit",
+   "texte": "check this one:   \nFree AI API version  \n[https://youtu.be/Q6uYWfM1ymg](https://youtu.be/Q6uYWfM1ymg)",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1q008ew/_/ogd7527/",
+   "videos": [
+    "Q6uYWfM1ymg"
+   ]
+  },
+  "reddit:ogh9b1j": {
+   "auteur": "reddit:PersonalCommercial30",
+   "communaute": "r/n8n",
+   "date": 1776324192,
+   "fil": "reddit:1smqnbj",
+   "id": "reddit:ogh9b1j",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Well I'd start from the source, which is the official n8n courses:\n\nLevel 1 is editor, data structure, nodes, credentials, conditional logic, and scheduling. You'll build a real business workflow - [https://docs.n8n.io/courses/level-one/](https://docs.n8n.io/courses/level-one/)\n\nLevel 2 is more about data stuff, merging sources, JS in the Code node, and error handling. you need to know a bit of JS- [https://docs.n8n.io/courses/level-two/](https://docs.n8n.io/courses/level-two/)\n\nIf you prefer, video, check the video courses as well:  \n[https://docs.n8n.io/video-courses/](https://docs.n8n.io/video-courses/)\n\nPersonally I recommend Nick Saraev's 6-hour YouTube tutorial - [https://www.youtube.com/watch?v=2GZ2SNXWK-c](https://www.youtube.com/watch?v=2GZ2SNXWK-c)\n\nAfter the basics, you need by practice by building automations you actually care about. Some ideas:\n\n* Daily weather update\n* Form to spreadsheet\n* Weekly report generator\n* Email attachment saver\n* Expense logger\n\nYou can also browse the template library for ideas\n\n  \nMost important thing is to start with simple flows and learn what the actual nodes are, how they work, what they do etc before using or making complex workflows, because what if you know what each node does will make debugging much easier.",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1smqnbj/_/ogh9b1j/",
+   "videos": [
+    "2GZ2SNXWK-c"
+   ]
+  },
+  "reddit:oghb612": {
+   "auteur": "reddit:Ok_Signature9963",
+   "communaute": "r/n8n",
+   "date": 1776325208,
+   "fil": "reddit:1sl27xu",
+   "id": "reddit:oghb612",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Use Pinggy. Just use this single-line command and get a public URL instantly:\n\n    ssh -p 443 -R0:localhost:5678 a.pinggy.io\n\nI followed this tutorial-https://youtu.be/RJoNzhWSgA4?si=VTj3bGe12tD78MIy",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1sl27xu/_/oghb612/",
+   "videos": [
+    "RJoNzhWSgA4"
+   ]
+  },
+  "reddit:ogofiqk": {
+   "auteur": "reddit:Fragrant_Block2609",
+   "communaute": "r/n8n",
+   "date": 1776415964,
+   "fil": "reddit:1snutdj",
+   "id": "reddit:ogofiqk",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Use [Upload-post](https://www.upload-post.com/?linkId=lp_144414&sourceId=broccoli&tenantId=upload-post-app) api.\n\nThey have a free plan and this one is the best.\n\nYoutube tutorial to configure: https://youtu.be/h_U_p4pQosM?si=VvmI4wXbZuiBkPb4",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1snutdj/_/ogofiqk/",
+   "videos": [
+    "h_U_p4pQosM"
+   ]
+  },
+  "reddit:ogu8vnj": {
+   "auteur": "reddit:Plenty_Attorney_6658",
+   "communaute": "r/n8n",
+   "date": 1776485314,
+   "fil": "reddit:1snqz8u",
+   "id": "reddit:ogu8vnj",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Compare it with mine. https://youtu.be/Uc7SQWyQIPA?si=xe54m2_IzueFB2bv",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1snqz8u/_/ogu8vnj/",
+   "videos": [
+    "Uc7SQWyQIPA"
+   ]
+  },
+  "reddit:oh4husp": {
+   "auteur": "reddit:Fragrant_Block2609",
+   "communaute": "r/n8n",
+   "date": 1776624499,
+   "fil": "reddit:1sptmv7",
+   "id": "reddit:oh4husp",
+   "mots": [],
+   "source": "reddit",
+   "texte": "Oh, [Upload-post](https://www.upload-post.com/?linkId=lp_144414&sourceId=broccoli&tenantId=upload-post-app) works really good and is easy to setup and maintain. \n\nIt supports posting to almost all social media platforms for free except tiktok.\nTiktok needs a paid plan for it though.\n\nHere is tutorial to configure incase you try it: https://youtu.be/h_U_p4pQosM?si=qGtENJNfXbND4vnU",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1sptmv7/_/oh4husp/",
+   "videos": [
+    "h_U_p4pQosM"
+   ]
+  },
+  "reddit:oh7xg50": {
+   "auteur": "reddit:PersonalCommercial30",
+   "communaute": "r/n8n",
+   "date": 1776669869,
+   "fil": "reddit:1sqi1hs",
+   "id": "reddit:oh7xg50",
+   "mots": [],
+   "source": "reddit",
+   "texte": "First thing, imo you should figure out what you actually want to automate. It’s way easier to learn when you have a real problem to solve.\n\nThen look at your current level or technical proficiency. n8n is great, but it has a bit of a learning curve. It’s harder at the start, but way more powerful than tools like Make or Zapier in my opinion. You could try go with make first and then n8n, I would recommend the other way cos then make will seem easier if you decided to learn it later down the line. For n8n, I’d start with their official learning stuff:\n\nCourses  \nLevel 1 (basics, UI, data, nodes, logic, scheduling) about 2 hours  \n[https://docs.n8n.io/courses/level-one/](https://docs.n8n.io/courses/level-one/)\n\nLevel 2 (data types, merging, code node, error handling) about 2 hours  \n[https://docs.n8n.io/courses/level-two/](https://docs.n8n.io/courses/level-two/)\n\nNode docs  \nWhenever you use a node, open the docs for it and keep it next to you. They explain every field and option.  \n[https://docs.n8n.io/](https://docs.n8n.io/)\n\nThis is honestly a really good habit. Don’t just copy tutorials, try to understand why each field is set.\n\nVideo courses (if you prefer watching)  \n[https://docs.n8n.io/video-courses/](https://docs.n8n.io/video-courses/)\n\nThey’ve got beginner and advanced playlists covering things like workflows, APIs, debugging, sub workflows, etc.\n\nfor more practical stuff, this video is great as well from YouTube Nick Saraev:  \n[https://www.youtube.com/watch?v=2GZ2SNX […]",
+   "titre_fil": null,
+   "type": "commentaire",
+   "url": "https://www.reddit.com/r/n8n/comments/1sqi1hs/_/oh7xg50/",
+   "videos": [
+    "2GZ2SNXWK-c"
    ]
   },
   "reddit:oh9nm21": {

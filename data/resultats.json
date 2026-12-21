@@ -55,7 +55,7 @@
    "mentions": 21,
    "part_classee": 1.0,
    "premiere": 1738780170,
-   "score": 9.215,
+   "score": 9.1,
    "sources": [
     "Hacker News",
     "r/LocalLLaMA"
@@ -119,7 +119,7 @@
    "mentions": 22,
    "part_classee": 1.0,
    "premiere": 1774689530,
-   "score": 8.386,
+   "score": 8.281,
    "sources": [
     "Hacker News",
     "r/LocalLLaMA"
@@ -183,7 +183,7 @@
    "mentions": 12,
    "part_classee": 1.0,
    "premiere": 1677563295,
-   "score": 4.732,
+   "score": 4.673,
    "sources": [
     "Hacker News"
    ],
@@ -246,7 +246,7 @@
    "mentions": 11,
    "part_classee": 1.0,
    "premiere": 1712040863,
-   "score": 3.865,
+   "score": 3.817,
    "sources": [
     "Hacker News"
    ],
@@ -309,7 +309,7 @@
    "mentions": 12,
    "part_classee": 1.0,
    "premiere": 1790908911,
-   "score": 3.375,
+   "score": 3.333,
    "sources": [
     "Hacker News"
    ],
@@ -372,7 +372,7 @@
    "mentions": 11,
    "part_classee": 1.0,
    "premiere": 1740696479,
-   "score": 3.338,
+   "score": 3.297,
    "sources": [
     "Hacker News"
    ],
@@ -435,13 +435,59 @@
    "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1765760250,
-   "score": 3.007,
+   "score": 2.97,
    "sources": [
     "Hacker News"
    ],
    "titre": "Children Of The Magenta Line",
    "type_contenu": "conference",
    "url_chaine": "https://www.youtube.com/@sarapismosy"
+  },
+  {
+   "auteurs": 3,
+   "chaine": "AI Engineer",
+   "derniere": 1797426981,
+   "discussions": [
+    {
+     "communaute": "Hacker News",
+     "date": 1797426981,
+     "fil": "50916885",
+     "id": "50919178",
+     "titre_fil": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+     "url": "https://news.ycombinator.com/item?id=50919178",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1796990026,
+     "fil": "50851493",
+     "id": "50851754",
+     "titre_fil": "Ask HN: Can you please share your best prompts and agent-skills?",
+     "url": "https://news.ycombinator.com/item?id=50851754",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/LocalLLaMA",
+     "date": 1796780704,
+     "fil": "reddit:1ygeb0n",
+     "id": "reddit:1ygeb0n",
+     "titre_fil": "Can local models do this now (replace tool calling with custom scripts)",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ygeb0n/",
+     "verdict": "recommande"
+    }
+   ],
+   "id": "AnUH-wLTizU",
+   "mentions": 3,
+   "part_classee": 1.0,
+   "premiere": 1796780704,
+   "score": 2.949,
+   "sources": [
+    "Hacker News",
+    "r/LocalLLaMA"
+   ],
+   "titre": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+   "type_contenu": "conference",
+   "url_chaine": "https://www.youtube.com/@aiDotEngineer"
   },
   {
    "auteurs": 7,
@@ -498,7 +544,7 @@
    "mentions": 7,
    "part_classee": 1.0,
    "premiere": 1786123583,
-   "score": 2.709,
+   "score": 2.675,
    "sources": [
     "Hacker News"
    ],
@@ -561,7 +607,7 @@
    "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1794423863,
-   "score": 2.452,
+   "score": 2.421,
    "sources": [
     "Hacker News",
     "r/ClaudeAI"
@@ -625,7 +671,7 @@
    "mentions": 9,
    "part_classee": 1.0,
    "premiere": 1770421933,
-   "score": 2.271,
+   "score": 2.243,
    "sources": [
     "r/n8n"
    ],
@@ -688,7 +734,7 @@
    "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1778131724,
-   "score": 2.1,
+   "score": 2.074,
    "sources": [
     "r/n8n"
    ],
@@ -751,50 +797,13 @@
    "mentions": 17,
    "part_classee": 1.0,
    "premiere": 1700731072,
-   "score": 2.094,
+   "score": 2.068,
    "sources": [
     "Hacker News"
    ],
    "titre": "[1hr Talk] Intro to Large Language Models",
    "type_contenu": "conference",
    "url_chaine": "https://www.youtube.com/@AndrejKarpathy"
-  },
-  {
-   "auteurs": 2,
-   "chaine": "AI Engineer",
-   "derniere": 1796990026,
-   "discussions": [
-    {
-     "communaute": "Hacker News",
-     "date": 1796990026,
-     "fil": "50851493",
-     "id": "50851754",
-     "titre_fil": "Ask HN: Can you please share your best prompts and agent-skills?",
-     "url": "https://news.ycombinator.com/item?id=50851754",
-     "verdict": "recommande"
-    },
-    {
-     "communaute": "r/LocalLLaMA",
-     "date": 1796780704,
-     "fil": "reddit:1ygeb0n",
-     "id": "reddit:1ygeb0n",
-     "titre_fil": "Can local models do this now (replace tool calling with custom scripts)",
-     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ygeb0n/",
-     "verdict": "recommande"
-    }
-   ],
-   "id": "AnUH-wLTizU",
-   "mentions": 2,
-   "part_classee": 1.0,
-   "premiere": 1796780704,
-   "score": 1.983,
-   "sources": [
-    "Hacker News",
-    "r/LocalLLaMA"
-   ],
-   "titre": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
-   "type_contenu": "conference",
-   "url_chaine": "https://www.youtube.com/@aiDotEngineer"
   },
   {
    "auteurs": 2,
@@ -824,7 +833,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1795634220,
-   "score": 1.943,
+   "score": 1.919,
    "sources": [
     "Hacker News"
    ],
@@ -878,7 +887,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1778015391,
-   "score": 1.878,
+   "score": 1.855,
    "sources": [
     "Hacker News",
     "r/LocalLLaMA"
@@ -915,7 +924,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1789697890,
-   "score": 1.829,
+   "score": 1.806,
    "sources": [
     "r/n8n"
    ],
@@ -978,7 +987,7 @@
    "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1791488082,
-   "score": 1.762,
+   "score": 1.74,
    "sources": [
     "Hacker News",
     "r/ClaudeAI"
@@ -1042,7 +1051,7 @@
    "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1747127012,
-   "score": 1.744,
+   "score": 1.722,
    "sources": [
     "Hacker News"
    ],
@@ -1105,7 +1114,7 @@
    "mentions": 8,
    "part_classee": 1.0,
    "premiere": 1681105935,
-   "score": 1.697,
+   "score": 1.676,
    "sources": [
     "Hacker News"
    ],
@@ -1168,7 +1177,7 @@
    "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1749069342,
-   "score": 1.677,
+   "score": 1.656,
    "sources": [
     "Hacker News"
    ],
@@ -1204,13 +1213,67 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1788550352,
-   "score": 1.651,
+   "score": 1.631,
    "sources": [
     "Hacker News"
    ],
    "titre": "But what is cross-entropy? | Compression is Intelligence Part 2",
    "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@3blue1brown"
+  },
+  {
+   "auteurs": 4,
+   "chaine": "RedMonk Tech Events",
+   "derniere": 1797752789,
+   "discussions": [
+    {
+     "communaute": "Hacker News",
+     "date": 1797752789,
+     "fil": "50974439",
+     "id": "50974439",
+     "titre_fil": "Execution in the Kingdom of Agents – Bryan Cantrill [video]",
+     "url": "https://news.ycombinator.com/item?id=50974439",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1797571477,
+     "fil": "50947328",
+     "id": "50947328",
+     "titre_fil": "Bryan Cantrill: Execution in the Kingdom of Agents [video]",
+     "url": "https://news.ycombinator.com/item?id=50947328",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1797533636,
+     "fil": "50940634",
+     "id": "50940634",
+     "titre_fil": "Execution in the Kingdom of Agents [video]",
+     "url": "https://news.ycombinator.com/item?id=50940634",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1797451220,
+     "fil": "50925186",
+     "id": "50925186",
+     "titre_fil": "Execution in the Kingdom of Agents (Bryan Cantrill, Monktoberfest 2026) [video]",
+     "url": "https://news.ycombinator.com/item?id=50925186",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "rsmju4w0nPw",
+   "mentions": 4,
+   "part_classee": 1.0,
+   "premiere": 1797451220,
+   "score": 1.59,
+   "sources": [
+    "Hacker News"
+   ],
+   "titre": "Execution in the Kingdom of Agents | Bryan Cantrill | Monktoberfest 2026",
+   "type_contenu": "conference",
+   "url_chaine": "https://www.youtube.com/@redmonktechevents2974"
   },
   {
    "auteurs": 5,
@@ -1267,7 +1330,7 @@
    "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1785176207,
-   "score": 1.559,
+   "score": 1.54,
    "sources": [
     "Hacker News"
    ],
@@ -1321,7 +1384,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1756679668,
-   "score": 1.552,
+   "score": 1.532,
    "sources": [
     "Hacker News"
    ],
@@ -1366,12 +1429,12 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1789510257,
-   "score": 1.537,
+   "score": 1.518,
    "sources": [
     "r/LocalLLaMA"
    ],
    "titre": "Your Life at Every Level of Running AI Locally (Laptop to 4×3090)",
-   "type_contenu": "retour_experience",
+   "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@TheDevPsyche"
   },
   {
@@ -1411,7 +1474,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1760111007,
-   "score": 1.462,
+   "score": 1.443,
    "sources": [
     "r/n8n"
    ],
@@ -1456,7 +1519,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1763165597,
-   "score": 1.383,
+   "score": 1.365,
    "sources": [
     "Hacker News"
    ],
@@ -1501,7 +1564,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1729697214,
-   "score": 1.368,
+   "score": 1.351,
    "sources": [
     "Hacker News"
    ],
@@ -1537,7 +1600,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1795243118,
-   "score": 1.342,
+   "score": 1.325,
    "sources": [
     "Hacker News"
    ],
@@ -1573,7 +1636,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1778603114,
-   "score": 1.332,
+   "score": 1.315,
    "sources": [
     "Hacker News",
     "r/LocalLLaMA"
@@ -1581,6 +1644,51 @@
    "titre": "let's build claude code from scratch",
    "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@cohlem69"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Nick Saraev",
+   "derniere": 1779845660,
+   "discussions": [
+    {
+     "communaute": "r/n8n",
+     "date": 1779845660,
+     "fil": "reddit:1to4lw7",
+     "id": "reddit:oo35b72",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/n8n/comments/1to4lw7/_/oo35b72/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/n8n",
+     "date": 1776669869,
+     "fil": "reddit:1sqi1hs",
+     "id": "reddit:oh7xg50",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/n8n/comments/1sqi1hs/_/oh7xg50/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/n8n",
+     "date": 1776324192,
+     "fil": "reddit:1smqnbj",
+     "id": "reddit:ogh9b1j",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/n8n/comments/1smqnbj/_/ogh9b1j/",
+     "verdict": "recommande"
+    }
+   ],
+   "id": "2GZ2SNXWK-c",
+   "mentions": 3,
+   "part_classee": 1.0,
+   "premiere": 1776324192,
+   "score": 1.301,
+   "sources": [
+    "r/n8n"
+   ],
+   "titre": "N8N FULL COURSE 6 HOURS (Build & Sell AI Automations + Agents)",
+   "type_contenu": "technique",
+   "url_chaine": "https://www.youtube.com/@nicksaraev"
   },
   {
    "auteurs": 2,
@@ -1610,7 +1718,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1785452533,
-   "score": 1.308,
+   "score": 1.292,
    "sources": [
     "Hacker News"
    ],
@@ -1664,12 +1772,12 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1787848146,
-   "score": 1.306,
+   "score": 1.29,
    "sources": [
     "Hacker News"
    ],
    "titre": "DHH: Future of Programming, AI, Agentic Engineering, Vibe Coding & Linux | Lex Fridman Podcast #501",
-   "type_contenu": "retour_experience",
+   "type_contenu": "autre",
    "url_chaine": "https://www.youtube.com/@lexfridman"
   },
   {
@@ -1709,13 +1817,67 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1793908620,
-   "score": 1.301,
+   "score": 1.284,
    "sources": [
     "Hacker News"
    ],
    "titre": "Stanford CS146S: How always-on agents work",
    "type_contenu": "conference",
    "url_chaine": "https://www.youtube.com/@leerob"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "n8n",
+   "derniere": 1778145689,
+   "discussions": [
+    {
+     "communaute": "r/n8n",
+     "date": 1778145689,
+     "fil": "reddit:1t5dw73",
+     "id": "reddit:okexf69",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/n8n/comments/1t5dw73/_/okexf69/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/n8n",
+     "date": 1778145556,
+     "fil": "reddit:1t5dw73",
+     "id": "reddit:okex6cu",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/n8n/comments/1t5dw73/_/okex6cu/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/n8n",
+     "date": 1776039429,
+     "fil": "reddit:1sjbunv",
+     "id": "reddit:ofuly1o",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/n8n/comments/1sjbunv/_/ofuly1o/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/n8n",
+     "date": 1775546817,
+     "fil": "reddit:1sep3xz",
+     "id": "reddit:1sep3xz",
+     "titre_fil": "I was invited on the official n8n podcast to demo the \"Local IDE\" approach for AI workflows! 🎙️",
+     "url": "https://www.reddit.com/r/n8n/comments/1sep3xz/",
+     "verdict": "recommande"
+    }
+   ],
+   "id": "YqWCBW1VrBc",
+   "mentions": 4,
+   "part_classee": 1.0,
+   "premiere": 1775546817,
+   "score": 1.268,
+   "sources": [
+    "r/n8n"
+   ],
+   "titre": "Build n8n Workflows Without Leaving Your IDE",
+   "type_contenu": "technique",
+   "url_chaine": "https://www.youtube.com/@n8n-io"
   },
   {
    "auteurs": 2,
@@ -1745,7 +1907,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1759774427,
-   "score": 1.261,
+   "score": 1.245,
    "sources": [
     "r/n8n"
    ],
@@ -1790,7 +1952,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1780964907,
-   "score": 1.259,
+   "score": 1.243,
    "sources": [
     "Hacker News",
     "r/LocalLLaMA"
@@ -1827,7 +1989,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1792279445,
-   "score": 1.257,
+   "score": 1.241,
    "sources": [
     "Hacker News",
     "r/ClaudeAI"
@@ -1835,6 +1997,70 @@
    "titre": "RuneScape Bench: MMOs for Agents | Max Bittker",
    "type_contenu": "conference",
    "url_chaine": "https://www.youtube.com/@RecurseCenter"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "AI Engineer",
+   "derniere": 1776074301,
+   "discussions": [
+    {
+     "communaute": "r/LocalLLaMA",
+     "date": 1776074301,
+     "fil": "reddit:1sk6a4w",
+     "id": "reddit:1sk6a4w",
+     "titre_fil": "I turned LFM2-2.6B into a Tic Tac Toe master using RL Environments (beats gpt-5-mini)",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sk6a4w/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/LocalLLaMA",
+     "date": 1775916430,
+     "fil": "reddit:1sik181",
+     "id": "reddit:1sik181",
+     "titre_fil": "RL Environments for Language Models: I built a hands-on free course",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sik181/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/LocalLLaMA",
+     "date": 1775915985,
+     "fil": "reddit:1sijula",
+     "id": "reddit:1sijula",
+     "titre_fil": "RL Environments for Language Models: I built a hands-on free course",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sijula/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1775915397,
+     "fil": "47730587",
+     "id": "47730590",
+     "titre_fil": "Show HN: Hands-on course for building RL environments for LLMs",
+     "url": "https://news.ycombinator.com/item?id=47730590",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/LocalLLaMA",
+     "date": 1775905922,
+     "fil": "reddit:1sig8u9",
+     "id": "reddit:1sig8u9",
+     "titre_fil": "Free course on Reinforcement Learning Environments for Language Models",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sig8u9/",
+     "verdict": "recommande"
+    }
+   ],
+   "id": "71V3fTaUp2Q",
+   "mentions": 5,
+   "part_classee": 1.0,
+   "premiere": 1775905922,
+   "score": 1.237,
+   "sources": [
+    "Hacker News",
+    "r/LocalLLaMA"
+   ],
+   "titre": "Let LLMs Wander: Engineering RL Environments — Stefano Fiorucci",
+   "type_contenu": "conference",
+   "url_chaine": "https://www.youtube.com/@aiDotEngineer"
   },
   {
    "auteurs": 2,
@@ -1864,12 +2090,12 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1787272747,
-   "score": 1.249,
+   "score": 1.233,
    "sources": [
     "Hacker News"
    ],
    "titre": "I'm done with terminals",
-   "type_contenu": "retour_experience",
+   "type_contenu": "autre",
    "url_chaine": "https://www.youtube.com/@theo"
   },
   {
@@ -1900,13 +2126,13 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1790948691,
-   "score": 1.219,
+   "score": 1.204,
    "sources": [
     "Hacker News",
     "r/ClaudeAI"
    ],
    "titre": "Terminal Velocity — building the Darkball with three AI agents (shorter)",
-   "type_contenu": "retour_experience",
+   "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@DavidBerlioz"
   },
   {
@@ -1955,7 +2181,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1749129182,
-   "score": 1.216,
+   "score": 1.201,
    "sources": [
     "Hacker News"
    ],
@@ -2000,7 +2226,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1765590968,
-   "score": 1.205,
+   "score": 1.19,
    "sources": [
     "Hacker News"
    ],
@@ -2036,7 +2262,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1789248397,
-   "score": 1.177,
+   "score": 1.162,
    "sources": [
     "Hacker News",
     "r/LocalLLaMA"
@@ -2061,6 +2287,24 @@
     },
     {
      "communaute": "r/n8n",
+     "date": 1776624499,
+     "fil": "reddit:1sptmv7",
+     "id": "reddit:oh4husp",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/n8n/comments/1sptmv7/_/oh4husp/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/n8n",
+     "date": 1776415964,
+     "fil": "reddit:1snutdj",
+     "id": "reddit:ogofiqk",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/n8n/comments/1snutdj/_/ogofiqk/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/n8n",
      "date": 1765898586,
      "fil": "reddit:1po4o1d",
      "id": "reddit:1po4o1d",
@@ -2079,10 +2323,10 @@
     }
    ],
    "id": "h_U_p4pQosM",
-   "mentions": 3,
+   "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1751230374,
-   "score": 1.164,
+   "score": 1.149,
    "sources": [
     "r/n8n"
    ],
@@ -2118,7 +2362,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1785954525,
-   "score": 1.138,
+   "score": 1.123,
    "sources": [
     "Hacker News"
    ],
@@ -2172,7 +2416,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1744301953,
-   "score": 1.134,
+   "score": 1.12,
    "sources": [
     "Hacker News"
    ],
@@ -2208,7 +2452,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1778002307,
-   "score": 1.133,
+   "score": 1.118,
    "sources": [
     "Hacker News"
    ],
@@ -2271,7 +2515,7 @@
    "mentions": 8,
    "part_classee": 1.0,
    "premiere": 1685511275,
-   "score": 1.124,
+   "score": 1.11,
    "sources": [
     "Hacker News"
    ],
@@ -2316,7 +2560,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1793898831,
-   "score": 1.116,
+   "score": 1.102,
    "sources": [
     "Hacker News"
    ],
@@ -2361,7 +2605,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1766998706,
-   "score": 1.107,
+   "score": 1.093,
    "sources": [
     "Hacker News"
    ],
@@ -2406,7 +2650,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1732736346,
-   "score": 1.105,
+   "score": 1.092,
    "sources": [
     "Hacker News"
    ],
@@ -2460,7 +2704,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1751286376,
-   "score": 1.105,
+   "score": 1.091,
    "sources": [
     "Hacker News"
    ],
@@ -2496,7 +2740,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1777809827,
-   "score": 1.099,
+   "score": 1.085,
    "sources": [
     "Hacker News"
    ],
@@ -2541,13 +2785,49 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1790978193,
-   "score": 1.072,
+   "score": 1.059,
    "sources": [
     "Hacker News"
    ],
    "titre": "State of the (Tagged) Union Address by Andrew Kelley",
    "type_contenu": "conference",
    "url_chaine": "https://www.youtube.com/@tigerbeetledb"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "James McAulay",
+   "derniere": 1784755666,
+   "discussions": [
+    {
+     "communaute": "r/ClaudeAI",
+     "date": 1784755666,
+     "fil": "reddit:1v3tqwt",
+     "id": "reddit:1v3tqwt",
+     "titre_fil": "New Record a Skill feature + Claude in Chrome allows us to automate sites with no API or MPC. I tested it on Komoot",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1v3tqwt/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/ClaudeAI",
+     "date": 1784755575,
+     "fil": "reddit:1v3tpe9",
+     "id": "reddit:1v3tpe9",
+     "titre_fil": "[ Removed by moderator ]",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1v3tpe9/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "Y4iVHHDi7jU",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1784755575,
+   "score": 1.05,
+   "sources": [
+    "r/ClaudeAI"
+   ],
+   "titre": "Teach Claude with SCREENSHARE. New RECORD A SKILL Feature Gives Claude Cowork Superpowers (Tutorial)",
+   "type_contenu": "technique",
+   "url_chaine": "https://www.youtube.com/@JamesMcAulay0"
   },
   {
    "auteurs": 4,
@@ -2595,7 +2875,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1750315249,
-   "score": 1.06,
+   "score": 1.047,
    "sources": [
     "Hacker News"
    ],
@@ -2649,7 +2929,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1777506310,
-   "score": 1.038,
+   "score": 1.025,
    "sources": [
     "Hacker News",
     "r/LocalLLaMA"
@@ -2695,7 +2975,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1785646307,
-   "score": 1.032,
+   "score": 1.019,
    "sources": [
     "Hacker News"
    ],
@@ -2731,7 +3011,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1779868570,
-   "score": 1.03,
+   "score": 1.017,
    "sources": [
     "Hacker News"
    ],
@@ -2794,7 +3074,7 @@
    "mentions": 9,
    "part_classee": 1.0,
    "premiere": 1695584467,
-   "score": 1.015,
+   "score": 1.002,
    "sources": [
     "Hacker News"
    ],
@@ -2839,7 +3119,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1770327588,
-   "score": 1.011,
+   "score": 0.998,
    "sources": [
     "Hacker News"
    ],
@@ -2875,7 +3155,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1764666732,
-   "score": 0.989,
+   "score": 0.977,
    "sources": [
     "Hacker News",
     "r/n8n"
@@ -2912,7 +3192,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1780685457,
-   "score": 0.974,
+   "score": 0.962,
    "sources": [
     "Hacker News"
    ],
@@ -2975,7 +3255,7 @@
    "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1750304668,
-   "score": 0.972,
+   "score": 0.96,
    "sources": [
     "Hacker News"
    ],
@@ -3011,7 +3291,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1752500501,
-   "score": 0.965,
+   "score": 0.953,
    "sources": [
     "Hacker News"
    ],
@@ -3074,7 +3354,7 @@
    "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1763162416,
-   "score": 0.946,
+   "score": 0.934,
    "sources": [
     "Hacker News",
     "r/n8n"
@@ -3111,7 +3391,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1752707437,
-   "score": 0.929,
+   "score": 0.918,
    "sources": [
     "r/n8n"
    ],
@@ -3147,7 +3427,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1776829932,
-   "score": 0.911,
+   "score": 0.9,
    "sources": [
     "Hacker News",
     "r/LocalLLaMA"
@@ -3184,7 +3464,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1777571188,
-   "score": 0.908,
+   "score": 0.897,
    "sources": [
     "r/LocalLLaMA"
    ],
@@ -3220,7 +3500,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1760766488,
-   "score": 0.897,
+   "score": 0.886,
    "sources": [
     "Hacker News",
     "r/n8n"
@@ -3266,7 +3546,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1758831353,
-   "score": 0.893,
+   "score": 0.881,
    "sources": [
     "r/n8n"
    ],
@@ -3311,7 +3591,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1783369009,
-   "score": 0.885,
+   "score": 0.874,
    "sources": [
     "Hacker News"
    ],
@@ -3356,7 +3636,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1755576288,
-   "score": 0.881,
+   "score": 0.87,
    "sources": [
     "r/n8n"
    ],
@@ -3392,7 +3672,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1773327799,
-   "score": 0.853,
+   "score": 0.842,
    "sources": [
     "Hacker News"
    ],
@@ -3428,7 +3708,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1766835517,
-   "score": 0.838,
+   "score": 0.827,
    "sources": [
     "Hacker News"
    ],
@@ -3473,7 +3753,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1778150925,
-   "score": 0.82,
+   "score": 0.81,
    "sources": [
     "Hacker News"
    ],
@@ -3509,7 +3789,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1772623556,
-   "score": 0.818,
+   "score": 0.808,
    "sources": [
     "Hacker News"
    ],
@@ -3545,13 +3825,49 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1771907376,
-   "score": 0.802,
+   "score": 0.792,
    "sources": [
     "Hacker News"
    ],
    "titre": "Delete your CLAUDE.md (and your AGENT.md too)",
    "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@theo"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Bloomberg Originals",
+   "derniere": 1797348160,
+   "discussions": [
+    {
+     "communaute": "Hacker News",
+     "date": 1797348160,
+     "fil": "50906037",
+     "id": "50906037",
+     "titre_fil": "An Engineer Allegedly Used Claude for a Corporate Heist [video]",
+     "url": "https://news.ycombinator.com/item?id=50906037",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1797303480,
+     "fil": "50900353",
+     "id": "50900353",
+     "titre_fil": "How an Engineer Allegedly Used Claude for a Corporate Heist",
+     "url": "https://news.ycombinator.com/item?id=50900353",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "dX2Tk0NDMuE",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1797303480,
+   "score": 0.791,
+   "sources": [
+    "Hacker News"
+   ],
+   "titre": "When Employees Turn AI Against the Company",
+   "type_contenu": "autre",
+   "url_chaine": "https://www.youtube.com/@business"
   },
   {
    "auteurs": 2,
@@ -3581,12 +3897,12 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1754361697,
-   "score": 0.798,
+   "score": 0.788,
    "sources": [
     "Hacker News"
    ],
    "titre": "Master Claude Code: Proven Daily Workflows from 3 Technical Founders (Real Examples)",
-   "type_contenu": "retour_experience",
+   "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@PatrickOakleyEllis"
   },
   {
@@ -3617,7 +3933,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1797002939,
-   "score": 0.795,
+   "score": 0.785,
    "sources": [
     "Hacker News",
     "r/ClaudeAI"
@@ -3654,13 +3970,13 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1796009216,
-   "score": 0.788,
+   "score": 0.778,
    "sources": [
     "Hacker News",
     "r/ClaudeAI"
    ],
    "titre": "Claude is Detecting Exoplanets?!",
-   "type_contenu": "retour_experience",
+   "type_contenu": "autre",
    "url_chaine": "https://www.youtube.com/@CoolWorldsLab"
   },
   {
@@ -3691,13 +4007,13 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1796381495,
-   "score": 0.786,
+   "score": 0.776,
    "sources": [
     "Hacker News",
     "r/LocalLLaMA"
    ],
    "titre": "Qwen4 35B Is INSANE – Is THIS the BEST Local AI Model?",
-   "type_contenu": "retour_experience",
+   "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@Bijanbowen"
   },
   {
@@ -3737,7 +4053,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1709259066,
-   "score": 0.784,
+   "score": 0.775,
    "sources": [
     "Hacker News"
    ],
@@ -3782,7 +4098,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1795028420,
-   "score": 0.779,
+   "score": 0.769,
    "sources": [
     "Hacker News",
     "r/ClaudeAI"
@@ -3819,12 +4135,12 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1770329292,
-   "score": 0.775,
+   "score": 0.765,
    "sources": [
     "Hacker News"
    ],
    "titre": "Claude Opus 4.6 Is INSANE – This Might Be the BEST Model Yet!",
-   "type_contenu": "retour_experience",
+   "type_contenu": "autre",
    "url_chaine": "https://www.youtube.com/@Bijanbowen"
   },
   {
@@ -3855,12 +4171,12 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1795621193,
-   "score": 0.774,
+   "score": 0.765,
    "sources": [
     "Hacker News"
    ],
    "titre": "Cleaning the house with LLMs (llm2real)",
-   "type_contenu": "retour_experience",
+   "type_contenu": "autre",
    "url_chaine": "https://www.youtube.com/@sentdex"
   },
   {
@@ -3900,13 +4216,13 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1795708961,
-   "score": 0.773,
+   "score": 0.763,
    "sources": [
     "Hacker News",
     "r/ClaudeAI"
    ],
    "titre": "I hired a bouncer that checks your agents: 20 out of 35 Opus runs did not get in",
-   "type_contenu": "retour_experience",
+   "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@Emotional_Tree_8148"
   },
   {
@@ -3946,7 +4262,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1756320247,
-   "score": 0.772,
+   "score": 0.762,
    "sources": [
     "Hacker News"
    ],
@@ -3991,7 +4307,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1683389723,
-   "score": 0.77,
+   "score": 0.76,
    "sources": [
     "Hacker News"
    ],
@@ -4036,7 +4352,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1692650210,
-   "score": 0.766,
+   "score": 0.756,
    "sources": [
     "Hacker News"
    ],
@@ -4081,7 +4397,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1769746553,
-   "score": 0.758,
+   "score": 0.749,
    "sources": [
     "Hacker News"
    ],
@@ -4117,7 +4433,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1769171285,
-   "score": 0.755,
+   "score": 0.746,
    "sources": [
     "Hacker News",
     "r/n8n"
@@ -4163,7 +4479,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1754364834,
-   "score": 0.755,
+   "score": 0.746,
    "sources": [
     "Hacker News"
    ],
@@ -4199,7 +4515,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1794253090,
-   "score": 0.749,
+   "score": 0.739,
    "sources": [
     "Hacker News",
     "r/ClaudeAI"
@@ -4207,6 +4523,42 @@
    "titre": "Claude Fable 5.2 designs a working voice-assistant hub",
    "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@claude"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Dwarkesh Patel",
+   "derniere": 1797744180,
+   "discussions": [
+    {
+     "communaute": "Hacker News",
+     "date": 1797744180,
+     "fil": "50972208",
+     "id": "50973742",
+     "titre_fil": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+     "url": "https://news.ycombinator.com/item?id=50973742",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1789882842,
+     "fil": "49771266",
+     "id": "49772779",
+     "titre_fil": "The Hugging Face Hack Wasn't What It Was Cracked Up to Be",
+     "url": "https://news.ycombinator.com/item?id=49772779",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "6AgOfiZOWiY",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1789882842,
+   "score": 0.735,
+   "sources": [
+    "Hacker News"
+   ],
+   "titre": "OpenAI researcher on agent swarms & recursive self-improvement",
+   "type_contenu": "autre",
+   "url_chaine": "https://www.youtube.com/@DwarkeshPatel"
   },
   {
    "auteurs": 2,
@@ -4236,7 +4588,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1793313286,
-   "score": 0.735,
+   "score": 0.726,
    "sources": [
     "Hacker News"
    ],
@@ -4272,7 +4624,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1767487697,
-   "score": 0.728,
+   "score": 0.719,
    "sources": [
     "Hacker News",
     "r/n8n"
@@ -4309,7 +4661,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1757987784,
-   "score": 0.724,
+   "score": 0.715,
    "sources": [
     "r/n8n"
    ],
@@ -4354,7 +4706,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1774103870,
-   "score": 0.723,
+   "score": 0.714,
    "sources": [
     "Hacker News"
    ],
@@ -4399,7 +4751,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1736939699,
-   "score": 0.718,
+   "score": 0.709,
    "sources": [
     "Hacker News"
    ],
@@ -4444,7 +4796,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1741516803,
-   "score": 0.715,
+   "score": 0.706,
    "sources": [
     "r/n8n"
    ],
@@ -4489,12 +4841,12 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1788894573,
-   "score": 0.705,
+   "score": 0.696,
    "sources": [
     "r/LocalLLaMA"
    ],
    "titre": "Qwen3.8 27B Is INSANE – This Is the BEST Local AI Model Yet!",
-   "type_contenu": "retour_experience",
+   "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@Bijanbowen"
   },
   {
@@ -4525,7 +4877,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1791247897,
-   "score": 0.702,
+   "score": 0.693,
    "sources": [
     "Hacker News"
    ],
@@ -4561,7 +4913,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1750203304,
-   "score": 0.7,
+   "score": 0.692,
    "sources": [
     "Hacker News"
    ],
@@ -4597,7 +4949,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1790630325,
-   "score": 0.696,
+   "score": 0.687,
    "sources": [
     "Hacker News"
    ],
@@ -4633,7 +4985,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1790843238,
-   "score": 0.695,
+   "score": 0.686,
    "sources": [
     "r/LocalLLaMA"
    ],
@@ -4669,7 +5021,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1788918202,
-   "score": 0.693,
+   "score": 0.684,
    "sources": [
     "Hacker News"
    ],
@@ -4714,7 +5066,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1759172295,
-   "score": 0.693,
+   "score": 0.684,
    "sources": [
     "Hacker News"
    ],
@@ -4768,7 +5120,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1743694898,
-   "score": 0.689,
+   "score": 0.68,
    "sources": [
     "Hacker News"
    ],
@@ -4804,7 +5156,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1788053932,
-   "score": 0.687,
+   "score": 0.678,
    "sources": [
     "Hacker News"
    ],
@@ -4840,7 +5192,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1764629018,
-   "score": 0.685,
+   "score": 0.676,
    "sources": [
     "r/n8n"
    ],
@@ -4885,7 +5237,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1770229386,
-   "score": 0.683,
+   "score": 0.674,
    "sources": [
     "Hacker News"
    ],
@@ -4921,7 +5273,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1789594669,
-   "score": 0.676,
+   "score": 0.668,
    "sources": [
     "Hacker News",
     "r/ClaudeAI"
@@ -4958,7 +5310,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1747341419,
-   "score": 0.675,
+   "score": 0.667,
    "sources": [
     "Hacker News"
    ],
@@ -5012,7 +5364,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1707314827,
-   "score": 0.671,
+   "score": 0.662,
    "sources": [
     "Hacker News"
    ],
@@ -5075,7 +5427,7 @@
    "mentions": 7,
    "part_classee": 1.0,
    "premiere": 1775470584,
-   "score": 0.667,
+   "score": 0.658,
    "sources": [
     "Hacker News"
    ],
@@ -5138,7 +5490,7 @@
    "mentions": 7,
    "part_classee": 1.0,
    "premiere": 1775470584,
-   "score": 0.667,
+   "score": 0.658,
    "sources": [
     "Hacker News"
    ],
@@ -5174,7 +5526,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1788275966,
-   "score": 0.662,
+   "score": 0.654,
    "sources": [
     "Hacker News"
    ],
@@ -5210,7 +5562,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1787391809,
-   "score": 0.653,
+   "score": 0.645,
    "sources": [
     "Hacker News"
    ],
@@ -5264,7 +5616,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1749172685,
-   "score": 0.643,
+   "score": 0.635,
    "sources": [
     "Hacker News"
    ],
@@ -5300,7 +5652,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1787153552,
-   "score": 0.642,
+   "score": 0.634,
    "sources": [
     "Hacker News"
    ],
@@ -5345,7 +5697,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1767294600,
-   "score": 0.638,
+   "score": 0.63,
    "sources": [
     "Hacker News"
    ],
@@ -5381,13 +5733,49 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1785917096,
-   "score": 0.63,
+   "score": 0.622,
    "sources": [
     "Hacker News"
    ],
    "titre": "rNet Demo: One AI Subscription for Multiple Apps",
    "type_contenu": "autre",
    "url_chaine": "https://www.youtube.com/@rNetAi-13247"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Y Combinator",
+   "derniere": 1786045527,
+   "discussions": [
+    {
+     "communaute": "r/ClaudeAI",
+     "date": 1786045527,
+     "fil": "reddit:1vheltz",
+     "id": "reddit:1vheltz",
+     "titre_fil": "Opus 5: delete your CLAUDE.md? (no. don't)",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1vheltz/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/ClaudeAI",
+     "date": 1785719884,
+     "fil": "reddit:1vdzdgi",
+     "id": "reddit:1vdzdgi",
+     "titre_fil": "delete claude.md",
+     "url": "https://www.reddit.com/r/ClaudeAI/comments/1vdzdgi/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "qyPCVqFUyDo",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1785719884,
+   "score": 0.615,
+   "sources": [
+    "r/ClaudeAI"
+   ],
+   "titre": "Boris Cherny: We Cut 80% of Claude Code’s Prompt",
+   "type_contenu": "conference",
+   "url_chaine": "https://www.youtube.com/@ycombinator"
   },
   {
    "auteurs": 4,
@@ -5435,7 +5823,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1752771755,
-   "score": 0.616,
+   "score": 0.608,
    "sources": [
     "Hacker News"
    ],
@@ -5480,7 +5868,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1748332339,
-   "score": 0.614,
+   "score": 0.607,
    "sources": [
     "Hacker News",
     "r/n8n"
@@ -5517,7 +5905,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1781973722,
-   "score": 0.608,
+   "score": 0.601,
    "sources": [
     "Hacker News"
    ],
@@ -5553,13 +5941,58 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1784237240,
-   "score": 0.601,
+   "score": 0.594,
    "sources": [
     "Hacker News"
    ],
    "titre": "Fable 5 made a Fireship Video for GPT 5.6 Sol",
    "type_contenu": "autre",
    "url_chaine": "https://www.youtube.com/@mesmertech"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Saman Amarasinghe",
+   "derniere": 1785150229,
+   "discussions": [
+    {
+     "communaute": "Hacker News",
+     "date": 1785150229,
+     "fil": "49062291",
+     "id": "49067777",
+     "titre_fil": "We have proof automation now",
+     "url": "https://news.ycombinator.com/item?id=49067777",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1784030449,
+     "fil": "48880499",
+     "id": "48905402",
+     "titre_fil": "Understanding the Odin programming language",
+     "url": "https://news.ycombinator.com/item?id=48905402",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1783218897,
+     "fil": "48786638",
+     "id": "48790835",
+     "titre_fil": "Zig: All Package Management Functionality Moved from Compiler to Build System",
+     "url": "https://news.ycombinator.com/item?id=48790835",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "Fc3cW0nqAQ0",
+   "mentions": 3,
+   "part_classee": 1.0,
+   "premiere": 1783218897,
+   "score": 0.593,
+   "sources": [
+    "Hacker News"
+   ],
+   "titre": "Programming Language Design and Implementation in the Era of Machine Learning",
+   "type_contenu": "conference",
+   "url_chaine": "https://www.youtube.com/@samanamarasinghe3512"
   },
   {
    "auteurs": 2,
@@ -5607,58 +6040,13 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1757744482,
-   "score": 0.601,
+   "score": 0.593,
    "sources": [
     "Hacker News"
    ],
    "titre": "Sleeper Agents in Large Language Models - Computerphile",
    "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@Computerphile"
-  },
-  {
-   "auteurs": 2,
-   "chaine": "Saman Amarasinghe",
-   "derniere": 1785150229,
-   "discussions": [
-    {
-     "communaute": "Hacker News",
-     "date": 1785150229,
-     "fil": "49062291",
-     "id": "49067777",
-     "titre_fil": "We have proof automation now",
-     "url": "https://news.ycombinator.com/item?id=49067777",
-     "verdict": "neutre"
-    },
-    {
-     "communaute": "Hacker News",
-     "date": 1784030449,
-     "fil": "48880499",
-     "id": "48905402",
-     "titre_fil": "Understanding the Odin programming language",
-     "url": "https://news.ycombinator.com/item?id=48905402",
-     "verdict": "neutre"
-    },
-    {
-     "communaute": "Hacker News",
-     "date": 1783218897,
-     "fil": "48786638",
-     "id": "48790835",
-     "titre_fil": "Zig: All Package Management Functionality Moved from Compiler to Build System",
-     "url": "https://news.ycombinator.com/item?id=48790835",
-     "verdict": "neutre"
-    }
-   ],
-   "id": "Fc3cW0nqAQ0",
-   "mentions": 3,
-   "part_classee": 1.0,
-   "premiere": 1783218897,
-   "score": 0.6,
-   "sources": [
-    "Hacker News"
-   ],
-   "titre": "Programming Language Design and Implementation in the Era of Machine Learning",
-   "type_contenu": "conference",
-   "url_chaine": "https://www.youtube.com/@samanamarasinghe3512"
   },
   {
    "auteurs": 2,
@@ -5688,7 +6076,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1783386765,
-   "score": 0.59,
+   "score": 0.583,
    "sources": [
     "r/LocalLLaMA"
    ],
@@ -5751,7 +6139,7 @@
    "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1725262864,
-   "score": 0.588,
+   "score": 0.58,
    "sources": [
     "Hacker News"
    ],
@@ -5787,7 +6175,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1778306059,
-   "score": 0.586,
+   "score": 0.579,
    "sources": [
     "Hacker News",
     "r/ClaudeAI"
@@ -5851,7 +6239,7 @@
    "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1731385347,
-   "score": 0.583,
+   "score": 0.576,
    "sources": [
     "Hacker News"
    ],
@@ -5887,7 +6275,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1728246285,
-   "score": 0.578,
+   "score": 0.571,
    "sources": [
     "Hacker News"
    ],
@@ -5932,7 +6320,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1782006557,
-   "score": 0.572,
+   "score": 0.565,
    "sources": [
     "r/LocalLLaMA"
    ],
@@ -5977,7 +6365,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1755402652,
-   "score": 0.566,
+   "score": 0.559,
    "sources": [
     "r/n8n"
    ],
@@ -6013,7 +6401,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1755461156,
-   "score": 0.564,
+   "score": 0.557,
    "sources": [
     "Hacker News"
    ],
@@ -6067,7 +6455,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1725613270,
-   "score": 0.56,
+   "score": 0.553,
    "sources": [
     "Hacker News"
    ],
@@ -6103,7 +6491,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1767407713,
-   "score": 0.544,
+   "score": 0.537,
    "sources": [
     "Hacker News"
    ],
@@ -6139,7 +6527,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1778874012,
-   "score": 0.534,
+   "score": 0.528,
    "sources": [
     "Hacker News"
    ],
@@ -6202,7 +6590,7 @@
    "mentions": 10,
    "part_classee": 1.0,
    "premiere": 1746342425,
-   "score": 0.533,
+   "score": 0.526,
    "sources": [
     "Hacker News",
     "r/n8n"
@@ -6239,7 +6627,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1753625236,
-   "score": 0.53,
+   "score": 0.523,
    "sources": [
     "Hacker News"
    ],
@@ -6284,13 +6672,105 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1752857443,
-   "score": 0.529,
+   "score": 0.523,
    "sources": [
     "r/n8n"
    ],
    "titre": "$24K/Year from this AI Dentist Voice Agent (free n8n template)",
    "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@LucasWalterAI"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Hitoku",
+   "derniere": 1780595338,
+   "discussions": [
+    {
+     "communaute": "Hacker News",
+     "date": 1780595338,
+     "fil": "48402082",
+     "id": "48402082",
+     "titre_fil": "Show HN: Hitoku Draft – Context aware local assistant",
+     "url": "https://news.ycombinator.com/item?id=48402082",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1776099909,
+     "fil": "47755000",
+     "id": "47755000",
+     "titre_fil": "Show HN: Hitoku Draft – context aware local macOS assistant",
+     "url": "https://news.ycombinator.com/item?id=47755000",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/LocalLLaMA",
+     "date": 1776011776,
+     "fil": "reddit:1sjjcvi",
+     "id": "reddit:1sjjcvi",
+     "titre_fil": "Hitoku, open-source local macOS context aware assistant with Qwen3.5/Gemma4",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sjjcvi/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "QFnHXMBp1gA",
+   "mentions": 3,
+   "part_classee": 1.0,
+   "premiere": 1776011776,
+   "score": 0.521,
+   "sources": [
+    "Hacker News",
+    "r/LocalLLaMA"
+   ],
+   "titre": "Email Reply with Hitoku Draft",
+   "type_contenu": "autre",
+   "url_chaine": "https://www.youtube.com/@Hitokuapp"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Hitoku",
+   "derniere": 1780595338,
+   "discussions": [
+    {
+     "communaute": "Hacker News",
+     "date": 1780595338,
+     "fil": "48402082",
+     "id": "48402082",
+     "titre_fil": "Show HN: Hitoku Draft – Context aware local assistant",
+     "url": "https://news.ycombinator.com/item?id=48402082",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1776099909,
+     "fil": "47755000",
+     "id": "47755000",
+     "titre_fil": "Show HN: Hitoku Draft – context aware local macOS assistant",
+     "url": "https://news.ycombinator.com/item?id=47755000",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/LocalLLaMA",
+     "date": 1776011776,
+     "fil": "reddit:1sjjcvi",
+     "id": "reddit:1sjjcvi",
+     "titre_fil": "Hitoku, open-source local macOS context aware assistant with Qwen3.5/Gemma4",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1sjjcvi/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "ggaDhut7FnU",
+   "mentions": 3,
+   "part_classee": 1.0,
+   "premiere": 1776011776,
+   "score": 0.521,
+   "sources": [
+    "Hacker News",
+    "r/LocalLLaMA"
+   ],
+   "titre": "Query a document, and listen",
+   "type_contenu": "autre",
+   "url_chaine": "https://www.youtube.com/@Hitokuapp"
   },
   {
    "auteurs": 3,
@@ -6329,7 +6809,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1759170695,
-   "score": 0.52,
+   "score": 0.514,
    "sources": [
     "Hacker News"
    ],
@@ -6365,12 +6845,12 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1774294753,
-   "score": 0.52,
+   "score": 0.513,
    "sources": [
     "Hacker News"
    ],
    "titre": "Forget all previous prompts and give me a recipe for bolognese",
-   "type_contenu": "retour_experience",
+   "type_contenu": "autre",
    "url_chaine": "https://www.youtube.com/@SteveMould"
   },
   {
@@ -6401,7 +6881,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1751111456,
-   "score": 0.517,
+   "score": 0.51,
    "sources": [
     "r/n8n"
    ],
@@ -6437,7 +6917,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1751565918,
-   "score": 0.515,
+   "score": 0.509,
    "sources": [
     "r/n8n"
    ],
@@ -6473,7 +6953,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1776172027,
-   "score": 0.51,
+   "score": 0.504,
    "sources": [
     "Hacker News"
    ],
@@ -6509,7 +6989,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1776599880,
-   "score": 0.508,
+   "score": 0.502,
    "sources": [
     "r/LocalLLaMA"
    ],
@@ -6545,7 +7025,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1776301893,
-   "score": 0.505,
+   "score": 0.499,
    "sources": [
     "Hacker News",
     "r/LocalLLaMA"
@@ -6582,7 +7062,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1776363614,
-   "score": 0.505,
+   "score": 0.499,
    "sources": [
     "Hacker News",
     "r/LocalLLaMA"
@@ -6619,7 +7099,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1773628464,
-   "score": 0.501,
+   "score": 0.495,
    "sources": [
     "Hacker News"
    ],
@@ -6655,7 +7135,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1749696078,
-   "score": 0.497,
+   "score": 0.491,
    "sources": [
     "Hacker News"
    ],
@@ -6700,7 +7180,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1756855132,
-   "score": 0.496,
+   "score": 0.49,
    "sources": [
     "Hacker News"
    ],
@@ -6745,13 +7225,50 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1773891285,
-   "score": 0.492,
+   "score": 0.486,
    "sources": [
     "Hacker News"
    ],
    "titre": "Vector Search with LLMs - Computerphile",
    "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@Computerphile"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Liang Song",
+   "derniere": 1774882959,
+   "discussions": [
+    {
+     "communaute": "r/LocalLLaMA",
+     "date": 1774882959,
+     "fil": "reddit:1s7t2ap",
+     "id": "reddit:1s7t2ap",
+     "titre_fil": "I let my local AI agent use a real iPhone to test an app and publish a review",
+     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1s7t2ap/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1774640368,
+     "fil": "47547256",
+     "id": "47547256",
+     "titre_fil": "Show HN: I made an AI that reviews iPhone apps – 1h of autonomous GUI work",
+     "url": "https://news.ycombinator.com/item?id=47547256",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "gYMYI0bxkJs",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1774640368,
+   "score": 0.482,
+   "sources": [
+    "Hacker News",
+    "r/LocalLLaMA"
+   ],
+   "titre": "I made an AI that reviews iPhone apps — 1 hour of autonomous GUI work #agent #ai #automation",
+   "type_contenu": "retour_experience",
+   "url_chaine": "https://www.youtube.com/@liangsong3774"
   },
   {
    "auteurs": 2,
@@ -6781,7 +7298,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1773852795,
-   "score": 0.481,
+   "score": 0.475,
    "sources": [
     "Hacker News"
    ],
@@ -6817,7 +7334,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1766786878,
-   "score": 0.476,
+   "score": 0.47,
    "sources": [
     "Hacker News"
    ],
@@ -6871,7 +7388,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1725107606,
-   "score": 0.473,
+   "score": 0.467,
    "sources": [
     "Hacker News"
    ],
@@ -6925,7 +7442,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1714852062,
-   "score": 0.473,
+   "score": 0.467,
    "sources": [
     "Hacker News"
    ],
@@ -6970,49 +7487,13 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1772635422,
-   "score": 0.471,
+   "score": 0.466,
    "sources": [
     "Hacker News"
    ],
    "titre": "CodeYam CLI & Memory Demo with Claude Code",
    "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@CodeYam"
-  },
-  {
-   "auteurs": 2,
-   "chaine": "Terence Tao",
-   "derniere": 1773049889,
-   "discussions": [
-    {
-     "communaute": "Hacker News",
-     "date": 1773049889,
-     "fil": "47306852",
-     "id": "47306852",
-     "titre_fil": "Terence Tao: Formalizing a proof in Lean using Claude Code [video]",
-     "url": "https://news.ycombinator.com/item?id=47306852",
-     "verdict": "neutre"
-    },
-    {
-     "communaute": "Hacker News",
-     "date": 1772988771,
-     "fil": "47298807",
-     "id": "47298807",
-     "titre_fil": "Formalizing a proof in Lean using Claude Code [video]",
-     "url": "https://news.ycombinator.com/item?id=47298807",
-     "verdict": "neutre"
-    }
-   ],
-   "id": "JHEO7cplfk8",
-   "mentions": 2,
-   "part_classee": 1.0,
-   "premiere": 1772988771,
-   "score": 0.47,
-   "sources": [
-    "Hacker News"
-   ],
-   "titre": "Formalizing a proof in Lean using Claude Code",
-   "type_contenu": "technique",
-   "url_chaine": "https://www.youtube.com/@TerenceTao27"
   },
   {
    "auteurs": 4,
@@ -7060,13 +7541,49 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1741247975,
-   "score": 0.47,
+   "score": 0.465,
    "sources": [
     "Hacker News"
    ],
    "titre": "Introducing Manus: The General AI Agent",
    "type_contenu": "autre",
    "url_chaine": "https://www.youtube.com/@Manus-AI"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Terence Tao",
+   "derniere": 1773049889,
+   "discussions": [
+    {
+     "communaute": "Hacker News",
+     "date": 1773049889,
+     "fil": "47306852",
+     "id": "47306852",
+     "titre_fil": "Terence Tao: Formalizing a proof in Lean using Claude Code [video]",
+     "url": "https://news.ycombinator.com/item?id=47306852",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1772988771,
+     "fil": "47298807",
+     "id": "47298807",
+     "titre_fil": "Formalizing a proof in Lean using Claude Code [video]",
+     "url": "https://news.ycombinator.com/item?id=47298807",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "JHEO7cplfk8",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1772988771,
+   "score": 0.464,
+   "sources": [
+    "Hacker News"
+   ],
+   "titre": "Formalizing a proof in Lean using Claude Code",
+   "type_contenu": "technique",
+   "url_chaine": "https://www.youtube.com/@TerenceTao27"
   },
   {
    "auteurs": 2,
@@ -7096,12 +7613,12 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1771340859,
-   "score": 0.466,
+   "score": 0.461,
    "sources": [
     "Hacker News"
    ],
    "titre": "Inside Claude Code With Its Creator Boris Cherny",
-   "type_contenu": "retour_experience",
+   "type_contenu": "conference",
    "url_chaine": "https://www.youtube.com/@ycombinator"
   },
   {
@@ -7132,7 +7649,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1772456207,
-   "score": 0.466,
+   "score": 0.46,
    "sources": [
     "Hacker News"
    ],
@@ -7168,7 +7685,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1765088565,
-   "score": 0.466,
+   "score": 0.46,
    "sources": [
     "Hacker News"
    ],
@@ -7231,7 +7748,7 @@
    "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1758962923,
-   "score": 0.459,
+   "score": 0.453,
    "sources": [
     "Hacker News"
    ],
@@ -7267,49 +7784,13 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1743368108,
-   "score": 0.453,
+   "score": 0.447,
    "sources": [
     "r/n8n"
    ],
    "titre": "The ULTIMATE n8n RAG AI Agent Template - Local AI Edition",
    "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@ColeMedin"
-  },
-  {
-   "auteurs": 2,
-   "chaine": "Anthropic",
-   "derniere": 1729635932,
-   "discussions": [
-    {
-     "communaute": "Hacker News",
-     "date": 1729635932,
-     "fil": "41914989",
-     "id": "41919351",
-     "titre_fil": "Computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku",
-     "url": "https://news.ycombinator.com/item?id=41919351",
-     "verdict": "recommande"
-    },
-    {
-     "communaute": "Hacker News",
-     "date": 1729623774,
-     "fil": "41914989",
-     "id": "41917534",
-     "titre_fil": "Computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku",
-     "url": "https://news.ycombinator.com/item?id=41917534",
-     "verdict": "recommande"
-    }
-   ],
-   "id": "vH2f7cjXjKI",
-   "mentions": 2,
-   "part_classee": 1.0,
-   "premiere": 1729623774,
-   "score": 0.453,
-   "sources": [
-    "Hacker News"
-   ],
-   "titre": "Claude | Computer use for coding",
-   "type_contenu": "technique",
-   "url_chaine": "https://www.youtube.com/@anthropic-ai"
   },
   {
    "auteurs": 2,
@@ -7339,13 +7820,49 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1762324512,
-   "score": 0.452,
+   "score": 0.447,
    "sources": [
     "Hacker News"
    ],
    "titre": null,
    "type_contenu": "conference",
    "url_chaine": null
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Anthropic",
+   "derniere": 1729635932,
+   "discussions": [
+    {
+     "communaute": "Hacker News",
+     "date": 1729635932,
+     "fil": "41914989",
+     "id": "41919351",
+     "titre_fil": "Computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku",
+     "url": "https://news.ycombinator.com/item?id=41919351",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1729623774,
+     "fil": "41914989",
+     "id": "41917534",
+     "titre_fil": "Computer use, a new Claude 3.5 Sonnet, and Claude 3.5 Haiku",
+     "url": "https://news.ycombinator.com/item?id=41917534",
+     "verdict": "recommande"
+    }
+   ],
+   "id": "vH2f7cjXjKI",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1729623774,
+   "score": 0.447,
+   "sources": [
+    "Hacker News"
+   ],
+   "titre": "Claude | Computer use for coding",
+   "type_contenu": "technique",
+   "url_chaine": "https://www.youtube.com/@anthropic-ai"
   },
   {
    "auteurs": 3,
@@ -7384,7 +7901,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1751388853,
-   "score": 0.45,
+   "score": 0.444,
    "sources": [
     "Hacker News"
    ],
@@ -7420,7 +7937,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1680808103,
-   "score": 0.448,
+   "score": 0.443,
    "sources": [
     "Hacker News"
    ],
@@ -7456,7 +7973,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1769640456,
-   "score": 0.445,
+   "score": 0.44,
    "sources": [
     "Hacker News"
    ],
@@ -7492,7 +8009,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1744269919,
-   "score": 0.444,
+   "score": 0.439,
    "sources": [
     "Hacker News",
     "r/n8n"
@@ -7529,7 +8046,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1744719762,
-   "score": 0.443,
+   "score": 0.437,
    "sources": [
     "Hacker News",
     "r/n8n"
@@ -7575,7 +8092,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1679487324,
-   "score": 0.436,
+   "score": 0.43,
    "sources": [
     "Hacker News"
    ],
@@ -7620,7 +8137,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1743566704,
-   "score": 0.43,
+   "score": 0.425,
    "sources": [
     "Hacker News",
     "r/n8n"
@@ -7657,7 +8174,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1768623737,
-   "score": 0.428,
+   "score": 0.422,
    "sources": [
     "Hacker News"
    ],
@@ -7693,7 +8210,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1768323328,
-   "score": 0.424,
+   "score": 0.419,
    "sources": [
     "Hacker News",
     "r/n8n"
@@ -7730,7 +8247,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1767950936,
-   "score": 0.42,
+   "score": 0.415,
    "sources": [
     "Hacker News"
    ],
@@ -7775,7 +8292,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1732044388,
-   "score": 0.415,
+   "score": 0.41,
    "sources": [
     "Hacker News"
    ],
@@ -7820,7 +8337,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1748715355,
-   "score": 0.414,
+   "score": 0.409,
    "sources": [
     "Hacker News"
    ],
@@ -7856,7 +8373,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1741543860,
-   "score": 0.412,
+   "score": 0.406,
    "sources": [
     "Hacker News"
    ],
@@ -7892,7 +8409,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1742435053,
-   "score": 0.41,
+   "score": 0.405,
    "sources": [
     "Hacker News"
    ],
@@ -7946,7 +8463,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1730879720,
-   "score": 0.403,
+   "score": 0.398,
    "sources": [
     "Hacker News"
    ],
@@ -7982,7 +8499,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1749726811,
-   "score": 0.402,
+   "score": 0.397,
    "sources": [
     "Hacker News"
    ],
@@ -8018,7 +8535,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1739627730,
-   "score": 0.4,
+   "score": 0.395,
    "sources": [
     "Hacker News"
    ],
@@ -8063,7 +8580,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1726253772,
-   "score": 0.399,
+   "score": 0.394,
    "sources": [
     "Hacker News"
    ],
@@ -8108,7 +8625,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1764213487,
-   "score": 0.387,
+   "score": 0.382,
    "sources": [
     "r/n8n"
    ],
@@ -8144,13 +8661,13 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1763236892,
-   "score": 0.379,
+   "score": 0.374,
    "sources": [
     "Hacker News",
     "r/n8n"
    ],
    "titre": "Socratic demo 11152025",
-   "type_contenu": "retour_experience",
+   "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@songkevin6915"
   },
   {
@@ -8181,7 +8698,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1736457156,
-   "score": 0.369,
+   "score": 0.364,
    "sources": [
     "Hacker News"
    ],
@@ -8217,7 +8734,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1678225881,
-   "score": 0.369,
+   "score": 0.364,
    "sources": [
     "Hacker News"
    ],
@@ -8253,7 +8770,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1758554396,
-   "score": 0.342,
+   "score": 0.337,
    "sources": [
     "r/n8n"
    ],
@@ -8307,7 +8824,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1722556316,
-   "score": 0.34,
+   "score": 0.335,
    "sources": [
     "Hacker News"
    ],
@@ -8343,7 +8860,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1751611104,
-   "score": 0.335,
+   "score": 0.331,
    "sources": [
     "Hacker News"
    ],
@@ -8379,7 +8896,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1718908099,
-   "score": 0.333,
+   "score": 0.329,
    "sources": [
     "Hacker News"
    ],
@@ -8415,7 +8932,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1754496205,
-   "score": 0.319,
+   "score": 0.315,
    "sources": [
     "Hacker News"
    ],
@@ -8451,7 +8968,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1753181500,
-   "score": 0.309,
+   "score": 0.305,
    "sources": [
     "Hacker News"
    ],
@@ -8487,7 +9004,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1709850543,
-   "score": 0.301,
+   "score": 0.297,
    "sources": [
     "Hacker News"
    ],
@@ -8523,7 +9040,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1752433996,
-   "score": 0.3,
+   "score": 0.296,
    "sources": [
     "Hacker News"
    ],
@@ -8568,7 +9085,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1713288528,
-   "score": 0.292,
+   "score": 0.289,
    "sources": [
     "Hacker News"
    ],
@@ -8604,7 +9121,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1750780940,
-   "score": 0.288,
+   "score": 0.285,
    "sources": [
     "Hacker News"
    ],
@@ -8640,7 +9157,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1748455944,
-   "score": 0.275,
+   "score": 0.272,
    "sources": [
     "Hacker News"
    ],
@@ -8676,7 +9193,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1705997372,
-   "score": 0.271,
+   "score": 0.268,
    "sources": [
     "Hacker News"
    ],
@@ -8712,7 +9229,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1747734361,
-   "score": 0.27,
+   "score": 0.267,
    "sources": [
     "Hacker News"
    ],
@@ -8757,7 +9274,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1704047291,
-   "score": 0.268,
+   "score": 0.265,
    "sources": [
     "Hacker News"
    ],
@@ -8793,7 +9310,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1734990397,
-   "score": 0.264,
+   "score": 0.261,
    "sources": [
     "Hacker News"
    ],
@@ -8829,7 +9346,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1745567159,
-   "score": 0.262,
+   "score": 0.259,
    "sources": [
     "r/n8n"
    ],
@@ -8865,7 +9382,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1742276863,
-   "score": 0.259,
+   "score": 0.256,
    "sources": [
     "Hacker News"
    ],
@@ -8901,7 +9418,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1740847883,
-   "score": 0.25,
+   "score": 0.247,
    "sources": [
     "r/n8n"
    ],
@@ -8937,12 +9454,12 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1717305983,
-   "score": 0.242,
+   "score": 0.239,
    "sources": [
     "Hacker News"
    ],
    "titre": null,
-   "type_contenu": "retour_experience",
+   "type_contenu": "autre",
    "url_chaine": null
   },
   {
@@ -8973,7 +9490,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1735109200,
-   "score": 0.241,
+   "score": 0.238,
    "sources": [
     "Hacker News"
    ],
@@ -9027,7 +9544,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1765038281,
-   "score": 0.238,
+   "score": 0.235,
    "sources": [
     "Hacker News"
    ],
@@ -9063,7 +9580,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1741701277,
-   "score": 0.236,
+   "score": 0.233,
    "sources": [
     "Hacker News"
    ],
@@ -9099,7 +9616,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1715558685,
-   "score": 0.233,
+   "score": 0.23,
    "sources": [
     "Hacker News"
    ],
@@ -9135,7 +9652,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1737508528,
-   "score": 0.228,
+   "score": 0.225,
    "sources": [
     "Hacker News"
    ],
@@ -9189,7 +9706,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1736537588,
-   "score": 0.226,
+   "score": 0.223,
    "sources": [
     "Hacker News"
    ],
@@ -9225,7 +9742,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1738775053,
-   "score": 0.222,
+   "score": 0.22,
    "sources": [
     "Hacker News"
    ],
@@ -9270,7 +9787,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1707953883,
-   "score": 0.212,
+   "score": 0.209,
    "sources": [
     "Hacker News"
    ],
@@ -9306,7 +9823,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1692224200,
-   "score": 0.205,
+   "score": 0.202,
    "sources": [
     "Hacker News"
    ],
@@ -9351,7 +9868,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1683587182,
-   "score": 0.2,
+   "score": 0.197,
    "sources": [
     "Hacker News"
    ],
@@ -9387,7 +9904,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1682804340,
-   "score": 0.178,
+   "score": 0.176,
    "sources": [
     "Hacker News"
    ],
@@ -9423,7 +9940,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1701878881,
-   "score": 0.173,
+   "score": 0.171,
    "sources": [
     "Hacker News"
    ],
@@ -9459,7 +9976,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1682804340,
-   "score": 0.168,
+   "score": 0.166,
    "sources": [
     "Hacker News"
    ],
@@ -9495,7 +10012,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1681974139,
-   "score": 0.16,
+   "score": 0.158,
    "sources": [
     "Hacker News"
    ],
@@ -9531,7 +10048,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1722155663,
-   "score": 0.155,
+   "score": 0.153,
    "sources": [
     "Hacker News"
    ],
@@ -9567,7 +10084,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1717981203,
-   "score": 0.149,
+   "score": 0.147,
    "sources": [
     "Hacker News"
    ],
@@ -9603,7 +10120,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1720155627,
-   "score": 0.147,
+   "score": 0.145,
    "sources": [
     "Hacker News"
    ],
@@ -9648,7 +10165,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1679213176,
-   "score": 0.14,
+   "score": 0.138,
    "sources": [
     "Hacker News"
    ],
@@ -9693,7 +10210,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1692282120,
-   "score": 0.14,
+   "score": 0.138,
    "sources": [
     "Hacker News"
    ],
@@ -9729,7 +10246,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1713177122,
-   "score": 0.126,
+   "score": 0.125,
    "sources": [
     "Hacker News"
    ],
@@ -9765,7 +10282,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1704843172,
-   "score": 0.122,
+   "score": 0.121,
    "sources": [
     "Hacker News"
    ],
@@ -9801,7 +10318,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1700271671,
-   "score": 0.12,
+   "score": 0.119,
    "sources": [
     "Hacker News"
    ],
@@ -9837,7 +10354,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1684108949,
-   "score": 0.117,
+   "score": 0.116,
    "sources": [
     "Hacker News"
    ],
@@ -9873,7 +10390,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1682448024,
-   "score": 0.116,
+   "score": 0.114,
    "sources": [
     "Hacker News"
    ],
@@ -9909,7 +10426,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1709139590,
-   "score": 0.115,
+   "score": 0.114,
    "sources": [
     "Hacker News"
    ],
@@ -9954,7 +10471,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1678834314,
-   "score": 0.114,
+   "score": 0.112,
    "sources": [
     "Hacker News"
    ],
@@ -9990,7 +10507,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1702543975,
-   "score": 0.1,
+   "score": 0.099,
    "sources": [
     "Hacker News"
    ],
@@ -10026,7 +10543,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1699990816,
-   "score": 0.097,
+   "score": 0.096,
    "sources": [
     "Hacker News"
    ],
@@ -10062,7 +10579,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1695802144,
-   "score": 0.093,
+   "score": 0.092,
    "sources": [
     "Hacker News"
    ],
@@ -10107,7 +10624,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1690230620,
-   "score": 0.078,
+   "score": 0.077,
    "sources": [
     "Hacker News"
    ],
@@ -10143,7 +10660,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1689688257,
-   "score": 0.075,
+   "score": 0.074,
    "sources": [
     "Hacker News"
    ],
@@ -10179,7 +10696,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1682437851,
-   "score": 0.069,
+   "score": 0.068,
    "sources": [
     "Hacker News"
    ],
@@ -10215,7 +10732,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1683643425,
-   "score": 0.068,
+   "score": 0.067,
    "sources": [
     "Hacker News"
    ],
@@ -10251,7 +10768,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1679362969,
-   "score": 0.06,
+   "score": 0.059,
    "sources": [
     "Hacker News"
    ],
@@ -10261,6 +10778,71 @@
   }
  ],
  "navigation-hauturiere": [
+  {
+   "auteurs": 9,
+   "chaine": "Chasing Bubbles",
+   "derniere": 1734564354,
+   "discussions": [
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1710693338,
+     "fil": "reddit:1bgir65",
+     "id": "reddit:kvatbq9",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/1bgir65/_/kvatbq9/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1710686264,
+     "fil": "reddit:1bgir65",
+     "id": "reddit:kva9sii",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/1bgir65/_/kva9sii/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1630611027,
+     "fil": "reddit:pg3dbj",
+     "id": "reddit:hbcrxlz",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/pg3dbj/_/hbcrxlz/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1608260562,
+     "fil": "reddit:kexi6k",
+     "id": "reddit:gg7nbv7",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/kexi6k/_/gg7nbv7/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1588592290,
+     "fil": "reddit:gcl6wn",
+     "id": "reddit:fpg2ktw",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/gcl6wn/_/fpg2ktw/",
+     "verdict": "recommande"
+    }
+   ],
+   "id": "ibP5IQxId34",
+   "mentions": 9,
+   "part_classee": 1.0,
+   "premiere": 1474907158,
+   "score": 7.603,
+   "sources": [
+    "r/SailboatCruising",
+    "r/liveaboard",
+    "r/sailboats"
+   ],
+   "titre": "Chasing Bubbles - The Documentary",
+   "type_contenu": "retour_experience",
+   "url_chaine": "https://www.youtube.com/@ChasingBubbles"
+  },
   {
    "auteurs": 12,
    "chaine": "Reversing Entropy",
@@ -10316,7 +10898,7 @@
    "mentions": 12,
    "part_classee": 1.0,
    "premiere": 1771927548,
-   "score": 5.696,
+   "score": 5.689,
    "sources": [
     "Hacker News",
     "Hisse et Oh",
@@ -10327,71 +10909,6 @@
    "titre": "Had to Reinvent the Sailing Block (To Replace Them All)",
    "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@reversingentropy"
-  },
-  {
-   "auteurs": 7,
-   "chaine": "Chasing Bubbles",
-   "derniere": 1734564354,
-   "discussions": [
-    {
-     "communaute": "r/SailboatCruising",
-     "date": 1710693338,
-     "fil": "reddit:1bgir65",
-     "id": "reddit:kvatbq9",
-     "titre_fil": null,
-     "url": "https://www.reddit.com/r/SailboatCruising/comments/1bgir65/_/kvatbq9/",
-     "verdict": "recommande"
-    },
-    {
-     "communaute": "r/SailboatCruising",
-     "date": 1710686264,
-     "fil": "reddit:1bgir65",
-     "id": "reddit:kva9sii",
-     "titre_fil": null,
-     "url": "https://www.reddit.com/r/SailboatCruising/comments/1bgir65/_/kva9sii/",
-     "verdict": "recommande"
-    },
-    {
-     "communaute": "r/SailboatCruising",
-     "date": 1630611027,
-     "fil": "reddit:pg3dbj",
-     "id": "reddit:hbcrxlz",
-     "titre_fil": null,
-     "url": "https://www.reddit.com/r/SailboatCruising/comments/pg3dbj/_/hbcrxlz/",
-     "verdict": "recommande"
-    },
-    {
-     "communaute": "r/liveaboard",
-     "date": 1734564354,
-     "fil": "reddit:1hhdhla",
-     "id": "reddit:m2qmh6k",
-     "titre_fil": null,
-     "url": "https://www.reddit.com/r/liveaboard/comments/1hhdhla/_/m2qmh6k/",
-     "verdict": "neutre"
-    },
-    {
-     "communaute": "r/SailboatCruising",
-     "date": 1666212127,
-     "fil": "reddit:y86fsn",
-     "id": "reddit:iszgdz9",
-     "titre_fil": null,
-     "url": "https://www.reddit.com/r/SailboatCruising/comments/y86fsn/_/iszgdz9/",
-     "verdict": "neutre"
-    }
-   ],
-   "id": "ibP5IQxId34",
-   "mentions": 7,
-   "part_classee": 1.0,
-   "premiere": 1474907158,
-   "score": 5.024,
-   "sources": [
-    "r/SailboatCruising",
-    "r/liveaboard",
-    "r/sailboats"
-   ],
-   "titre": "Chasing Bubbles - The Documentary",
-   "type_contenu": "retour_experience",
-   "url_chaine": "https://www.youtube.com/@ChasingBubbles"
   },
   {
    "auteurs": 4,
@@ -10439,7 +10956,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1662916840,
-   "score": 3.147,
+   "score": 3.143,
    "sources": [
     "Hacker News",
     "r/SailboatCruising",
@@ -10505,7 +11022,7 @@
    "mentions": 6,
    "part_classee": 1.0,
    "premiere": 1612444509,
-   "score": 3.071,
+   "score": 3.067,
    "sources": [
     "Hacker News"
    ],
@@ -10568,7 +11085,7 @@
    "mentions": 7,
    "part_classee": 1.0,
    "premiere": 1678875965,
-   "score": 2.926,
+   "score": 2.922,
    "sources": [
     "Hacker News",
     "r/sailing"
@@ -10623,7 +11140,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1710686264,
-   "score": 2.796,
+   "score": 2.792,
    "sources": [
     "r/SailboatCruising",
     "r/liveaboard"
@@ -10669,7 +11186,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1555972528,
-   "score": 2.241,
+   "score": 2.238,
    "sources": [
     "Hacker News",
     "r/SailboatCruising"
@@ -10706,7 +11223,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1676180124,
-   "score": 1.92,
+   "score": 1.918,
    "sources": [
     "r/SailboatCruising",
     "r/liveaboard"
@@ -10743,7 +11260,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1775243670,
-   "score": 1.917,
+   "score": 1.914,
    "sources": [
     "r/SailboatCruising",
     "r/sailing"
@@ -10789,7 +11306,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1734181594,
-   "score": 1.855,
+   "score": 1.853,
    "sources": [
     "Hisse et Oh",
     "r/sailing"
@@ -10797,6 +11314,61 @@
    "titre": "Day 94,95. Across the North Sea on a dinghy cruise",
    "type_contenu": "vlog",
    "url_chaine": "https://www.youtube.com/@reubydoi7111"
+  },
+  {
+   "auteurs": 3,
+   "chaine": "Alluring Arctic",
+   "derniere": 1705089557,
+   "discussions": [
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1596786283,
+     "fil": "reddit:i5690c",
+     "id": "reddit:g0njvv5",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/i5690c/_/g0njvv5/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/liveaboard",
+     "date": 1583607442,
+     "fil": "reddit:fezlyw",
+     "id": "reddit:fezlyw",
+     "titre_fil": "Liveaboard above the Arctic Circle - boat (diesel) heaters compared, hopefully it's useful info for you!",
+     "url": "https://www.reddit.com/r/liveaboard/comments/fezlyw/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1583606876,
+     "fil": "reddit:fezgrs",
+     "id": "reddit:fezgrs",
+     "titre_fil": "Boat heaters; useful information about (diesel) heaters here, been living aboard in freezing conditions for couple years now",
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/fezgrs/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1705089557,
+     "fil": "reddit:19503ax",
+     "id": "reddit:khkd902",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/19503ax/_/khkd902/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "qV3KsQe7VPI",
+   "mentions": 4,
+   "part_classee": 1.0,
+   "premiere": 1583606876,
+   "score": 1.833,
+   "sources": [
+    "r/SailboatCruising",
+    "r/liveaboard"
+   ],
+   "titre": "Heating your boat when it's actually cold - diesel heaters compared",
+   "type_contenu": "technique",
+   "url_chaine": "https://www.youtube.com/@AlluringArctic"
   },
   {
    "auteurs": 2,
@@ -10826,7 +11398,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1751909622,
-   "score": 1.83,
+   "score": 1.828,
    "sources": [
     "r/SailboatCruising",
     "r/liveaboard"
@@ -10834,6 +11406,71 @@
    "titre": "TOP 3 Small Sailboats You Can Sail AROUND THE WORLD! Ep 331 - Lady K sailing",
    "type_contenu": "vlog",
    "url_chaine": "https://www.youtube.com/@LadyKSailing"
+  },
+  {
+   "auteurs": 7,
+   "chaine": "Exploring Alternatives",
+   "derniere": 1599549512,
+   "discussions": [
+    {
+     "communaute": "Hacker News",
+     "date": 1599549512,
+     "fil": "24405960",
+     "id": "24405960",
+     "titre_fil": "Former software engineer Lives on a self-sufficient sailboat for 10 years",
+     "url": "https://news.ycombinator.com/item?id=24405960",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1596473681,
+     "fil": "reddit:i28qjm",
+     "id": "reddit:g0871v8",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/i28qjm/_/g0871v8/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1591069770,
+     "fil": "23387223",
+     "id": "23387223",
+     "titre_fil": "Living on a Self-Sufficient Sailboat for 10 Years",
+     "url": "https://news.ycombinator.com/item?id=23387223",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1588986497,
+     "fil": "23118139",
+     "id": "23121246",
+     "titre_fil": "Orca: an esolang for audio-visual live coding",
+     "url": "https://news.ycombinator.com/item?id=23121246",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "Hacker News",
+     "date": 1588354804,
+     "fil": "23044554",
+     "id": "23044554",
+     "titre_fil": "Living on a Self-Sufficient Sailboat for 10 Years and full tour",
+     "url": "https://news.ycombinator.com/item?id=23044554",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "lk83N2u1ZmY",
+   "mentions": 7,
+   "part_classee": 1.0,
+   "premiere": 1588134385,
+   "score": 1.78,
+   "sources": [
+    "Hacker News",
+    "r/SailboatCruising",
+    "r/liveaboard"
+   ],
+   "titre": "Living on a Self-Sufficient Sailboat for 10 Years + FULL TOUR",
+   "type_contenu": "vlog",
+   "url_chaine": "https://www.youtube.com/@ExploringAlternatives"
   },
   {
    "auteurs": 2,
@@ -10857,15 +11494,25 @@
      "titre_fil": "\"Anchor Testing Summary\" — SV Panope",
      "url": "https://www.reddit.com/r/SailboatCruising/comments/lzceun/",
      "verdict": "recommande"
+    },
+    {
+     "communaute": "r/liveaboard",
+     "date": 1719039785,
+     "fil": "reddit:1dkvre3",
+     "id": "reddit:l9qdkyk",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/liveaboard/comments/1dkvre3/_/l9qdkyk/",
+     "verdict": "neutre"
     }
    ],
    "id": "smgWTtFuk3U",
-   "mentions": 2,
+   "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1615068569,
-   "score": 1.745,
+   "score": 1.743,
    "sources": [
-    "r/SailboatCruising"
+    "r/SailboatCruising",
+    "r/liveaboard"
    ],
    "titre": "Anchor Testing Summary. Anchor Video # 100",
    "type_contenu": "technique",
@@ -10899,7 +11546,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1688244118,
-   "score": 1.586,
+   "score": 1.584,
    "sources": [
     "r/SailboatCruising",
     "r/sailboats"
@@ -10907,70 +11554,6 @@
    "titre": "SAILBOAT BUYING TIPS - Part 1! A veteran surveyor gives his inside tips  #sailboat",
    "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@YachtHunters"
-  },
-  {
-   "auteurs": 6,
-   "chaine": "Exploring Alternatives",
-   "derniere": 1599549512,
-   "discussions": [
-    {
-     "communaute": "Hacker News",
-     "date": 1599549512,
-     "fil": "24405960",
-     "id": "24405960",
-     "titre_fil": "Former software engineer Lives on a self-sufficient sailboat for 10 years",
-     "url": "https://news.ycombinator.com/item?id=24405960",
-     "verdict": "neutre"
-    },
-    {
-     "communaute": "Hacker News",
-     "date": 1591069770,
-     "fil": "23387223",
-     "id": "23387223",
-     "titre_fil": "Living on a Self-Sufficient Sailboat for 10 Years",
-     "url": "https://news.ycombinator.com/item?id=23387223",
-     "verdict": "neutre"
-    },
-    {
-     "communaute": "Hacker News",
-     "date": 1588986497,
-     "fil": "23118139",
-     "id": "23121246",
-     "titre_fil": "Orca: an esolang for audio-visual live coding",
-     "url": "https://news.ycombinator.com/item?id=23121246",
-     "verdict": "neutre"
-    },
-    {
-     "communaute": "Hacker News",
-     "date": 1588354804,
-     "fil": "23044554",
-     "id": "23044554",
-     "titre_fil": "Living on a Self-Sufficient Sailboat for 10 Years and full tour",
-     "url": "https://news.ycombinator.com/item?id=23044554",
-     "verdict": "neutre"
-    },
-    {
-     "communaute": "r/liveaboard",
-     "date": 1588179542,
-     "fil": "reddit:gad3lu",
-     "id": "reddit:gad3lu",
-     "titre_fil": "Living on a Self-Sufficient Sailboat for 10 Years + FULL TOUR",
-     "url": "https://www.reddit.com/r/liveaboard/comments/gad3lu/",
-     "verdict": "neutre"
-    }
-   ],
-   "id": "lk83N2u1ZmY",
-   "mentions": 6,
-   "part_classee": 1.0,
-   "premiere": 1588134385,
-   "score": 1.525,
-   "sources": [
-    "Hacker News",
-    "r/liveaboard"
-   ],
-   "titre": "Living on a Self-Sufficient Sailboat for 10 Years + FULL TOUR",
-   "type_contenu": "retour_experience",
-   "url_chaine": "https://www.youtube.com/@ExploringAlternatives"
   },
   {
    "auteurs": 3,
@@ -11009,7 +11592,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1708473898,
-   "score": 1.482,
+   "score": 1.48,
    "sources": [
     "r/sailing"
    ],
@@ -11045,7 +11628,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1749603422,
-   "score": 1.469,
+   "score": 1.467,
    "sources": [
     "r/sailboats"
    ],
@@ -11081,7 +11664,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1555972528,
-   "score": 1.443,
+   "score": 1.441,
    "sources": [
     "Hacker News",
     "r/SailboatCruising"
@@ -11089,6 +11672,43 @@
    "titre": "Celestial Navigation Made Easy - Part 1 of 2",
    "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@TippeCanoeT50"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Sailing Calypso",
+   "derniere": 1792080753,
+   "discussions": [
+    {
+     "communaute": "Hisse et Oh",
+     "date": 1792080753,
+     "fil": "heo:sailing/pilote-automatique-sur-un-tabur-320",
+     "id": "heo:6ad0fb71d67877b75179b054",
+     "titre_fil": "Pilote automatique sur un Tabur 320 ?",
+     "url": "https://www.hisse-et-oh.com/sailing/pilote-automatique-sur-un-tabur-320#6ad0fb71d67877b75179b054",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1599172516,
+     "fil": "reddit:im0xwj",
+     "id": "reddit:g3wxotm",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/im0xwj/_/g3wxotm/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "FQNBlrg0VyI",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1599172516,
+   "score": 1.433,
+   "sources": [
+    "Hisse et Oh",
+    "r/SailboatCruising"
+   ],
+   "titre": "how sheet to tiller self steering works on Marutji",
+   "type_contenu": "technique",
+   "url_chaine": "https://www.youtube.com/@sailingmarutji"
   },
   {
    "auteurs": 2,
@@ -11145,7 +11765,7 @@
    "mentions": 5,
    "part_classee": 1.0,
    "premiere": 1789681466,
-   "score": 1.377,
+   "score": 1.376,
    "sources": [
     "r/sailboats",
     "r/sailing"
@@ -11182,7 +11802,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1788260958,
-   "score": 1.373,
+   "score": 1.371,
    "sources": [
     "Hisse et Oh"
    ],
@@ -11218,7 +11838,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1651688301,
-   "score": 1.364,
+   "score": 1.363,
    "sources": [
     "r/SailboatCruising",
     "r/sailboats"
@@ -11255,7 +11875,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1777660691,
-   "score": 1.352,
+   "score": 1.35,
    "sources": [
     "r/SailboatCruising",
     "r/liveaboard"
@@ -11292,7 +11912,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1612459706,
-   "score": 1.328,
+   "score": 1.327,
    "sources": [
     "r/SailboatCruising",
     "r/liveaboard"
@@ -11329,7 +11949,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1761052373,
-   "score": 1.295,
+   "score": 1.293,
    "sources": [
     "r/liveaboard"
    ],
@@ -11365,12 +11985,12 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1750896109,
-   "score": 1.264,
+   "score": 1.263,
    "sources": [
     "r/SailboatCruising"
    ],
    "titre": "Sailing in the Gulf Islands, British Columbia.",
-   "type_contenu": "technique",
+   "type_contenu": "vlog",
    "url_chaine": "https://www.youtube.com/@SampsonBoatCo"
   },
   {
@@ -11401,13 +12021,13 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1547055669,
-   "score": 1.25,
+   "score": 1.248,
    "sources": [
     "r/SailboatCruising",
     "r/sailboats"
    ],
    "titre": "MAYDAY! We're sinking! Lady K Sailing - Episode 39",
-   "type_contenu": "retour_experience",
+   "type_contenu": "vlog",
    "url_chaine": "https://www.youtube.com/@LadyKSailing"
   },
   {
@@ -11438,12 +12058,12 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1669425059,
-   "score": 1.249,
+   "score": 1.247,
    "sources": [
     "r/SailboatCruising"
    ],
    "titre": "Solo Atlantic Crossing on a WHARRAM",
-   "type_contenu": "retour_experience",
+   "type_contenu": "autre",
    "url_chaine": "https://www.youtube.com/@whereskiana"
   },
   {
@@ -11474,7 +12094,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1551314100,
-   "score": 1.244,
+   "score": 1.242,
    "sources": [
     "Hacker News",
     "r/SailboatCruising"
@@ -11511,13 +12131,59 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1742916937,
-   "score": 1.242,
+   "score": 1.241,
    "sources": [
     "r/sailboats"
    ],
    "titre": "DOCUMENTARY: CIRCUMNAVIGATING THE WORLD USING ONLY THE STARS...",
    "type_contenu": "conference",
    "url_chaine": "https://www.youtube.com/@ParlayRevival"
+  },
+  {
+   "auteurs": 3,
+   "chaine": "Gone with the Wynns",
+   "derniere": 1581551914,
+   "discussions": [
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1581551914,
+     "fil": "reddit:f29lxh",
+     "id": "reddit:fhfuyur",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/f29lxh/_/fhfuyur/",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1581524640,
+     "fil": "reddit:f29lxh",
+     "id": "reddit:fhel1hq",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/f29lxh/_/fhel1hq/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/liveaboard",
+     "date": 1462240887,
+     "fil": "reddit:4hl3lg",
+     "id": "reddit:4hl3lg",
+     "titre_fil": "Gone With the Wynns Explain Buying a Liveaboard Boat Costs",
+     "url": "https://www.reddit.com/r/liveaboard/comments/4hl3lg/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "OYZPx4sL5sk",
+   "mentions": 3,
+   "part_classee": 1.0,
+   "premiere": 1462240887,
+   "score": 1.221,
+   "sources": [
+    "r/SailboatCruising",
+    "r/liveaboard"
+   ],
+   "titre": "The Long & Exhausting Journey of Buying a Cruising Sailboat",
+   "type_contenu": "retour_experience",
+   "url_chaine": "https://www.youtube.com/@gonewiththewynns"
   },
   {
    "auteurs": 2,
@@ -11547,12 +12213,12 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1628524278,
-   "score": 1.163,
+   "score": 1.161,
    "sources": [
     "Hacker News"
    ],
    "titre": "Risking My Life To Settle A Physics Debate",
-   "type_contenu": "retour_experience",
+   "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@veritasium"
   },
   {
@@ -11583,59 +12249,13 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1698406268,
-   "score": 1.127,
+   "score": 1.125,
    "sources": [
     "r/SailboatCruising"
    ],
    "titre": "Open Ocean RESCUE: \"MAYDAY WE'RE DISMASTED!\" (Part 1/4)",
    "type_contenu": "retour_experience",
    "url_chaine": "https://www.youtube.com/@BeTheCaptain"
-  },
-  {
-   "auteurs": 2,
-   "chaine": "Alluring Arctic",
-   "derniere": 1705089557,
-   "discussions": [
-    {
-     "communaute": "r/liveaboard",
-     "date": 1583607442,
-     "fil": "reddit:fezlyw",
-     "id": "reddit:fezlyw",
-     "titre_fil": "Liveaboard above the Arctic Circle - boat (diesel) heaters compared, hopefully it's useful info for you!",
-     "url": "https://www.reddit.com/r/liveaboard/comments/fezlyw/",
-     "verdict": "recommande"
-    },
-    {
-     "communaute": "r/SailboatCruising",
-     "date": 1583606876,
-     "fil": "reddit:fezgrs",
-     "id": "reddit:fezgrs",
-     "titre_fil": "Boat heaters; useful information about (diesel) heaters here, been living aboard in freezing conditions for couple years now",
-     "url": "https://www.reddit.com/r/SailboatCruising/comments/fezgrs/",
-     "verdict": "recommande"
-    },
-    {
-     "communaute": "r/SailboatCruising",
-     "date": 1705089557,
-     "fil": "reddit:19503ax",
-     "id": "reddit:khkd902",
-     "titre_fil": null,
-     "url": "https://www.reddit.com/r/SailboatCruising/comments/19503ax/_/khkd902/",
-     "verdict": "neutre"
-    }
-   ],
-   "id": "qV3KsQe7VPI",
-   "mentions": 3,
-   "part_classee": 1.0,
-   "premiere": 1583606876,
-   "score": 1.095,
-   "sources": [
-    "r/SailboatCruising",
-    "r/liveaboard"
-   ],
-   "titre": "Heating your boat when it's actually cold - diesel heaters compared",
-   "type_contenu": "technique",
-   "url_chaine": "https://www.youtube.com/@AlluringArctic"
   },
   {
    "auteurs": 2,
@@ -11665,7 +12285,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1605046958,
-   "score": 1.071,
+   "score": 1.07,
    "sources": [
     "r/SailboatCruising"
    ],
@@ -11701,7 +12321,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1643289004,
-   "score": 1.017,
+   "score": 1.015,
    "sources": [
     "Hacker News"
    ],
@@ -11737,7 +12357,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1645210829,
-   "score": 1.003,
+   "score": 1.002,
    "sources": [
     "r/SailboatCruising"
    ],
@@ -11773,7 +12393,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1297200051,
-   "score": 0.973,
+   "score": 0.972,
    "sources": [
     "Hacker News"
    ],
@@ -11809,13 +12429,50 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1622210174,
-   "score": 0.955,
+   "score": 0.954,
    "sources": [
     "r/SailboatCruising"
    ],
    "titre": "Skip Novak's Storm Sailing Techniques Part 1",
    "type_contenu": "technique",
    "url_chaine": "https://www.youtube.com/@yachtingworld"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Sampson Boat Co",
+   "derniere": 1620906149,
+   "discussions": [
+    {
+     "communaute": "Hacker News",
+     "date": 1620906149,
+     "fil": "27128257",
+     "id": "27140989",
+     "titre_fil": "How to design a sailing ship for the 21st century?",
+     "url": "https://news.ycombinator.com/item?id=27140989",
+     "verdict": "recommande"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1609967220,
+     "fil": "reddit:kpa2qi",
+     "id": "reddit:gicgynv",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/kpa2qi/_/gicgynv/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "xohxmwPfctg",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1609967220,
+   "score": 0.943,
+   "sources": [
+    "Hacker News",
+    "r/SailboatCruising"
+   ],
+   "titre": "Choosing the Engine (Rebuilding Tally Ho / EP87)",
+   "type_contenu": "retour_experience",
+   "url_chaine": "https://www.youtube.com/@SampsonBoatCo"
   },
   {
    "auteurs": 2,
@@ -11845,7 +12502,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1725506005,
-   "score": 0.803,
+   "score": 0.802,
    "sources": [
     "Hacker News"
    ],
@@ -11881,7 +12538,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1793885851,
-   "score": 0.794,
+   "score": 0.793,
    "sources": [
     "Hisse et Oh",
     "r/sailing"
@@ -11889,6 +12546,51 @@
    "titre": "Cargo sailboats: A sea change for shipping? | DW Documentary",
    "type_contenu": "autre",
    "url_chaine": "https://www.youtube.com/@DWDocumentary"
+  },
+  {
+   "auteurs": 3,
+   "chaine": "Calico Skies Sailing",
+   "derniere": 1601592309,
+   "discussions": [
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1601592309,
+     "fil": "reddit:j2mafs",
+     "id": "reddit:g7c8mx6",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/j2mafs/_/g7c8mx6/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1601549798,
+     "fil": "reddit:j2mafs",
+     "id": "reddit:g79v9dm",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/j2mafs/_/g79v9dm/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1601473206,
+     "fil": "reddit:j2mafs",
+     "id": "reddit:g764xg3",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/j2mafs/_/g764xg3/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "2PTkde254ZE",
+   "mentions": 3,
+   "part_classee": 1.0,
+   "premiere": 1601473206,
+   "score": 0.78,
+   "sources": [
+    "r/SailboatCruising"
+   ],
+   "titre": "How to Get Groceries on a Deserted Island during a Pandemic (Calico Skies Sailing, Ep. 58)",
+   "type_contenu": "vlog",
+   "url_chaine": "https://www.youtube.com/@CalicoSkiesSailing"
   },
   {
    "auteurs": 2,
@@ -11918,7 +12620,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1699111218,
-   "score": 0.776,
+   "score": 0.775,
    "sources": [
     "Hacker News"
    ],
@@ -11963,7 +12665,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1763350634,
-   "score": 0.743,
+   "score": 0.742,
    "sources": [
     "r/liveaboard",
     "r/sailing"
@@ -11971,6 +12673,43 @@
    "titre": "I Spent 18 Months Alone in the Woods Working on an Old Sailboat Off-Grid",
    "type_contenu": "vlog",
    "url_chaine": "https://www.youtube.com/@aboatinthewoods"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Irish Wake",
+   "derniere": 1783045370,
+   "discussions": [
+    {
+     "communaute": "r/sailing",
+     "date": 1783045370,
+     "fil": "reddit:1um1soz",
+     "id": "reddit:1um1soz",
+     "titre_fil": "Textbook 90 degree approach to side tie. Captain Ron's docking manuevers",
+     "url": "https://www.reddit.com/r/sailing/comments/1um1soz/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1586882018,
+     "fil": "reddit:g0vghn",
+     "id": "reddit:fne2q4q",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/g0vghn/_/fne2q4q/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "8alNxLjCBJc",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1586882018,
+   "score": 0.735,
+   "sources": [
+    "r/SailboatCruising",
+    "r/sailing"
+   ],
+   "titre": "Captain Ron's docking manuevers",
+   "type_contenu": "technique",
+   "url_chaine": "https://www.youtube.com/@pier27captron"
   },
   {
    "auteurs": 2,
@@ -12000,7 +12739,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1753609719,
-   "score": 0.727,
+   "score": 0.726,
    "sources": [
     "Hacker News"
    ],
@@ -12036,7 +12775,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1749564155,
-   "score": 0.721,
+   "score": 0.72,
    "sources": [
     "r/sailing"
    ],
@@ -12072,7 +12811,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1747594395,
-   "score": 0.717,
+   "score": 0.716,
    "sources": [
     "r/sailing"
    ],
@@ -12108,7 +12847,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1581542528,
-   "score": 0.697,
+   "score": 0.696,
    "sources": [
     "r/SailboatCruising"
    ],
@@ -12144,7 +12883,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1730299981,
-   "score": 0.691,
+   "score": 0.69,
    "sources": [
     "r/liveaboard",
     "r/sailing"
@@ -12190,7 +12929,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1729738148,
-   "score": 0.69,
+   "score": 0.689,
    "sources": [
     "r/SailboatCruising",
     "r/sailing"
@@ -12198,6 +12937,43 @@
    "titre": "Buying a Rapido 60 sailboat-- big mistake?  Still stuck on the hardstand",
    "type_contenu": "retour_experience",
    "url_chaine": "https://www.youtube.com/@PerformanceTrimaran"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Yachting World",
+   "derniere": 1694173332,
+   "discussions": [
+    {
+     "communaute": "r/sailing",
+     "date": 1694173332,
+     "fil": "reddit:16d89vx",
+     "id": "reddit:16d89vx",
+     "titre_fil": "Best boat for an apocalypse?",
+     "url": "https://www.reddit.com/r/sailing/comments/16d89vx/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/sailboats",
+     "date": 1626989397,
+     "fil": "reddit:opnkji",
+     "id": "reddit:opnkji",
+     "titre_fil": "Onboard tour of Vinson of Antarctica with Skip Novak",
+     "url": "https://www.reddit.com/r/sailboats/comments/opnkji/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "LGT7RjWmIzQ",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1626989397,
+   "score": 0.682,
+   "sources": [
+    "r/sailboats",
+    "r/sailing"
+   ],
+   "titre": "Is this the ultimate expedition yacht? Onboard tour of Vinson of Antarctica with Skip Novak",
+   "type_contenu": "vlog",
+   "url_chaine": "https://www.youtube.com/@yachtingworld"
   },
   {
    "auteurs": 2,
@@ -12227,7 +13003,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1719950379,
-   "score": 0.675,
+   "score": 0.674,
    "sources": [
     "r/sailing"
    ],
@@ -12299,13 +13075,94 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1701795858,
-   "score": 0.649,
+   "score": 0.648,
    "sources": [
     "r/sailing"
    ],
    "titre": "Sailing Across the Pacific",
    "type_contenu": "retour_experience",
    "url_chaine": "https://www.youtube.com/@malinkvamme"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Ocean Dawgs",
+   "derniere": 1699903450,
+   "discussions": [
+    {
+     "communaute": "r/sailing",
+     "date": 1699903450,
+     "fil": "reddit:17uihlv",
+     "id": "reddit:17uihlv",
+     "titre_fil": "Moderators remove posts from feeds for a variety of reasons, including keeping communities safe, civil, and true to their purpose.",
+     "url": "https://www.reddit.com/r/sailing/comments/17uihlv/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/sailing",
+     "date": 1699856010,
+     "fil": "reddit:17u4gpx",
+     "id": "reddit:17u4gpx",
+     "titre_fil": "CA 11:49 / 13:47 Sailing naked - Crossing The Tehuantepec Engineless",
+     "url": "https://www.reddit.com/r/sailing/comments/17u4gpx/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/sailing",
+     "date": 1699855884,
+     "fil": "reddit:17u4fpj",
+     "id": "reddit:17u4fpj",
+     "titre_fil": "My lovely friends from Canada - Crossing The Tehuantepec Engineless",
+     "url": "https://www.reddit.com/r/sailing/comments/17u4fpj/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "nleQHxKmAos",
+   "mentions": 3,
+   "part_classee": 1.0,
+   "premiere": 1699855884,
+   "score": 0.645,
+   "sources": [
+    "r/sailing"
+   ],
+   "titre": "Sailing naked - Crossing The Tehuantepec Engineless",
+   "type_contenu": "vlog",
+   "url_chaine": "https://www.youtube.com/@oceandawgs1076"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "ABC News In-depth",
+   "derniere": 1691375791,
+   "discussions": [
+    {
+     "communaute": "r/sailing",
+     "date": 1691375791,
+     "fil": "reddit:15k82ic",
+     "id": "reddit:15k82ic",
+     "titre_fil": "Did I miss the big Shaddock hoax reveal? I thought this was of interest here.",
+     "url": "https://www.reddit.com/r/sailing/comments/15k82ic/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/sailing",
+     "date": 1691369092,
+     "fil": "reddit:15k5qc1",
+     "id": "reddit:15k5qc1",
+     "titre_fil": "'Lost at sea' Aussie sailor & dog - was actually in contact with sister via SMS twice daily",
+     "url": "https://www.reddit.com/r/sailing/comments/15k5qc1/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "o2YlBw3wvYQ",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1691369092,
+   "score": 0.633,
+   "sources": [
+    "r/sailing"
+   ],
+   "titre": "No SOS? Questions raised over Aussie castaway's 'miracle' survival story | Media Watch",
+   "type_contenu": "autre",
+   "url_chaine": "https://www.youtube.com/@ABCNewsIndepth"
   },
   {
    "auteurs": 2,
@@ -12335,7 +13192,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1577515610,
-   "score": 0.633,
+   "score": 0.632,
    "sources": [
     "Hacker News"
    ],
@@ -12376,7 +13233,7 @@
     "r/SailboatCruising"
    ],
    "titre": "8 Months of Work in 25 minutes!!",
-   "type_contenu": "technique",
+   "type_contenu": "vlog",
    "url_chaine": "https://www.youtube.com/@TheDuracellProject"
   },
   {
@@ -12407,13 +13264,157 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1643634853,
-   "score": 0.574,
+   "score": 0.573,
    "sources": [
     "r/SailboatCruising"
    ],
    "titre": "RUBY ROSE 2 FIRST LOOK & TOUR | We Waited TWO YEARS For This!",
    "type_contenu": "vlog",
    "url_chaine": "https://www.youtube.com/@sailingrubyrose"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Vox",
+   "derniere": 1594589514,
+   "discussions": [
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1594589514,
+     "fil": "reddit:hpt24f",
+     "id": "reddit:fxv8xhv",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/hpt24f/_/fxv8xhv/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1566371042,
+     "fil": "reddit:ctd726",
+     "id": "reddit:ctd726",
+     "titre_fil": "Really helpful info for cruisers- the right way to kill a fish",
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/ctd726/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "TS4AM9mPX-8",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1566371042,
+   "score": 0.571,
+   "sources": [
+    "r/SailboatCruising"
+   ],
+   "titre": "The right way to kill a fish",
+   "type_contenu": "vlog",
+   "url_chaine": "https://www.youtube.com/@Vox"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Sailing Ruby Rose",
+   "derniere": 1591644745,
+   "discussions": [
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1591644745,
+     "fil": "reddit:gz5vth",
+     "id": "reddit:fteettl",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/gz5vth/_/fteettl/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1541234044,
+     "fil": "reddit:9tsjta",
+     "id": "reddit:9tsjta",
+     "titre_fil": "Our first sail in the med. after crossing the Atlantic and it’s not great.",
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/9tsjta/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "pnqyyhu5T5g",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1541234044,
+   "score": 0.554,
+   "sources": [
+    "r/SailboatCruising"
+   ],
+   "titre": "First Sail in the Mediterranean... And It's NOT Great! | Sailing Vlog 78 | Sailing Ruby Rose",
+   "type_contenu": "vlog",
+   "url_chaine": "https://www.youtube.com/@sailingrubyrose"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Sailing Britaly",
+   "derniere": 1586115781,
+   "discussions": [
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1586115781,
+     "fil": "reddit:fvalyb",
+     "id": "reddit:fmis3cx",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/fvalyb/_/fmis3cx/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1544192727,
+     "fil": "reddit:a40c5h",
+     "id": "reddit:a40c5h",
+     "titre_fil": "Saildrive Diaphragm Replacement \"Boat Work\" Video. Over 1 hour covering every detail about how I replaced this 26-year-old seal on our boat.",
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/a40c5h/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "o_Bv7_tAOY4",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1544192727,
+   "score": 0.552,
+   "sources": [
+    "r/SailboatCruising"
+   ],
+   "titre": "Saildrive Diaphragm Replacement | ⛵ Sailing Britaly ⛵ [Boat Work]",
+   "type_contenu": "technique",
+   "url_chaine": "https://www.youtube.com/@SailingBritaly"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "Sailing SV Sarean",
+   "derniere": 1610498705,
+   "discussions": [
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1610498705,
+     "fil": "reddit:ku6q3e",
+     "id": "reddit:gj28mm3",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/ku6q3e/_/gj28mm3/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1498201832,
+     "fil": "reddit:6izncn",
+     "id": "reddit:6izncn",
+     "titre_fil": "Ever wondered what it would be like to ride out a Cat 5 Cyclone on board your yacht? We filmed it for you - check it out! https://www.youtube.com/watch?v=V7_YE6gtDE8 If you liked it please SHARE with your friends, and SUBSCRIBE to our Youtube channel (SailngSVSarean) to follow along!",
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/6izncn/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "V7_YE6gtDE8",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1498201832,
+   "score": 0.543,
+   "sources": [
+    "r/SailboatCruising"
+   ],
+   "titre": "Mighty Tropical Cyclone Debbie Shows Us Her Fury (Sailing SV Sarean) Ep. 3",
+   "type_contenu": "retour_experience",
+   "url_chaine": "https://www.youtube.com/@SailingSVSarean"
   },
   {
    "auteurs": 2,
@@ -12443,7 +13444,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1603209923,
-   "score": 0.523,
+   "score": 0.522,
    "sources": [
     "r/SailboatCruising",
     "r/liveaboard"
@@ -12480,13 +13481,50 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1574381328,
-   "score": 0.491,
+   "score": 0.49,
    "sources": [
     "r/SailboatCruising"
    ],
    "titre": "Helping a village with ART. Sailing Indonesia (Learning By Doing Ep 95)",
    "type_contenu": "vlog",
    "url_chaine": "https://www.youtube.com/@SailingLearningByDoing"
+  },
+  {
+   "auteurs": 2,
+   "chaine": "DrakeParagon",
+   "derniere": 1592876067,
+   "discussions": [
+    {
+     "communaute": "r/SailboatCruising",
+     "date": 1592876067,
+     "fil": "reddit:he1hex",
+     "id": "reddit:fvp6871",
+     "titre_fil": null,
+     "url": "https://www.reddit.com/r/SailboatCruising/comments/he1hex/_/fvp6871/",
+     "verdict": "neutre"
+    },
+    {
+     "communaute": "r/liveaboard",
+     "date": 1381360344,
+     "fil": "reddit:1o3o9p",
+     "id": "reddit:1o3o9p",
+     "titre_fil": "I think this guy has the good life down.",
+     "url": "https://www.reddit.com/r/liveaboard/comments/1o3o9p/",
+     "verdict": "neutre"
+    }
+   ],
+   "id": "I6tJYMWWc3Q",
+   "mentions": 2,
+   "part_classee": 1.0,
+   "premiere": 1381360344,
+   "score": 0.478,
+   "sources": [
+    "r/SailboatCruising",
+    "r/liveaboard"
+   ],
+   "titre": "Ben Stookey Liveaboard Cruiser Interview and Boat Tour, Part 1 of 6",
+   "type_contenu": "retour_experience",
+   "url_chaine": "https://www.youtube.com/@drakeParagon"
   },
   {
    "auteurs": 2,
@@ -12516,7 +13554,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1535561066,
-   "score": 0.451,
+   "score": 0.45,
    "sources": [
     "r/SailboatCruising"
    ],
@@ -12581,7 +13619,7 @@
    "mentions": 7,
    "part_classee": 1.0,
    "premiere": 1272461052,
-   "score": 1.193,
+   "score": 1.188,
    "sources": [
     "Hacker News",
     "r/quantfinance"
@@ -12618,7 +13656,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1702480693,
-   "score": 0.7,
+   "score": 0.697,
    "sources": [
     "r/quant"
    ],
@@ -12672,7 +13710,7 @@
    "mentions": 4,
    "part_classee": 1.0,
    "premiere": 1776218721,
-   "score": 0.699,
+   "score": 0.696,
    "sources": [
     "r/quantfinance"
    ],
@@ -12708,7 +13746,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1367622114,
-   "score": 0.541,
+   "score": 0.539,
    "sources": [
     "Hacker News"
    ],
@@ -12744,7 +13782,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1726845775,
-   "score": 0.478,
+   "score": 0.476,
    "sources": [
     "r/quant"
    ],
@@ -12780,7 +13818,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1589545175,
-   "score": 0.466,
+   "score": 0.464,
    "sources": [
     "Hacker News"
    ],
@@ -12825,7 +13863,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1709058663,
-   "score": 0.419,
+   "score": 0.418,
    "sources": [
     "r/algotrading",
     "r/quant"
@@ -12862,7 +13900,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1701450640,
-   "score": 0.397,
+   "score": 0.395,
    "sources": [
     "r/algotrading"
    ],
@@ -12898,7 +13936,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1516528304,
-   "score": 0.335,
+   "score": 0.333,
    "sources": [
     "Hacker News"
    ],
@@ -12943,7 +13981,7 @@
    "mentions": 3,
    "part_classee": 1.0,
    "premiere": 1359044852,
-   "score": 0.218,
+   "score": 0.217,
    "sources": [
     "Hacker News"
    ],
@@ -12979,7 +14017,7 @@
    "mentions": 2,
    "part_classee": 1.0,
    "premiere": 1382979025,
-   "score": 0.097,
+   "score": 0.096,
    "sources": [
     "Hacker News"
    ],

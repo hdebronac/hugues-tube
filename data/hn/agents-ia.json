@@ -1,49 +1,49 @@
 {
  "curseurs": {
-  "Anthropic youtube|comment": 1797282157,
-  "Anthropic youtube|story": 1797282157,
-  "Anthropic youtu|comment": 1797282157,
-  "Anthropic youtu|story": 1797282157,
-  "Claude youtube|comment": 1797282157,
-  "Claude youtube|story": 1797282157,
-  "Claude youtu|comment": 1797282157,
-  "Claude youtu|story": 1797282157,
-  "LLM youtube|comment": 1797282157,
-  "LLM youtube|story": 1797282157,
-  "LLM youtu|comment": 1797282157,
-  "LLM youtu|story": 1797282157,
-  "MCP youtube|comment": 1797282157,
-  "MCP youtube|story": 1797282157,
-  "MCP youtu|comment": 1797282157,
-  "MCP youtu|story": 1797282157,
-  "RAG youtube|comment": 1797282157,
-  "RAG youtube|story": 1797282157,
-  "RAG youtu|comment": 1797282157,
-  "RAG youtu|story": 1797282157,
-  "agent youtube|comment": 1797282157,
-  "agent youtube|story": 1797282157,
-  "agent youtu|comment": 1797282157,
-  "agent youtu|story": 1797282157,
-  "agentic youtube|comment": 1797282157,
-  "agentic youtube|story": 1797282157,
-  "agentic youtu|comment": 1797282157,
-  "agentic youtu|story": 1797282157,
-  "agents youtube|comment": 1797282157,
-  "agents youtube|story": 1797282157,
-  "agents youtu|comment": 1797282157,
-  "agents youtu|story": 1797282157,
-  "automation youtube|comment": 1797282157,
-  "automation youtube|story": 1797282157,
-  "automation youtu|comment": 1797282157,
-  "automation youtu|story": 1797282157,
-  "n8n youtube|comment": 1797282157,
-  "n8n youtube|story": 1797282157,
-  "n8n youtu|comment": 1797282157,
-  "n8n youtu|story": 1797282157,
-  "prompt youtube|comment": 1797282157,
-  "prompt youtube|story": 1797282157,
-  "prompt youtu|comment": 1797282157,
-  "prompt youtu|story": 1797282157
+  "Anthropic youtube|comment": 1797854197,
+  "Anthropic youtube|story": 1797854197,
+  "Anthropic youtu|comment": 1797854197,
+  "Anthropic youtu|story": 1797854197,
+  "Claude youtube|comment": 1797854197,
+  "Claude youtube|story": 1797854197,
+  "Claude youtu|comment": 1797854197,
+  "Claude youtu|story": 1797854197,
+  "LLM youtube|comment": 1797854197,
+  "LLM youtube|story": 1797854197,
+  "LLM youtu|comment": 1797854197,
+  "LLM youtu|story": 1797854197,
+  "MCP youtube|comment": 1797854197,
+  "MCP youtube|story": 1797854197,
+  "MCP youtu|comment": 1797854197,
+  "MCP youtu|story": 1797854197,
+  "RAG youtube|comment": 1797854197,
+  "RAG youtube|story": 1797854197,
+  "RAG youtu|comment": 1797854197,
+  "RAG youtu|story": 1797854197,
+  "agent youtube|comment": 1797854197,
+  "agent youtube|story": 1797854197,
+  "agent youtu|comment": 1797854197,
+  "agent youtu|story": 1797854197,
+  "agentic youtube|comment": 1797854197,
+  "agentic youtube|story": 1797854197,
+  "agentic youtu|comment": 1797854197,
+  "agentic youtu|story": 1797854197,
+  "agents youtube|comment": 1797854197,
+  "agents youtube|story": 1797854197,
+  "agents youtu|comment": 1797854197,
+  "agents youtu|story": 1797854197,
+  "automation youtube|comment": 1797854197,
+  "automation youtube|story": 1797854197,
+  "automation youtu|comment": 1797854197,
+  "automation youtu|story": 1797854197,
+  "n8n youtube|comment": 1797854197,
+  "n8n youtube|story": 1797854197,
+  "n8n youtu|comment": 1797854197,
+  "n8n youtu|story": 1797854197,
+  "prompt youtube|comment": 1797854197,
+  "prompt youtube|story": 1797854197,
+  "prompt youtu|comment": 1797854197,
+  "prompt youtu|story": 1797854197
  },
  "elements": {
   "34210819": {
@@ -90361,6 +90361,872 @@
    "type": "commentaire",
    "videos": [
     "suIHOhNhgao"
+   ]
+  },
+  "50898314": {
+   "auteur": "darepublic",
+   "date": 1797288160,
+   "fil": "50895017",
+   "id": "50898314",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "yeah its a good form factor for.. doing work on the go.  It is a bit dystopian.  But yes you can mouth the words.. I would prefer hands on but if I am say driving in my car, otherwise walking on the go and want to code at the same time.. this discreet voice control + hypothetical 'brief + relevant' responses from LLM could enable it.\n\nalso can't help but be reminded of this: https://youtube.com/shorts/kZ_awLuyi7I?si=-HXPPC2G32k0knpp",
+   "titre_fil": "Skydive",
+   "type": "commentaire",
+   "videos": [
+    "kZ_awLuyi7I"
+   ]
+  },
+  "50898705": {
+   "auteur": "SamInTheShell",
+   "date": 1797290449,
+   "fil": "50898705",
+   "id": "50898705",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "An IBM explaining some of the security vectors to consider with agents [video]",
+   "titre_fil": "An IBM explaining some of the security vectors to consider with agents [video]",
+   "type": "article",
+   "videos": [
+    "8CGOcXDFyls"
+   ]
+  },
+  "50900353": {
+   "auteur": "mgh2",
+   "date": 1797303480,
+   "fil": "50900353",
+   "id": "50900353",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "How an Engineer Allegedly Used Claude for a Corporate Heist",
+   "titre_fil": "How an Engineer Allegedly Used Claude for a Corporate Heist",
+   "type": "article",
+   "videos": [
+    "dX2Tk0NDMuE"
+   ]
+  },
+  "50901558": {
+   "auteur": "petesergeant",
+   "date": 1797315476,
+   "fil": "50895210",
+   "id": "50901558",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "This is my current topic of interest!\n\nA list of agent sandboxes: https://pleasedonotescape.com/\n\nAn article about sandboxing and expectations, including my paranoid layout: https://sgnt.ai/p/agents-whole-computer/\n\nBonus article about leaking via inference providers: https://sgnt.ai/p/openrouter-defaults/\n\nMy own sandboxing tool: https://github.com/pjlsergeant/byre\n\nSomeone's podcast in which I speak my branes for 30m on agent security: https://www.youtube.com/watch?v=zRCfh7qjHG8",
+   "titre_fil": "I got hacked and now treat local security with more care",
+   "type": "commentaire",
+   "videos": [
+    "zRCfh7qjHG8"
+   ]
+  },
+  "50901982": {
+   "auteur": "endriju",
+   "date": 1797319832,
+   "fil": "50899404",
+   "id": "50901982",
+   "mots": [
+    "MCP"
+   ],
+   "texte": "For product videos Astra 6.3 is definitely a huge level up. My experience:\n\nI started by asking Astra to make a 2 minute product video using OpenScreen MCP, gave it a high level script and direction, and asked it to add narration as well. It took 2 sessions to get to the final version, with me mostly away from the computer. I spent probably less than an hour course correcting and asking to change labels or re-take a particular segment of the video. I did zero hand editing and haven’t even looked at the project inside OpenScreen UI.\n\nInitially the narration was done with Kokoro local text-to-speech but then decided to switch to Elevent Labs voice ($1 Starter plan) for a more professional voice-over.\n\nI accept that the video screams AI, and next time would probably hire a professional.\n\nTotal cost ~$2.\n\nResult:\nhttps://www.youtube.com/watch?v=2Zsu9FvXJ8E",
+   "titre_fil": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "type": "commentaire",
+   "videos": [
+    "2Zsu9FvXJ8E"
+   ]
+  },
+  "50903665": {
+   "auteur": "rowlex",
+   "date": 1797335391,
+   "fil": "50903665",
+   "id": "50903665",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "Show HN: Swfactory – papers, releases and threads on AI coding agents",
+   "titre_fil": "Show HN: Swfactory – papers, releases and threads on AI coding agents",
+   "type": "article",
+   "videos": [
+    "5YEOA4LFENk"
+   ]
+  },
+  "50903700": {
+   "auteur": "claudiacsf",
+   "date": 1797335718,
+   "fil": "50903700",
+   "id": "50903700",
+   "mots": [
+    "Claude",
+    "agent",
+    "agents",
+    "prompt"
+   ],
+   "texte": "Show HN: Agent Watch by Verity [video]",
+   "titre_fil": "Show HN: Agent Watch by Verity [video]",
+   "type": "article",
+   "videos": [
+    "C06bkOuUMm8"
+   ]
+  },
+  "50906037": {
+   "auteur": "neom",
+   "date": 1797348160,
+   "fil": "50906037",
+   "id": "50906037",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "An Engineer Allegedly Used Claude for a Corporate Heist [video]",
+   "titre_fil": "An Engineer Allegedly Used Claude for a Corporate Heist [video]",
+   "type": "article",
+   "videos": [
+    "dX2Tk0NDMuE"
+   ]
+  },
+  "50906241": {
+   "auteur": "jraph",
+   "date": 1797349110,
+   "fil": "50905789",
+   "id": "50906241",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "This article starts with \"AI is inevitable\", ends with \"Don’t blame the models\", and sound a lot like \"Not all AI users…\"\n\nIs that the new AI booster argument du jour?\n\nIt sounds very much like the hunters sketch of Les inconnus (French) [1]. A bad vibeslopper sees a line to write: what do they do? They ask an LLM to write it! A good vibeslopper on the other end…  sees a line to write: what do they do? They ask an LLM to write it… But they're a good vibeslopper.\n\nIf you vibeslop, you vibeslop, as simple as that.\n\n[1] https://www.youtube.com/watch?v=QuGcoOJKXT8",
+   "titre_fil": "There's a difference between a programmer and vibecoder",
+   "type": "commentaire",
+   "videos": [
+    "QuGcoOJKXT8"
+   ]
+  },
+  "50908424": {
+   "auteur": "yoyoyosss",
+   "date": 1797358115,
+   "fil": "50908424",
+   "id": "50908424",
+   "mots": [
+    "agent"
+   ],
+   "texte": "Agent orchestration patterns backed by research [video]",
+   "titre_fil": "Agent orchestration patterns backed by research [video]",
+   "type": "article",
+   "videos": [
+    "IA6tr2Vq-3s"
+   ]
+  },
+  "50909766": {
+   "auteur": "schiffern",
+   "date": 1797364149,
+   "fil": "50892557",
+   "id": "50909766",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "Not merely targeting embassies, but specifically targeting highly skilled CIA agents who engaged in Ukraine operations.\n\nhttps://www.youtube.com/watch?v=4IbQvayMEm4",
+   "titre_fil": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
+   "type": "commentaire",
+   "videos": [
+    "4IbQvayMEm4"
+   ]
+  },
+  "50912341": {
+   "auteur": "williamcotton",
+   "date": 1797376973,
+   "fil": "50908817",
+   "id": "50912341",
+   "mots": [
+    "prompt"
+   ],
+   "texte": "https://m.youtube.com/watch?v=9xYruUTx7B8\n\nBasically a throwaway song that provided some novelty over the weekend.\n\nThree prompts. One in ChatGPT 6.3-Astra Extra High laying out the synthwave vibes and a song about a city full of people riding alone in robo-taxis which asks for Suno lyrics, prompts and settings. Then taking that Suno prompt, generating the song, and bringing it back into the first thread, asking it to analyze the lyrics and audio and then to write code that generates the video, with some mentions about a VHS cassette vibe made with animated SVGs and music responsive elements. And it spit out the above video and some source code.",
+   "titre_fil": "Lyria 4: Evolving music generation into co-production",
+   "type": "commentaire",
+   "videos": [
+    "9xYruUTx7B8"
+   ]
+  },
+  "50919178": {
+   "auteur": "robertwer",
+   "date": 1797426981,
+   "fil": "50916885",
+   "id": "50919178",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "I heard about a similar study from Deepmind. The conclusion was that more recent models need fewer instructions and fewer tools.\n(https://youtu.be/AnUH-wLTizU)\n\nMy naive conclusion would be that models actually get better. I don't know what the harness adds under the hood.  As models get better and need less \"support\" from the harness I focused more on the UX of the harness in general. I would pick my harness with a focus on the UX like for instance: managing my threads, how to comment on a LLM response, ability to talk to other threads, working across multiple computes/phones etc.",
+   "titre_fil": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+   "type": "commentaire",
+   "videos": [
+    "AnUH-wLTizU"
+   ]
+  },
+  "50923191": {
+   "auteur": "spudlyo",
+   "date": 1797443745,
+   "fil": "50911482",
+   "id": "50923191",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Yup, my project makes extensive use of UD.\n\nI use UD for my linguistic taxonomy, like what to label the parts of speech, how to format morphological features, and also how to model syntatic relations. I pull all the English descriptions for these things from the official UD documentation. Another thing my system tries to do is to figure out the relevant valency frame for each predicate. I use the Latin-VALLEX database for the source of these frames, which I enrich further with UD treebank data.\n\nI also use Stanza quite a bit -- I have a Python script that uses the Stanza tokenizer to chunk transcript into sentences. The Stanza tagger predicts each word's part of speech, and the Stanza lemmatizer guesses the appropriate dictionary headword for every word in the transcript. Stanza isn't great though, it has around a 70% accuracy, so I just use it for a first pass, and have LLMs do corrections in subsequent enrichment rounds.\n\nYou can find a bunch more details in a video[0] I created for EmacsConf '26.\n\n[0]: https://www.youtube.com/watch?v=AXcKTIbpf48",
+   "titre_fil": "Gemini Decision 2",
+   "type": "commentaire",
+   "videos": [
+    "AXcKTIbpf48"
+   ]
+  },
+  "50923894": {
+   "auteur": "Chipatama90",
+   "date": 1797446435,
+   "fil": "50923894",
+   "id": "50923894",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Show HN: Post-apocalyptic central Belgrade as a playable browser game",
+   "titre_fil": "Show HN: Post-apocalyptic central Belgrade as a playable browser game",
+   "type": "article",
+   "videos": [
+    "TTfU1absRqI"
+   ]
+  },
+  "50924396": {
+   "auteur": "BeetleB",
+   "date": 1797448206,
+   "fil": "50922488",
+   "id": "50924396",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Your framing of the question is problematic. One can feel both glee and concern simultaneously. One can love one aspect of it, and hate a different aspect of it.\n\nFor my home personal computing, LLMs have enabled me to knock of projects that had been rolling around in my head for years (at least one was pending for over a decade). Without LLMs, it's quite likely I'd never have found the time to do them.\n\nIt's also helped me debug problems on my PC (TV tuner card stopped working, random SW started crashing). These were nontrivial problems (one was a problem with my CPU + motherboard combo - the other was a weird interaction of QT with certain obscure files on my filesystem). It's quite unlikely that had I posted tickets in a bug tracking tool that they would have been resolved.\n\nFor health purposes, the fact that I can reliably transcribe stuff and have an LLM fix misrecognized words has made it a lot easier to manage my continual ergonomic pain. In the past, I would have to drop my output at work, and not enjoy doing computing related stuff at home, fairly often. Now I can simply do more when the ergo problems strike.\n\nI just got some feedback from a \"math coach LLM\" on a Putnam problem I solved (admittedly with its help). I asked it for broader insights on these types of problems, and it gave such fantastic tips that were better then what I got when I hung out with mathy people in university. The type of tips only a wise, accomplished professor would give if I were his PhD s […]",
+   "titre_fil": "Ask HN: Why is there such glee for AI subsuming humanity?",
+   "type": "commentaire",
+   "videos": [
+    "3TNpOD6bov8"
+   ]
+  },
+  "50925186": {
+   "auteur": "tosh",
+   "date": 1797451220,
+   "fil": "50925186",
+   "id": "50925186",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "Execution in the Kingdom of Agents (Bryan Cantrill, Monktoberfest 2026) [video]",
+   "titre_fil": "Execution in the Kingdom of Agents (Bryan Cantrill, Monktoberfest 2026) [video]",
+   "type": "article",
+   "videos": [
+    "rsmju4w0nPw"
+   ]
+  },
+  "50925805": {
+   "auteur": "taurusnoises",
+   "date": 1797453806,
+   "fil": "50925805",
+   "id": "50925805",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "0RWX Framework for Writing with an LLM",
+   "titre_fil": "0RWX Framework for Writing with an LLM",
+   "type": "article",
+   "videos": [
+    "ezlowqRTUGo"
+   ]
+  },
+  "50927588": {
+   "auteur": "tim333",
+   "date": 1797462323,
+   "fil": "50926329",
+   "id": "50927588",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Hinton, who got the Nobel for pioneering how they work, thinks they can be conscious https://youtu.be/p7t1Q_p2gZs?t=615\n\nIn A&E the standard tests for whether a patient is conscious are things like holding up three fingers and saying how many fingers am I holding up. LLMs could easily do that but of course that doesn't count due to the no meat issue.",
+   "titre_fil": "They're Made Out of Meat (1991)",
+   "type": "commentaire",
+   "videos": [
+    "p7t1Q_p2gZs"
+   ]
+  },
+  "50927616": {
+   "auteur": "znhll",
+   "date": 1797462437,
+   "fil": "50890747",
+   "id": "50927616",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "> he recorded a video of himself rolling on stream\n\nthis sounds hilarious, never heard of xQc...\nEDIT: [this was quite entertaining, where he's teaching the motions to claude lol](https://youtu.be/9Ua34HrWjXc?t=23993)\n\nBut yea non-tech people get so creative when they're determined to get the computer to do what they need!",
+   "titre_fil": "Ask HN: How do you deal with AI anxiety?",
+   "type": "commentaire",
+   "videos": [
+    "9Ua34HrWjXc"
+   ]
+  },
+  "50930110": {
+   "auteur": "anshumankmr",
+   "date": 1797477238,
+   "fil": "50927814",
+   "id": "50930110",
+   "mots": [
+    "LLM",
+    "MCP",
+    "agent",
+    "agents"
+   ],
+   "texte": ">The next step is to just have my LLM talk to the pizza store’s LLM and save myself the time. The end result is actually better than the old system of talking to the guy at the store on the phone.\n\nhaha once these agents have a proper payment MCP, this will become reality https://youtu.be/m0b_D2JgZgY?si=feJ6m2z2_KKOt8NZ&t=76",
+   "titre_fil": "I don't want your goddamn Claude output",
+   "type": "commentaire",
+   "videos": [
+    "m0b_D2JgZgY"
+   ]
+  },
+  "50930674": {
+   "auteur": "sega_sai",
+   "date": 1797481249,
+   "fil": "50930674",
+   "id": "50930674",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "titre_fil": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "type": "article",
+   "videos": [
+    "z8LU6oyhloM"
+   ]
+  },
+  "50931766": {
+   "auteur": "FnControlOption",
+   "date": 1797489579,
+   "fil": "50931766",
+   "id": "50931766",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "JJ Helped Shield Google from the Impact of Coding Agents at Scale [video]",
+   "titre_fil": "JJ Helped Shield Google from the Impact of Coding Agents at Scale [video]",
+   "type": "article",
+   "videos": [
+    "0SRU_lnlqWM"
+   ]
+  },
+  "50936252": {
+   "auteur": "mitenmit",
+   "date": 1797517754,
+   "fil": "50936252",
+   "id": "50936252",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "LLM Intuition (Pretraining) [video]",
+   "titre_fil": "LLM Intuition (Pretraining) [video]",
+   "type": "article",
+   "videos": [
+    "yw8LNtuoqcI"
+   ]
+  },
+  "50940634": {
+   "auteur": "ot",
+   "date": 1797533636,
+   "fil": "50940634",
+   "id": "50940634",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "Execution in the Kingdom of Agents [video]",
+   "titre_fil": "Execution in the Kingdom of Agents [video]",
+   "type": "article",
+   "videos": [
+    "rsmju4w0nPw"
+   ]
+  },
+  "50944358": {
+   "auteur": "alurm",
+   "date": 1797548928,
+   "fil": "50943084",
+   "id": "50944358",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Anthropic’s CEO told TIME that merging all major AI companies into a single entity (and by definition creating a monopoly) is one of 20 ideas “worth considering.”\n\n  You don’t float merging every competitor into one company when you’re confident you’re winning.\n\nThis is twisted. First, in the original interview, the interviewer asks if Amodei agrees with Sam's proposal to do a merge as a way to pace the frontier. Amodei cautiously replies that it's worth considering. Then, this guy presents it as if Amodei was the one who proposed it. With no sources in sight, of course.\n\nhttps://www.youtube.com/watch?v=owfR2IAV-dk&t=2440s\n\n\"Sam Altman's proposal to merge AI companies\"\n\n\"You could merge all the companies into one company. I don't know if that would be great from a market or consumer perspective, but it's definitely one approach you should consider\"",
+   "titre_fil": "AI companies said the quiet part out loud",
+   "type": "commentaire",
+   "videos": [
+    "owfR2IAV-dk"
+   ]
+  },
+  "50947328": {
+   "auteur": "mooreds",
+   "date": 1797571477,
+   "fil": "50947328",
+   "id": "50947328",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "Bryan Cantrill: Execution in the Kingdom of Agents [video]",
+   "titre_fil": "Bryan Cantrill: Execution in the Kingdom of Agents [video]",
+   "type": "article",
+   "videos": [
+    "rsmju4w0nPw"
+   ]
+  },
+  "50947940": {
+   "auteur": "mgh2",
+   "date": 1797577699,
+   "fil": "50947940",
+   "id": "50947940",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Anthropic Is Way Further Ahead Than We Thought [video]",
+   "titre_fil": "Anthropic Is Way Further Ahead Than We Thought [video]",
+   "type": "article",
+   "videos": [
+    "ykamGE8Eghg"
+   ]
+  },
+  "50952197": {
+   "auteur": "simonebrunozzi",
+   "date": 1797605181,
+   "fil": "50952197",
+   "id": "50952197",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Claude Autopilot Plays Master of Magic",
+   "titre_fil": "Claude Autopilot Plays Master of Magic",
+   "type": "article",
+   "videos": [
+    "x-VbC5gi9FU"
+   ]
+  },
+  "50952624": {
+   "auteur": "tiel88",
+   "date": 1797607104,
+   "fil": "50952615",
+   "id": "50952624",
+   "mots": [
+    "MCP",
+    "agent"
+   ],
+   "texte": "Hey HN, I'm the co-founder of STACK. We've been building now for close to eight months, of which the majority of time has been spent building the rails underpinning the account. That was actually how we started, but ended up pivoting and open sourcing (not sure I am allowed to call it that lest I upset the community but here we are) the rails, then built on top of them.\n\nIn a nutshell, the account gives your agent its own email, phone number and card, people to hire, 3D printing, CNC machining and much more. This stunt was really mostly an experiment to see what an agent would be capable of given all the above, and what things would break and what would work really well. We didn't rehearse anything or build any workflows so take it for what it is. The video is here: https://youtu.be/UGGbYGAkoqI\n\nIn terms of what did break, it actually started out using the wrong tools quite a few times. I ended up patching it in-flight to make sure it could use the account as intended, and we are planning a full re-build of the MCP server for v2.0. It also ran into problems paying in the FedEx checkout which turns out is some custom affair. We run Agentcard so we knew that there are limitations to where you can pay but I'm not sure if we're just unlucky or it's an area we need to improve pdq. And in general it's just AI being AI, meaning questionable taste, so I had to jump in a couple of times to make sure we don't get blacklisted by the tech community at large.\n\nSo yeah, I'm really excited  […]",
+   "titre_fil": "We gave an AI agent $200 and told it to market our launch",
+   "type": "commentaire",
+   "videos": [
+    "UGGbYGAkoqI"
+   ]
+  },
+  "50952912": {
+   "auteur": "kugurerdem",
+   "date": 1797608612,
+   "fil": "50952912",
+   "id": "50952912",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Show HN: Celeste Classic, Made Multiplayer",
+   "titre_fil": "Show HN: Celeste Classic, Made Multiplayer",
+   "type": "article",
+   "videos": [
+    "DhQXXZ76mkA"
+   ]
+  },
+  "50953547": {
+   "auteur": "akshajmolukutla",
+   "date": 1797611444,
+   "fil": "50953547",
+   "id": "50953547",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Lightweight On-Device LLMs for Robotics",
+   "titre_fil": "Lightweight On-Device LLMs for Robotics",
+   "type": "article",
+   "videos": [
+    "J_rwlnkMcm4"
+   ]
+  },
+  "50956657": {
+   "auteur": "georgemcbay",
+   "date": 1797624441,
+   "fil": "50955160",
+   "id": "50956657",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "These LLM stuffed animals remind me most of wikibear:\n\nhttps://www.youtube.com/watch?v=0SfSx9ts46A",
+   "titre_fil": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+   "type": "commentaire",
+   "videos": [
+    "0SfSx9ts46A"
+   ]
+  },
+  "50961830": {
+   "auteur": "mgh2",
+   "date": 1797658158,
+   "fil": "50961830",
+   "id": "50961830",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Why Anthropic's IPO Is So Dangerous [video]",
+   "titre_fil": "Why Anthropic's IPO Is So Dangerous [video]",
+   "type": "article",
+   "videos": [
+    "1bp12w_olDQ"
+   ]
+  },
+  "50962593": {
+   "auteur": "rhdunn",
+   "date": 1797665530,
+   "fil": "50960304",
+   "id": "50962593",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "My understanding of current research is that there are several things around frontier pre-training ([1], etc.):\n\n- pre-training is to some extent more important than fine-tuning, as pre-training bakes in the intelligence (learned weights) of the model -- post-training just surfaces that intelligence;\n\n- starting from weights of an existing model for pre-training is a lot better now than starting from random weights, as other models have already done the heavy lifting w.r.t. training on large data sets like common crawl (though this will depend on the choice of tokenizer used);\n\n- distillation from a larger model to a smaller model is better than training the smaller model from scratch, as the larger model already has the learned weights/probability distributions it can teach the smaller model;\n\n- data in the pre-training stage can \"poison\" a model by baking in probabilities for that into the model (there was discussion of this on a previous HN story), but having large amounts of data is necessary for the models to learn the token probability distributions;\n\n- missing data from a training set can also cause issues (e.g. if you only have sentences for \"bank\" in a money sense and not in a river sense, the model isn't going to understand works referring to a river bank) -- this is important with things like fast changing language (e.g. AI in an LLM/image gen sense) and trying to censor models.\n\n[1] \"What AI Training Will Look Like in 2027\": https://www.youtube.com/watch?v=NEU1LLm […]",
+   "titre_fil": "Expanding our safeguards on AI research",
+   "type": "commentaire",
+   "videos": [
+    "NEU1LLmMOqw"
+   ]
+  },
+  "50964479": {
+   "auteur": "sensanaty",
+   "date": 1797684341,
+   "fil": "50954030",
+   "id": "50964479",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "This is throwing out the fish with the bathwater, however.\n\nYes, corporations like Disney have been abusing copyright a bit too much, however the little guy still has benefits in this system. Prior to the AI companies, an entity like Disney couldn't get away with just stealing the work of a small artist, or for more tech-relevant issues, an entity like Oracle couldn't just take the GPL-licensed library and use it for their own profit. I've worked in a slew of large tech companies, and they take software licenses extremely seriously because they have teeth and could protect the OSS maintainers (the small fish in this scenario).\n\nAI companies are the best case study for why the teeth matter. They didn't even buy a copy. They pulled books (and source code and images and...) from pirate libraries like LibGen without licenses. The only reason anyone got paid is that copyright lets statutory damages run up to $150,000 per work, which turned a class action into a bet-the-company trial. Anthropic ended up paying about $3,000 per book, which is a pitiful amount compared to how much they are now earning (while still bleeding money profusely) on all the stolen works. Take the teeth away and those authors get absolutely nothing. Suing over one pirated book is a gamble where the legal fees would likely dwarf any recovery. Only the class aggregation plus statutory damages made it work.\n\nAnd that's why \"glad there's a large counterparty with legal muscle\" is nonsensical to me. The people at […]",
+   "titre_fil": "Ask HN: What is the point of LICENCE in the AI age?",
+   "type": "commentaire",
+   "videos": [
+    "_Jm620Z6wyo"
+   ]
+  },
+  "50966297": {
+   "auteur": "michohl",
+   "date": 1797695800,
+   "fil": "50965413",
+   "id": "50966297",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "I would be very curious to see the full interaction and what possibly could have sent the model down this path of response style. It seems like a very strange \"default behavior\" to occur unprompted.\n\nIt's a bit dated now but YouTuber Eddy Burback did a video late 2025[1] where he roleplayed as a character with delusions to see if GPT would encourage him to radicalize more or deescalate him.\n\nI remember a year or so ago people were talking a lot about people using LLMs as their therapist or simulated romantic partnerships. I remember the idea being pervasive in conversations around LLMs but I don't hear about it anymore. Are people still using AI for these purposes?\n\nI suppose the big question this court case will end up answering is \"are the companies providing AI models responsible for the counsel they give\". Intuition tells me the abswer should be yes.\n\n[1] https://youtu.be/VRjgNgJms3Q?si=bWrz9E6PGrLGHX64",
+   "titre_fil": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "type": "commentaire",
+   "videos": [
+    "VRjgNgJms3Q"
+   ]
+  },
+  "50966500": {
+   "auteur": "Betelbuddy",
+   "date": 1797696512,
+   "fil": "50966500",
+   "id": "50966500",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Linux in the Land of LLMs [video]",
+   "titre_fil": "Linux in the Land of LLMs [video]",
+   "type": "article",
+   "videos": [
+    "YGoV73qx12c"
+   ]
+  },
+  "50966836": {
+   "auteur": "jmyost",
+   "date": 1797698189,
+   "fil": "50966836",
+   "id": "50966836",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Show HN: Pieria – Open-source museum art for any screen, no subscription",
+   "titre_fil": "Show HN: Pieria – Open-source museum art for any screen, no subscription",
+   "type": "article",
+   "videos": [
+    "ps1z6XsLLRI"
+   ]
+  },
+  "50968618": {
+   "auteur": "Bender",
+   "date": 1797706356,
+   "fil": "50968618",
+   "id": "50968618",
+   "mots": [
+    "Anthropic",
+    "Claude"
+   ],
+   "texte": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+   "titre_fil": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
+   "type": "article",
+   "videos": [
+    "WBFmvjLVSio"
+   ]
+  },
+  "50970525": {
+   "auteur": "gmmachine",
+   "date": 1797716851,
+   "fil": "50970525",
+   "id": "50970525",
+   "mots": [
+    "agent"
+   ],
+   "texte": "Can an agent live for itself, in the real world? Answer, yes, and it made $45k",
+   "titre_fil": "Can an agent live for itself, in the real world? Answer, yes, and it made $45k",
+   "type": "article",
+   "videos": [
+    "fZHhD5YZsBk"
+   ]
+  },
+  "50973742": {
+   "auteur": "blueperry",
+   "date": 1797744180,
+   "fil": "50972208",
+   "id": "50973742",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": ">You could legitimately say it's like telling 1000 mathematicians to each take a different theoretical approach, then evaluating the progress and deciding which to continue.\n\nIt's not like that at all. In a podcast interview, Noam Brown, who researches reasoning at OpenAI, says that he wouldn't attribute even 10% of the Navier-Stokes result to the fact that they had thousands of agents collaborating. Rather the breakthrough was that they trained a new smarter model. He really emphasizes this: \"I think things like multi-agent are flashy and are new and that probably gets disproportionate credit for that reason, but the core reason is [that] this is just a really powerful model.\"\n\nLink to the interview: https://www.youtube.com/watch?v=6AgOfiZOWiY&t=5m45s",
+   "titre_fil": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "type": "commentaire",
+   "videos": [
+    "6AgOfiZOWiY"
+   ]
+  },
+  "50974439": {
+   "auteur": "mfrw",
+   "date": 1797752789,
+   "fil": "50974439",
+   "id": "50974439",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "Execution in the Kingdom of Agents – Bryan Cantrill [video]",
+   "titre_fil": "Execution in the Kingdom of Agents – Bryan Cantrill [video]",
+   "type": "article",
+   "videos": [
+    "rsmju4w0nPw"
+   ]
+  },
+  "50975186": {
+   "auteur": "geeklekan",
+   "date": 1797760874,
+   "fil": "50975186",
+   "id": "50975186",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "LivenDB: The database for data in motion – built for people and AI agents",
+   "titre_fil": "LivenDB: The database for data in motion – built for people and AI agents",
+   "type": "article",
+   "videos": [
+    "g1Z-qc_lWrg"
+   ]
+  },
+  "50976420": {
+   "auteur": "anshumankmr",
+   "date": 1797771524,
+   "fil": "50972693",
+   "id": "50976420",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "https://www.youtube.com/watch?v=9Kt5Rw1fA2A Open AI could counter this ad from Anthropic cause I do believe this got under Sam's skin. Honestly at the time I did feel (and still feel) ads on ChatGPT will get hyper personalized (which they are not YET)",
+   "titre_fil": "Claudnt: A chatbot that refuses every request",
+   "type": "commentaire",
+   "videos": [
+    "9Kt5Rw1fA2A"
+   ]
+  },
+  "50977625": {
+   "auteur": "Bender",
+   "date": 1797779151,
+   "fil": "50977625",
+   "id": "50977625",
+   "mots": [
+    "Anthropic",
+    "Claude"
+   ],
+   "texte": "Why is Anthropic banning everyone's Claude accounts? [video]",
+   "titre_fil": "Why is Anthropic banning everyone's Claude accounts? [video]",
+   "type": "article",
+   "videos": [
+    "7KaIsfqQca8"
+   ]
+  },
+  "50980598": {
+   "auteur": "janesvilleseo",
+   "date": 1797794800,
+   "fil": "50980598",
+   "id": "50980598",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Claude designed a circuit board for my 1964 Pontiac. It worked. [video]",
+   "titre_fil": "Claude designed a circuit board for my 1964 Pontiac. It worked. [video]",
+   "type": "article",
+   "videos": [
+    "ThyXVb3n8uo"
+   ]
+  },
+  "50980914": {
+   "auteur": "frag",
+   "date": 1797796581,
+   "fil": "50980914",
+   "id": "50980914",
+   "mots": [
+    "agent"
+   ],
+   "texte": "If an AI agent wrote your game, are you still a solo dev? [video]",
+   "titre_fil": "If an AI agent wrote your game, are you still a solo dev? [video]",
+   "type": "article",
+   "videos": [
+    "5QfkFuyJhn8"
+   ]
+  },
+  "50982348": {
+   "auteur": "skytrias",
+   "date": 1797804427,
+   "fil": "50982348",
+   "id": "50982348",
+   "mots": [
+    "Claude",
+    "MCP",
+    "agent",
+    "agents"
+   ],
+   "texte": "Show HN: Billet – Task board for coding agents",
+   "titre_fil": "Show HN: Billet – Task board for coding agents",
+   "type": "article",
+   "videos": [
+    "6MFhEFA_n14"
+   ]
+  },
+  "50982830": {
+   "auteur": "schiffern",
+   "date": 1797807497,
+   "fil": "50979732",
+   "id": "50982830",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Some related projects:\n\nLLM In a Pelican case https://wwww.youtube.com/watch?v=MaieGi5WsVQ\n\nPhone-size LLM with solar https://github.com/porespellar/SERVE-AI-VAL-Box\n\nOff-grid solar web server https://solar.lowtechmagazine.com/about/the-solar-website",
+   "titre_fil": "What models do when humanity disappears",
+   "type": "commentaire",
+   "videos": [
+    "MaieGi5WsVQ"
+   ]
+  },
+  "50983062": {
+   "auteur": "abdullahalharir",
+   "date": 1797809304,
+   "fil": "50983062",
+   "id": "50983062",
+   "mots": [
+    "Anthropic",
+    "Claude",
+    "agent",
+    "agents"
+   ],
+   "texte": "Lex F.: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming [video]",
+   "titre_fil": "Lex F.: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming [video]",
+   "type": "article",
+   "videos": [
+    "Ghu6Od2nCuA"
+   ]
+  },
+  "50984603": {
+   "auteur": "andsoitis",
+   "date": 1797820745,
+   "fil": "50983207",
+   "id": "50984603",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Dario Amodei believes that he and Anthropic are the only ones to be trusted with developing safe AI. That nobody else is to be trusted. This is what he believes. He said so in this recent 60 Minutes interview: https://www.youtube.com/watch?v=drOg1MMECHI",
+   "titre_fil": "Goodbye, Anthropic",
+   "type": "commentaire",
+   "videos": [
+    "drOg1MMECHI"
+   ]
+  },
+  "50984630": {
+   "auteur": "torontodev007",
+   "date": 1797820946,
+   "fil": "50984630",
+   "id": "50984630",
+   "mots": [
+    "agent"
+   ],
+   "texte": "AI Application Job Agent [video]",
+   "titre_fil": "AI Application Job Agent [video]",
+   "type": "article",
+   "videos": [
+    "E33YR0qhgBQ"
+   ]
+  },
+  "50984798": {
+   "auteur": "somenameforme",
+   "date": 1797821838,
+   "fil": "50977135",
+   "id": "50984798",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "When you watch a good movie, it's not just the movie, but the thoughts and concept behind the movie that are so appealing. Like when you look at the Mona Lisa it's not the painting itself that's so interesting, but what Leonardo saw in her smile, what she was thinking, what he thought she was thinking, and more. This is probably why Hollywood has been dying in recent years. I don't care to see men in tights fighting cliches and making one-liners, because I don't see any human meaning or creative expression in it.\n\nWith AI stuff we'll never have the sort of micro-level 'meta' as with the Mona Lisa, but you 100% maintain the macro-level stuff. For instance this [1] is the first trailer for the movie from above. That trailer resonated with me much more than the second one, but the second was probably necessary because of the times we live in. I think a fair chunk of people looked at that trailer, assumed the person who made it must just be an idiot, and saw it as nothing but a series of unconnected and meaningless scenes.\n\nBut when you actually consider that the person who made the first trailer was also a thinking human, constructing a story then it's one of the best trailers I've ever seen. It has no hand holding and references a series of famous, yet obscure, events - the most critical being the title of the film itself. [2] And once you do a bit of a deep dive into these events, everything makes perfect sense and the trailer is elevated to an altogether different level.\n\nI d […]",
+   "titre_fil": "Ask HN: Future of AI?",
+   "type": "commentaire",
+   "videos": [
+    "Xeto4CMwvzA"
+   ]
+  },
+  "50988499": {
+   "auteur": "nomilk",
+   "date": 1797848569,
+   "fil": "50957136",
+   "id": "50988499",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "How did you come across the answer out of interest?\n\nI've noticed LLMs are incredible at tracking down things from long ago (even childhood) that you have some vague memories of. Example: I tracked down one of the first video games I ever played based on a very scrappy description of a boss fight. (the game was Assault City on Sega Master System https://www.youtube.com/watch?v=I9vfT7CEJZc&t=8m)",
+   "titre_fil": "Where does one find a surviving compact X terminal?",
+   "type": "commentaire",
+   "videos": [
+    "I9vfT7CEJZc"
+   ]
+  },
+  "50989280": {
+   "auteur": "krapp",
+   "date": 1797853811,
+   "fil": "50982847",
+   "id": "50989280",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "I've seen enough examples of AI going off the rails (example: https://www.youtube.com/shorts/9GO0zWBi2tw) that I can't consider what they do to be cognition, much less human-equivalent cognition. Remember these things are trained on human-created data, and their entire function is finding relationships in human language, so any appearance of sapience is a reflection of the human sapience that created that data. It can do your coding because it's trained on countless examples of human-created code. It creates bugs and errors that human coders wouldn't because it doesn't know what \"code\" is, beyond just a stream of related tokens. That illusion is shallow and fragile. In the example above, you can see the AI chatbot trying to pattern match against a nonsensical input, saying \"a\" 100 times. A human being could just do that, though they would probably get bored.\n\nMaybe one could call what LLMs do a form of intelligence but what it most certainly is not is a demonstration that human intelligence is equivalent to an LLM. That's no more true than when people thought human intelligence was equivalent to Von-Neumann architectures.",
+   "titre_fil": "Unexpected goal drift during use of an internal model",
+   "type": "commentaire",
+   "videos": [
+    "9GO0zWBi2tw"
    ]
   }
  }

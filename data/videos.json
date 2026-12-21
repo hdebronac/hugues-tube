@@ -6,6 +6,13 @@
   "url_chaine": "https://www.youtube.com/@wgowshipping",
   "verifie_le": 1794128561
  },
+ "-01ZCTt-CJw": {
+  "chaine": "Fireship",
+  "etat": "disponible",
+  "titre": "Google just casually disrupted the open-source AI narrative…",
+  "url_chaine": "https://www.youtube.com/@Fireship",
+  "verifie_le": 1797854197
+ },
  "-8nicLup_I0": {
   "chaine": "Bekrit",
   "etat": "disponible",
@@ -160,12 +167,33 @@
   "url_chaine": "https://www.youtube.com/@rabbit_inc",
   "verifie_le": 1794128561
  },
+ "2477S0W173U": {
+  "chaine": null,
+  "etat": "indisponible",
+  "titre": null,
+  "url_chaine": null,
+  "verifie_le": 1797854197
+ },
+ "2GZ2SNXWK-c": {
+  "chaine": "Nick Saraev",
+  "etat": "disponible",
+  "titre": "N8N FULL COURSE 6 HOURS (Build & Sell AI Automations + Agents)",
+  "url_chaine": "https://www.youtube.com/@nicksaraev",
+  "verifie_le": 1797854197
+ },
  "2Kx9jbSMZqA": {
   "chaine": "Simons Institute for the Theory of Computing",
   "etat": "disponible",
   "titre": "Watermarking of Large Language Models",
   "url_chaine": "https://www.youtube.com/@SimonsInstitute",
   "verifie_le": 1794128561
+ },
+ "2PTkde254ZE": {
+  "chaine": "Calico Skies Sailing",
+  "etat": "disponible",
+  "titre": "How to Get Groceries on a Deserted Island during a Pandemic (Calico Skies Sailing, Ep. 58)",
+  "url_chaine": "https://www.youtube.com/@CalicoSkiesSailing",
+  "verifie_le": 1797854197
  },
  "2efa3epOGgY": {
   "chaine": "Reversing Entropy",
@@ -335,6 +363,13 @@
   "url_chaine": "https://www.youtube.com/@CentralMindAI",
   "verifie_le": 1794128561
  },
+ "6AgOfiZOWiY": {
+  "chaine": "Dwarkesh Patel",
+  "etat": "disponible",
+  "titre": "OpenAI researcher on agent swarms & recursive self-improvement",
+  "url_chaine": "https://www.youtube.com/@DwarkeshPatel",
+  "verifie_le": 1797854197
+ },
  "6IFVTcM28KA": {
   "chaine": "Gamers Nexus",
   "etat": "disponible",
@@ -383,6 +418,13 @@
   "titre": "J/99 'Mymble' spears race committee trawler at Rolex Big Boat Series.",
   "url_chaine": "https://www.youtube.com/@Latitude38Magazine",
   "verifie_le": 1794833521
+ },
+ "71V3fTaUp2Q": {
+  "chaine": "AI Engineer",
+  "etat": "disponible",
+  "titre": "Let LLMs Wander: Engineering RL Environments — Stefano Fiorucci",
+  "url_chaine": "https://www.youtube.com/@aiDotEngineer",
+  "verifie_le": 1797854197
  },
  "7Pq-S557XQU": {
   "chaine": "CGP Grey",
@@ -797,6 +839,13 @@
   "url_chaine": "https://www.youtube.com/@sentdex",
   "verifie_le": 1796053076
  },
+ "DRva6TvvZZk": {
+  "chaine": "Sailing Ruby Rose",
+  "etat": "disponible",
+  "titre": "How We Turned Our Sailboat Into A Canal Boat: Preparing For The French Canals | Sailing Ruby Rose",
+  "url_chaine": "https://www.youtube.com/@sailingrubyrose",
+  "verifie_le": 1797854197
+ },
  "DcYLT37ImBY": {
   "chaine": "Peter Whidden",
   "etat": "disponible",
@@ -943,6 +992,13 @@
   "titre": "How can I communicate better with my mom?",
   "url_chaine": "https://www.youtube.com/@anthropic-ai",
   "verifie_le": 1794128561
+ },
+ "FQNBlrg0VyI": {
+  "chaine": "Sailing Calypso",
+  "etat": "disponible",
+  "titre": "how sheet to tiller self steering works on Marutji",
+  "url_chaine": "https://www.youtube.com/@sailingmarutji",
+  "verifie_le": 1797854197
  },
  "FZi9CSB9_kk": {
   "chaine": "The D Language Foundation",
@@ -1133,6 +1189,13 @@
   "url_chaine": "https://www.youtube.com/@mapusti",
   "verifie_le": 1794128561
  },
+ "HmcMSZ93k38": {
+  "chaine": "China Observer",
+  "etat": "disponible",
+  "titre": "Mountains of Unsold RAM! China’s DDR4 Scalpers Panic: “I Lost 10 Million Yuan in a Month!”",
+  "url_chaine": "https://www.youtube.com/@ChinaObserver0",
+  "verifie_le": 1797854197
+ },
  "HqqalSHRWt8": {
   "chaine": "CNBC Television",
   "etat": "disponible",
@@ -1153,6 +1216,13 @@
   "titre": "Arch - Intelligent (edge and LLM) proxy for AI agents -  2 Minute Demo",
   "url_chaine": "https://www.youtube.com/@Arch-AI-nativeopensourceinfras",
   "verifie_le": 1794128561
+ },
+ "I6tJYMWWc3Q": {
+  "chaine": "DrakeParagon",
+  "etat": "disponible",
+  "titre": "Ben Stookey Liveaboard Cruiser Interview and Boat Tour, Part 1 of 6",
+  "url_chaine": "https://www.youtube.com/@drakeParagon",
+  "verifie_le": 1797854197
  },
  "I7mO6Ku3EiM": {
   "chaine": "Lady K Sailing",
@@ -1308,6 +1378,13 @@
   "url_chaine": "https://www.youtube.com/@ycombinator",
   "verifie_le": 1794128561
  },
+ "LGT7RjWmIzQ": {
+  "chaine": "Yachting World",
+  "etat": "disponible",
+  "titre": "Is this the ultimate expedition yacht? Onboard tour of Vinson of Antarctica with Skip Novak",
+  "url_chaine": "https://www.youtube.com/@yachtingworld",
+  "verifie_le": 1797854197
+ },
  "LPZh9BOjkQs": {
   "chaine": "3Blue1Brown",
   "etat": "disponible",
@@ -1434,6 +1511,13 @@
   "url_chaine": "https://www.youtube.com/@PewDiePie",
   "verifie_le": 1794217786
  },
+ "OJu-xWzFnzs": {
+  "chaine": "Outside Your Zone",
+  "etat": "disponible",
+  "titre": "SAILING AMATEUR LEARNS BIG LESSON",
+  "url_chaine": "https://www.youtube.com/@OutsideYourZone",
+  "verifie_le": 1797854197
+ },
  "ONQcX9s6_co": {
   "chaine": "Protorikis",
   "etat": "disponible",
@@ -1468,6 +1552,13 @@
   "titre": "How to Detect AI Slop",
   "url_chaine": "https://www.youtube.com/@languagejones",
   "verifie_le": 1794128561
+ },
+ "OYZPx4sL5sk": {
+  "chaine": "Gone with the Wynns",
+  "etat": "disponible",
+  "titre": "The Long & Exhausting Journey of Buying a Cruising Sailboat",
+  "url_chaine": "https://www.youtube.com/@gonewiththewynns",
+  "verifie_le": 1797854197
  },
  "O_zcc6Xl12g": {
   "chaine": "AI Engineer",
@@ -1532,6 +1623,13 @@
   "url_chaine": "https://www.youtube.com/@DaveShap",
   "verifie_le": 1794128561
  },
+ "PoFNVEYSvCU": {
+  "chaine": "Sailing Virgins",
+  "etat": "disponible",
+  "titre": "How To Build A Circle Raft @theyachtweek (Sailing Virgins) Ep.20",
+  "url_chaine": "https://www.youtube.com/@SailingVirgins",
+  "verifie_le": 1797854197
+ },
  "PoLV02SIi2A": {
   "chaine": "Northbound",
   "etat": "disponible",
@@ -1552,6 +1650,13 @@
   "titre": null,
   "url_chaine": null,
   "verifie_le": 1794128561
+ },
+ "QFnHXMBp1gA": {
+  "chaine": "Hitoku",
+  "etat": "disponible",
+  "titre": "Email Reply with Hitoku Draft",
+  "url_chaine": "https://www.youtube.com/@Hitokuapp",
+  "verifie_le": 1797854197
  },
  "QPKKQnijnsM": {
   "chaine": "politizane",
@@ -1623,6 +1728,13 @@
   "url_chaine": "https://www.youtube.com/@degenerativepixels",
   "verifie_le": 1794217786
  },
+ "R_rF4kcqLkI": {
+  "chaine": "JorshMan",
+  "etat": "disponible",
+  "titre": "Homer's typing Bird",
+  "url_chaine": "https://www.youtube.com/@Joshee365",
+  "verifie_le": 1797854197
+ },
  "R_uf5OfMGio": {
   "chaine": "The Cherno",
   "etat": "disponible",
@@ -1692,6 +1804,13 @@
   "titre": "Oxford Researchers Discovered How to Use AI To Learn Like A Genius",
   "url_chaine": "https://www.youtube.com/@gilesmcmullen",
   "verifie_le": 1794128561
+ },
+ "TS4AM9mPX-8": {
+  "chaine": "Vox",
+  "etat": "disponible",
+  "titre": "The right way to kill a fish",
+  "url_chaine": "https://www.youtube.com/@Vox",
+  "verifie_le": 1797854197
  },
  "TYgtG2Th6fI": {
   "chaine": "Jared Wright",
@@ -1791,12 +1910,26 @@
   "url_chaine": "https://www.youtube.com/@JohnWiseman",
   "verifie_le": 1794128561
  },
+ "V7_YE6gtDE8": {
+  "chaine": "Sailing SV Sarean",
+  "etat": "disponible",
+  "titre": "Mighty Tropical Cyclone Debbie Shows Us Her Fury (Sailing SV Sarean) Ep. 3",
+  "url_chaine": "https://www.youtube.com/@SailingSVSarean",
+  "verifie_le": 1797854197
+ },
  "VMj-3S1tku0": {
   "chaine": "Andrej Karpathy",
   "etat": "disponible",
   "titre": "The spelled-out intro to neural networks and backpropagation: building micrograd",
   "url_chaine": "https://www.youtube.com/@AndrejKarpathy",
   "verifie_le": 1794128561
+ },
+ "VRjgNgJms3Q": {
+  "chaine": "Eddy Burback",
+  "etat": "disponible",
+  "titre": "ChatGPT made me delusional",
+  "url_chaine": "https://www.youtube.com/@EddyBurback",
+  "verifie_le": 1797854197
  },
  "VUpVqzpym54": {
   "chaine": "Bailey Da Costa",
@@ -1966,6 +2099,13 @@
   "url_chaine": "https://www.youtube.com/@ArminRonacher",
   "verifie_le": 1794128561
  },
+ "Y4iVHHDi7jU": {
+  "chaine": "James McAulay",
+  "etat": "disponible",
+  "titre": "Teach Claude with SCREENSHARE. New RECORD A SKILL Feature Gives Claude Cowork Superpowers (Tutorial)",
+  "url_chaine": "https://www.youtube.com/@JamesMcAulay0",
+  "verifie_le": 1797854197
+ },
  "Y5nCw8NY8zk": {
   "chaine": "Manuel Kießling",
   "etat": "disponible",
@@ -2035,6 +2175,13 @@
   "titre": "A conversation on Claude Code",
   "url_chaine": "https://www.youtube.com/@anthropic-ai",
   "verifie_le": 1794128561
+ },
+ "YqWCBW1VrBc": {
+  "chaine": "n8n",
+  "etat": "disponible",
+  "titre": "Build n8n Workflows Without Leaving Your IDE",
+  "url_chaine": "https://www.youtube.com/@n8n-io",
+  "verifie_le": 1797854197
  },
  "YtIQVaSS5Pg": {
   "chaine": "Computer History Museum",
@@ -2365,6 +2512,13 @@
   "url_chaine": "https://www.youtube.com/@RickAstleyYT",
   "verifie_le": 1794229121
  },
+ "dX2Tk0NDMuE": {
+  "chaine": "Bloomberg Originals",
+  "etat": "disponible",
+  "titre": "When Employees Turn AI Against the Company",
+  "url_chaine": "https://www.youtube.com/@business",
+  "verifie_le": 1797854197
+ },
  "djzOBZUFzTw": {
   "chaine": "Boston Dynamics",
   "etat": "disponible",
@@ -2491,12 +2645,26 @@
   "url_chaine": "https://www.youtube.com/@Computerphile",
   "verifie_le": 1794128561
  },
+ "gYMYI0bxkJs": {
+  "chaine": "Liang Song",
+  "etat": "disponible",
+  "titre": "I made an AI that reviews iPhone apps — 1 hour of autonomous GUI work #agent #ai #automation",
+  "url_chaine": "https://www.youtube.com/@liangsong3774",
+  "verifie_le": 1797854197
+ },
  "gYgl6a-XJ8U": {
   "chaine": null,
   "etat": "indisponible",
   "titre": null,
   "url_chaine": null,
   "verifie_le": 1794229121
+ },
+ "ggaDhut7FnU": {
+  "chaine": "Hitoku",
+  "etat": "disponible",
+  "titre": "Query a document, and listen",
+  "url_chaine": "https://www.youtube.com/@Hitokuapp",
+  "verifie_le": 1797854197
  },
  "gv0WHhKelSE": {
   "chaine": "Anthropic",
@@ -2694,6 +2862,13 @@
   "url_chaine": "https://www.youtube.com/@howardjeremyp",
   "verifie_le": 1794128561
  },
+ "jliTvpTnsKY": {
+  "chaine": "Liang Song",
+  "etat": "disponible",
+  "titre": "Snapseed Black & White on iPhone: Great Filters, No Background Removal",
+  "url_chaine": "https://www.youtube.com/@liangsong3774",
+  "verifie_le": 1797854197
+ },
  "jvTVA7J925Y": {
   "chaine": "Oncell AI",
   "etat": "disponible",
@@ -2876,6 +3051,13 @@
   "url_chaine": "https://www.youtube.com/@InternetOfBugs",
   "verifie_le": 1794128561
  },
+ "nleQHxKmAos": {
+  "chaine": "Ocean Dawgs",
+  "etat": "disponible",
+  "titre": "Sailing naked - Crossing The Tehuantepec Engineless",
+  "url_chaine": "https://www.youtube.com/@oceandawgs1076",
+  "verifie_le": 1797854197
+ },
  "np_ylvc8Zj8": {
   "chaine": "Independent POV",
   "etat": "disponible",
@@ -2889,6 +3071,13 @@
   "titre": "BLACK PEARL with IYC | First Ever Full Walkthrough of the 105m (345') Sailing Yacht",
   "url_chaine": "https://www.youtube.com/@IYCvideos",
   "verifie_le": 1794217786
+ },
+ "o2YlBw3wvYQ": {
+  "chaine": "ABC News In-depth",
+  "etat": "disponible",
+  "titre": "No SOS? Questions raised over Aussie castaway's 'miracle' survival story | Media Watch",
+  "url_chaine": "https://www.youtube.com/@ABCNewsIndepth",
+  "verifie_le": 1797854197
  },
  "o37JZt6qj-4": {
   "chaine": "CodeWithCris",
@@ -2939,6 +3128,13 @@
   "url_chaine": "https://www.youtube.com/@AssociatedPress",
   "verifie_le": 1794128561
  },
+ "o_Bv7_tAOY4": {
+  "chaine": "Sailing Britaly",
+  "etat": "disponible",
+  "titre": "Saildrive Diaphragm Replacement | ⛵ Sailing Britaly ⛵ [Boat Work]",
+  "url_chaine": "https://www.youtube.com/@SailingBritaly",
+  "verifie_le": 1797854197
+ },
  "ofKJ2zauYxw": {
   "chaine": "Hashnode",
   "etat": "disponible",
@@ -2974,6 +3170,13 @@
   "url_chaine": "https://www.youtube.com/@alisonlangleyfilms5789",
   "verifie_le": 1794833521
  },
+ "p7t1Q_p2gZs": {
+  "chaine": "Alex Kantrowitz",
+  "etat": "disponible",
+  "titre": "AI Pioneer Geoffrey Hinton: AI Is Conscious, Superintelligence is Coming, And We Should Be Worried",
+  "url_chaine": "https://www.youtube.com/@Alex.kantrowitz",
+  "verifie_le": 1797854197
+ },
  "pLQCG31HSK8": {
   "chaine": "Permit",
   "etat": "disponible",
@@ -3008,6 +3211,13 @@
   "titre": "Automating B2B Sales with n8n triggering your own browser via rtrvr's Remote MCP",
   "url_chaine": "https://www.youtube.com/@retriever-ai",
   "verifie_le": 1794217786
+ },
+ "pnqyyhu5T5g": {
+  "chaine": "Sailing Ruby Rose",
+  "etat": "disponible",
+  "titre": "First Sail in the Mediterranean... And It's NOT Great! | Sailing Vlog 78 | Sailing Ruby Rose",
+  "url_chaine": "https://www.youtube.com/@sailingrubyrose",
+  "verifie_le": 1797854197
  },
  "pyRG_5dCrfg": {
   "chaine": "Internet of Bugs",
@@ -3086,6 +3296,13 @@
   "url_chaine": "https://www.youtube.com/@SethBling",
   "verifie_le": 1794128561
  },
+ "qyPCVqFUyDo": {
+  "chaine": "Y Combinator",
+  "etat": "disponible",
+  "titre": "Boris Cherny: We Cut 80% of Claude Code’s Prompt",
+  "url_chaine": "https://www.youtube.com/@ycombinator",
+  "verifie_le": 1797854197
+ },
  "qzpZQe7JT-o": {
   "chaine": "icitry",
   "etat": "disponible",
@@ -3141,6 +3358,13 @@
   "titre": "The different levels of how Claude thinks",
   "url_chaine": "https://www.youtube.com/@anthropic-ai",
   "verifie_le": 1794128561
+ },
+ "rsmju4w0nPw": {
+  "chaine": "RedMonk Tech Events",
+  "etat": "disponible",
+  "titre": "Execution in the Kingdom of Agents | Bryan Cantrill | Monktoberfest 2026",
+  "url_chaine": "https://www.youtube.com/@redmonktechevents2974",
+  "verifie_le": 1797854197
  },
  "sQYXZCUvpIc": {
   "chaine": "Armin Ronacher",
@@ -3218,6 +3442,13 @@
   "titre": "Raise or Lower a Mast with a Gin Pole",
   "url_chaine": "https://www.youtube.com/@yachtorial2809",
   "verifie_le": 1794229121
+ },
+ "tRsQsTMvPNg": {
+  "chaine": "Claude",
+  "etat": "disponible",
+  "titre": "Claude FM 🎵 music for thinking and building",
+  "url_chaine": "https://www.youtube.com/@claude",
+  "verifie_le": 1797854197
  },
  "tbDDYKRFjhk": {
   "chaine": "AI Engineer",
@@ -3491,6 +3722,13 @@
   "titre": "The A.I. Dilemma - March 9, 2023",
   "url_chaine": "https://www.youtube.com/@CenterforHumaneTechnology",
   "verifie_le": 1794128561
+ },
+ "xohxmwPfctg": {
+  "chaine": "Sampson Boat Co",
+  "etat": "disponible",
+  "titre": "Choosing the Engine (Rebuilding Tally Ho / EP87)",
+  "url_chaine": "https://www.youtube.com/@SampsonBoatCo",
+  "verifie_le": 1797854197
  },
  "xuCn8ux2gbs": {
   "chaine": "bill wurtz",
