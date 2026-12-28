@@ -1605,6 +1605,12 @@
    "verdict": "recommande"
   }
  },
+ "agents-ia:41854924": {
+  "jPhJbKBuNnA": {
+   "type_contenu": "autre",
+   "verdict": "neutre"
+  }
+ },
  "agents-ia:41872922": {
   "wOL3n8ErBAc": {
    "type_contenu": "autre",
@@ -5239,6 +5245,12 @@
    "verdict": "neutre"
   }
  },
+ "agents-ia:48747999": {
+  "7DOQlIQxz5M": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
  "agents-ia:48781814": {
   "21EYKqUsPfg": {
    "type_contenu": "autre",
@@ -5483,6 +5495,12 @@
   "XZJc1p6RE78": {
    "type_contenu": "technique",
    "verdict": "neutre"
+  }
+ },
+ "agents-ia:49265579": {
+  "KUXb7do9C-w": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
   }
  },
  "agents-ia:49318304": {
@@ -6719,6 +6737,12 @@
    "verdict": "hors_sujet"
   }
  },
+ "agents-ia:50754800": {
+  "_Bk0_Dt6TPg": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
  "agents-ia:50766409": {
   "ccx8Z1Ieols": {
    "type_contenu": "autre",
@@ -6907,6 +6931,12 @@
    "verdict": "hors_sujet"
   }
  },
+ "agents-ia:50966500": {
+  "YGoV73qx12c": {
+   "type_contenu": "conference",
+   "verdict": "neutre"
+  }
+ },
  "agents-ia:50973742": {
   "6AgOfiZOWiY": {
    "type_contenu": "autre",
@@ -6919,8 +6949,74 @@
    "verdict": "neutre"
   }
  },
+ "agents-ia:50983062": {
+  "Ghu6Od2nCuA": {
+   "type_contenu": "autre",
+   "verdict": "neutre"
+  }
+ },
  "agents-ia:50984603": {
   "drOg1MMECHI": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
+ "agents-ia:50992349": {
+  "jPhJbKBuNnA": {
+   "type_contenu": "retour_experience",
+   "verdict": "recommande"
+  }
+ },
+ "agents-ia:51003360": {
+  "rsmju4w0nPw": {
+   "type_contenu": "conference",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:51004502": {
+  "YGoV73qx12c": {
+   "type_contenu": "conference",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:51020941": {
+  "-JlxuQ7tPgQ": {
+   "type_contenu": "autre",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:51031683": {
+  "_Bk0_Dt6TPg": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
+ "agents-ia:51055158": {
+  "BKorP55Aqvg": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
+ "agents-ia:51055391": {
+  "KUXb7do9C-w": {
+   "type_contenu": "autre",
+   "verdict": "hors_sujet"
+  }
+ },
+ "agents-ia:51058419": {
+  "Ok6QdZHCcI8": {
+   "type_contenu": "retour_experience",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:51063211": {
+  "Ghu6Od2nCuA": {
+   "type_contenu": "conference",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:51086516": {
+  "7DOQlIQxz5M": {
    "type_contenu": "autre",
    "verdict": "hors_sujet"
   }
@@ -8066,6 +8162,12 @@
  "agents-ia:reddit:1xki7po": {
   "cFdoXn6yvE4": {
    "type_contenu": "autre",
+   "verdict": "neutre"
+  }
+ },
+ "agents-ia:reddit:1xmqn8b": {
+  "Ok6QdZHCcI8": {
+   "type_contenu": "conference",
    "verdict": "neutre"
   }
  },

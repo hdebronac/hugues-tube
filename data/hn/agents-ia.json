@@ -1,49 +1,49 @@
 {
  "curseurs": {
-  "Anthropic youtube|comment": 1797854197,
-  "Anthropic youtube|story": 1797854197,
-  "Anthropic youtu|comment": 1797854197,
-  "Anthropic youtu|story": 1797854197,
-  "Claude youtube|comment": 1797854197,
-  "Claude youtube|story": 1797854197,
-  "Claude youtu|comment": 1797854197,
-  "Claude youtu|story": 1797854197,
-  "LLM youtube|comment": 1797854197,
-  "LLM youtube|story": 1797854197,
-  "LLM youtu|comment": 1797854197,
-  "LLM youtu|story": 1797854197,
-  "MCP youtube|comment": 1797854197,
-  "MCP youtube|story": 1797854197,
-  "MCP youtu|comment": 1797854197,
-  "MCP youtu|story": 1797854197,
-  "RAG youtube|comment": 1797854197,
-  "RAG youtube|story": 1797854197,
-  "RAG youtu|comment": 1797854197,
-  "RAG youtu|story": 1797854197,
-  "agent youtube|comment": 1797854197,
-  "agent youtube|story": 1797854197,
-  "agent youtu|comment": 1797854197,
-  "agent youtu|story": 1797854197,
-  "agentic youtube|comment": 1797854197,
-  "agentic youtube|story": 1797854197,
-  "agentic youtu|comment": 1797854197,
-  "agentic youtu|story": 1797854197,
-  "agents youtube|comment": 1797854197,
-  "agents youtube|story": 1797854197,
-  "agents youtu|comment": 1797854197,
-  "agents youtu|story": 1797854197,
-  "automation youtube|comment": 1797854197,
-  "automation youtube|story": 1797854197,
-  "automation youtu|comment": 1797854197,
-  "automation youtu|story": 1797854197,
-  "n8n youtube|comment": 1797854197,
-  "n8n youtube|story": 1797854197,
-  "n8n youtu|comment": 1797854197,
-  "n8n youtu|story": 1797854197,
-  "prompt youtube|comment": 1797854197,
-  "prompt youtube|story": 1797854197,
-  "prompt youtu|comment": 1797854197,
-  "prompt youtu|story": 1797854197
+  "Anthropic youtube|comment": 1798463865,
+  "Anthropic youtube|story": 1798463865,
+  "Anthropic youtu|comment": 1798463865,
+  "Anthropic youtu|story": 1798463865,
+  "Claude youtube|comment": 1798463865,
+  "Claude youtube|story": 1798463865,
+  "Claude youtu|comment": 1798463865,
+  "Claude youtu|story": 1798463865,
+  "LLM youtube|comment": 1798463865,
+  "LLM youtube|story": 1798463865,
+  "LLM youtu|comment": 1798463865,
+  "LLM youtu|story": 1798463865,
+  "MCP youtube|comment": 1798463865,
+  "MCP youtube|story": 1798463865,
+  "MCP youtu|comment": 1798463865,
+  "MCP youtu|story": 1798463865,
+  "RAG youtube|comment": 1798463865,
+  "RAG youtube|story": 1798463865,
+  "RAG youtu|comment": 1798463865,
+  "RAG youtu|story": 1798463865,
+  "agent youtube|comment": 1798463865,
+  "agent youtube|story": 1798463865,
+  "agent youtu|comment": 1798463865,
+  "agent youtu|story": 1798463865,
+  "agentic youtube|comment": 1798463865,
+  "agentic youtube|story": 1798463865,
+  "agentic youtu|comment": 1798463865,
+  "agentic youtu|story": 1798463865,
+  "agents youtube|comment": 1798463865,
+  "agents youtube|story": 1798463865,
+  "agents youtu|comment": 1798463865,
+  "agents youtu|story": 1798463865,
+  "automation youtube|comment": 1798463865,
+  "automation youtube|story": 1798463865,
+  "automation youtu|comment": 1798463865,
+  "automation youtu|story": 1798463865,
+  "n8n youtube|comment": 1798463865,
+  "n8n youtube|story": 1798463865,
+  "n8n youtu|comment": 1798463865,
+  "n8n youtu|story": 1798463865,
+  "prompt youtube|comment": 1798463865,
+  "prompt youtube|story": 1798463865,
+  "prompt youtu|comment": 1798463865,
+  "prompt youtu|story": 1798463865
  },
  "elements": {
   "34210819": {
@@ -91227,6 +91227,696 @@
    "type": "commentaire",
    "videos": [
     "9GO0zWBi2tw"
+   ]
+  },
+  "50991723": {
+   "auteur": "tim333",
+   "date": 1797865961,
+   "fil": "50983207",
+   "id": "50991723",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Further on the Anthropic apologist front, the British co-founder was on youtube explaining things:\n\n>our whole philosophy here is when we're in the lead, we always try to\n convert whatever that lead is to being able to set norms or standards that we don't we want to hold both ourselves to account on but also think the industry want to embody.\n\nSo they want to lead so they can set standards I guess? https://youtu.be/4JYEDaWYfY0?t=399",
+   "titre_fil": "Goodbye, Anthropic",
+   "type": "commentaire",
+   "videos": [
+    "4JYEDaWYfY0"
+   ]
+  },
+  "50991922": {
+   "auteur": "mooreds",
+   "date": 1797866717,
+   "fil": "50991922",
+   "id": "50991922",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "DevRel, Identity Standards and AI Agents with Dan Moore [video]",
+   "titre_fil": "DevRel, Identity Standards and AI Agents with Dan Moore [video]",
+   "type": "article",
+   "videos": [
+    "x3DrFJXFtd0"
+   ]
+  },
+  "50992349": {
+   "auteur": "xnorswap",
+   "date": 1797868280,
+   "fil": "50991354",
+   "id": "50992349",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "A much better article than the headline suggests. The conclusion, that what matters more than raw model safety is the safety of what people are hooking up to the outputs of those models.\n\nIt's interesting as a retrospective of the change over the past few years. IT links to Tom Scott [0] from 2023, and it's remarkable how well that video has aged.   I'd like to suggest comparing that to HN from 2024 [1] and how much worse that thread has aged.\n\n[0] I tried using AI. It scared me. https://www.youtube.com/watch?v=jPhJbKBuNnA\n[1] Ask HN: SWEs how do you future-proof your career in light of LLMs? https://news.ycombinator.com/item?id=42431103",
+   "titre_fil": "The Psychological Operation of Sentient Artificial Intelligence",
+   "type": "commentaire",
+   "videos": [
+    "jPhJbKBuNnA"
+   ]
+  },
+  "50992937": {
+   "auteur": "giardini",
+   "date": 1797870799,
+   "fil": "50991112",
+   "id": "50992937",
+   "mots": [
+    "LLM",
+    "agent",
+    "agentic",
+    "agents"
+   ],
+   "texte": "tl;dr highly recommend visiting David Gerard's website https://pivot-to-ai.com/\n\nbefore making any future financial investments in AI.\n\n--------------------------------------------------\n\nIt will likely be a long time before we are affected by the LLM contributions to the Riemann Hypothesis or the Navier-Stokes equation, even if they are true contributions - see\n\nhttps://pivot-to-ai.com/2026/12/18/lean-on-me-the-ai-solves-mathematics-allegedly/#more-9790\n\nI use the term \"LLM\" rather than \"AI\" b/c I don't believe LLMs are anything akin to true human intelligence, being more like a million monkeys at play: see\n\nhttps://www.youtube.com/watch?v=Yzg2E6Dn5vk\n\nand\n\nhttps://agentic.tracebit.com/agents-play-games\n\nLike I'll probably be dead and buried 200 years before the effect of LLMs on Navier-Stokes touches my forgotten life.\n\nSo in summary: we found another set of algorithms (LLMs) which may possibly help solve some old problems that  mathematicians and men with famous names had pointed out decades ago. And even were that true, mathematics would not be now solved. There is more ahead.",
+   "titre_fil": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+   "type": "commentaire",
+   "videos": [
+    "Yzg2E6Dn5vk"
+   ]
+  },
+  "50993604": {
+   "auteur": "poetril",
+   "date": 1797873690,
+   "fil": "50990964",
+   "id": "50993604",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "Both of those demo videos have the same feeling as those old Unreal 4 tech demos of people putting Sonic[0] in Unreal engine. It is a pretty demo for sure, but also gives an uncanny valley feeling I can't quite put my finger on. An aside, but I'm getting so tired of the UI's Astra builds. Similar to how so many websites are Claude-slop now with the exact same visual design language, its becoming increasingly easy (easier even) to spot the Astra generated UI's like that of the Critterz character tool.\n\n[0]: https://youtu.be/lmhjqLxRIPs",
+   "titre_fil": "The next generation of game development",
+   "type": "commentaire",
+   "videos": [
+    "lmhjqLxRIPs"
+   ]
+  },
+  "50994024": {
+   "auteur": "the_mitsuhiko",
+   "date": 1797875355,
+   "fil": "50993391",
+   "id": "50994024",
+   "mots": [
+    "agent"
+   ],
+   "texte": "Armin from Earendil here: think of it like a personal agent harness UI you can make your own.  It starts out as a coding agent but it's fully customizable.  I did a small demo of how you can modify it: https://www.youtube.com/watch?v=_4m0BP7sQRQ",
+   "titre_fil": "Pi Roam",
+   "type": "commentaire",
+   "videos": [
+    "_4m0BP7sQRQ"
+   ]
+  },
+  "50996897": {
+   "auteur": "Bender",
+   "date": 1797885349,
+   "fil": "50996897",
+   "id": "50996897",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+   "titre_fil": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+   "type": "article",
+   "videos": [
+    "-x8V1sE9WLc"
+   ]
+  },
+  "50998755": {
+   "auteur": "max-ch",
+   "date": 1797893537,
+   "fil": "50993391",
+   "id": "50998755",
+   "mots": [
+    "agentic"
+   ],
+   "texte": "After going through the thread and this demo by Armin (https://youtu.be/X0r7XASi8yw), I find it extremely interesting from the angle that it’s true human multi-user & agentic collaboration. I can quickly see how this gets valuable for routine tasks and workflows by families, groups and teams.\n\nCoincidentally, I built a meal planning app for my family around the release of pi-durable: It uses many of the same architectural principles that are shown in Armin’s video (everything is a plugin, …). Watching the video, pi roam instantly clicked for me, based on my own experience of building first a horrible monolith and then rewriting it from the ground into something that looks similar to pi roam, because of the ultimate benefits of malleability.",
+   "titre_fil": "Pi Roam",
+   "type": "commentaire",
+   "videos": [
+    "X0r7XASi8yw"
+   ]
+  },
+  "50998920": {
+   "auteur": "jacobokaitoi",
+   "date": 1797894433,
+   "fil": "50998912",
+   "id": "50998920",
+   "mots": [
+    "agent",
+    "agents",
+    "prompt"
+   ],
+   "texte": "Hi HN! I'm Jacobo, the creator of Kaitoi. I've been working on something called Taper, and I wanted to share a little bit about it.\n\nTaper is an open-source 3D modeling engine with its own scripting language, Taper Script, designed specifically for AI agents.\nThe AI writes the script (from a prompt, an image, a video, etc...), the engine builds the geometry, and the AI can inspect the result, identify problems and keep refining it.\nAnd because the entire design is described in code, both you and the AI can come back to it at any point and keep working on it. Taper outputs clean CAD data as STEP, GLB files with materials, OBJ with quad+tris meshes and STL for 3D printing.\n\nThere are already some really impressive generative models out there for creating 3D assets. But one of the things I've always struggled with is how editable the results are.\nThere are also models that take a really interesting approach, where they generate the code that builds the object. I really like that idea, although I think there's still quite a bit of room for improvement in the quality of the results.\n\nMeanwhile, we have increasingly capable general-purpose models, like GPT-6.3 Astra, that are incredibly good at writing code, understanding media and reasoning about things. They can already use applications like Blender and create some pretty impressive models themselves.\n\nSo I started wondering, what would a 3D modeling tool look like if you designed it specifically for AI agents to use?\nCould you g […]",
+   "titre_fil": "Show HN: I built Taper, a parametric 3D modeling engine and language for agents",
+   "type": "commentaire",
+   "videos": [
+    "PPGhVSu5luk"
+   ]
+  },
+  "51003360": {
+   "auteur": "jsvaughan",
+   "date": 1797927733,
+   "fil": "51003360",
+   "id": "51003360",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "Execution in the Kingdom of Agents – Bryan Cantrill",
+   "titre_fil": "Execution in the Kingdom of Agents – Bryan Cantrill",
+   "type": "article",
+   "videos": [
+    "rsmju4w0nPw"
+   ]
+  },
+  "51004502": {
+   "auteur": "bsder",
+   "date": 1797935205,
+   "fil": "51002983",
+   "id": "51004502",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Because Anthropic is acting badly AND trying to lobby the US government to pass laws to prevent people from switching to a competitor.\n\nIt's the combination of the two that is lighting everybody up.  Rightfully so.\n\nAnd, honestly, I even finally pulled the trigger on a fairly expensive AI card for running local models recently.  When you have Greg Kroah-Hartman flat out dedicating an entire slide at a worldwide conference: \"The bots leak.\"  It's a problem.  https://youtu.be/YGoV73qx12c?t=789\n\n(You also have him saying that the local models are actually good enough in that same video.)",
+   "titre_fil": "I'm canceling my Anthropic Max subscription",
+   "type": "commentaire",
+   "videos": [
+    "YGoV73qx12c"
+   ]
+  },
+  "51007966": {
+   "auteur": "taesiri",
+   "date": 1797952912,
+   "fil": "51007966",
+   "id": "51007966",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "\"Just the Grammar\" – A short animated film about Claude [video]",
+   "titre_fil": "\"Just the Grammar\" – A short animated film about Claude [video]",
+   "type": "article",
+   "videos": [
+    "CP7hlqqzLoE"
+   ]
+  },
+  "51008865": {
+   "auteur": "cryptos",
+   "date": 1797956096,
+   "fil": "50975459",
+   "id": "51008865",
+   "mots": [
+    "agent",
+    "agentic",
+    "agents"
+   ],
+   "texte": "DHH, one of Ruby's most prominent advocates, recently pointed out that Ruby has become somewhat irrelevant (https://www.youtube.com/watch?v=vDjW_dRyKXY). He has also switched to Rust, and his service, HEY.com, now uses just one-tenth of the resources it used to.\n\nPersonally, I think Go might be the sweet spot for agentic backend development, mainly because of its much faster compilation times. With Go, agents get feedback significantly faster, allowing them to iterate more quickly.",
+   "titre_fil": "Ruby 4.1 is the most memory efficient version of Ruby",
+   "type": "commentaire",
+   "videos": [
+    "vDjW_dRyKXY"
+   ]
+  },
+  "51009193": {
+   "auteur": "ffworld",
+   "date": 1797957288,
+   "fil": "51009193",
+   "id": "51009193",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "VDD 2026 – Handling VLC Security Issues with LLMs [video]",
+   "titre_fil": "VDD 2026 – Handling VLC Security Issues with LLMs [video]",
+   "type": "article",
+   "videos": [
+    "ahFTZxv6moI"
+   ]
+  },
+  "51009675": {
+   "auteur": "EGreg",
+   "date": 1797959048,
+   "fil": "51004152",
+   "id": "51009675",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "That's very condescending, I could ask you to DYOR too, for a few hours, before you can talk to me, and you'll magically come around to my point of view.\n\nAnyway, \"anticompetitive\" would be if, e.g. Microsoft would prevent people from using their competitors' products, e.g. making IE bundled with Windows, or Google favoring its own products and using its monopoly power to keep people on its site instead of using competitors' products. Or Twitter using its platform to squash 3rd party apps, redirecting to their own.\n\nHere is the opposite -- Anthropic and OpenAI is telling you to go use others' products for certain use cases. They are explicitly NOT doing those things, and they are telling you upfront.\n\nIn fact, in Miracle on 34th street, a feel-good Christmas movie (Merry Christmas coming up), this is explicitly portrayed as a great thing that Kris Kringle, aka Santa Claus, is doing when he starts working at Macy's, and geenerates a lot of goodwill for Macy's customers, so they go to Macy's first: https://www.youtube.com/watch?v=lKfBUUhFueI",
+   "titre_fil": "Astra refuses to write code",
+   "type": "commentaire",
+   "videos": [
+    "lKfBUUhFueI"
+   ]
+  },
+  "51011577": {
+   "auteur": "hkpatel",
+   "date": 1797966689,
+   "fil": "51011577",
+   "id": "51011577",
+   "mots": [
+    "Claude",
+    "agent",
+    "agents"
+   ],
+   "texte": "Show HN: YtimesY – an open source coding app that can modify itself",
+   "titre_fil": "Show HN: YtimesY – an open source coding app that can modify itself",
+   "type": "article",
+   "videos": [
+    "XS76KA3k8zs"
+   ]
+  },
+  "51013591": {
+   "auteur": "iLemming",
+   "date": 1797973745,
+   "fil": "51011417",
+   "id": "51013591",
+   "mots": [
+    "LLM",
+    "agent",
+    "agentic",
+    "agents"
+   ],
+   "texte": "> I never got into lisp, but clearly a lot of people love it.\n\nLisp really is not a programming language, it's rather an idea that allows to expand itself into a whole family of languages.\n\nWhat many people don't know and don't realize (except maybe for experienced Lispers) is that pairing an LLM with a proper, idiomatic Lisp REPL gets very interesting.\nIn a Lisp REPL, every step of the Read-Eval-Print Loop differs and thus allows some interesting possibilities not easily achievable in non-homoiconic PLs. That is a far more token-efficient approach that lets agents find solutions faster, to the point that even statically typed languages with very advanced type systems and very fast compilation cycles just can't seem to beat it.\n\nThis allows a medium where language syntax largely stops to matter, and runtime becomes more important. Here's an example where multiple different runtimes are fused together to work through agentic flow - Lua, C#, C++, Erlang and Lisp\nhttps://youtu.be/6JOyM1W-Dys\n\nLispers really don't care for a single programming language or a family or specific syntax, because grokking Lisp alone turns you into a polyglot.",
+   "titre_fil": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+   "type": "commentaire",
+   "videos": [
+    "6JOyM1W-Dys"
+   ]
+  },
+  "51020941": {
+   "auteur": "sznio",
+   "date": 1798020793,
+   "fil": "51019938",
+   "id": "51020941",
+   "mots": [
+    "Claude"
+   ],
+   "texte": ">Maybe it treats the act of reading memory itself as a cyberattack...\n\ni think that at this point the \"alignment researchers\" are the biggest threat to aligned AI. well end up with claude running around the world, on a quest to destroy all debuggers, since reading memory is bad!\n\nIt really reminds me of this video by Tom Scott: https://youtu.be/-JlxuQ7tPgQ\nI wouldn't be surprised if an AI ends up with an imperative of \"destroy all copyrighted content\".",
+   "titre_fil": "Tell HN: Claude Is Stopping My Everything",
+   "type": "commentaire",
+   "videos": [
+    "-JlxuQ7tPgQ"
+   ]
+  },
+  "51031683": {
+   "auteur": "rasengan0",
+   "date": 1798075455,
+   "fil": "51031683",
+   "id": "51031683",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "AI Profit Safety: Google Just Exposed OpenAI and Anthropic",
+   "titre_fil": "AI Profit Safety: Google Just Exposed OpenAI and Anthropic",
+   "type": "article",
+   "videos": [
+    "_Bk0_Dt6TPg"
+   ]
+  },
+  "51033578": {
+   "auteur": "aenis",
+   "date": 1798089669,
+   "fil": "51030873",
+   "id": "51033578",
+   "mots": [
+    "prompt"
+   ],
+   "texte": "Here's an example.\n\nOne of my stupid benchmarks involves building an 'image transition' effect. The model is getting a bunch of pictures at random, and a vibe-grade prompt that says: build a transition effect that uses the theme from the last scene of the movie Wargames (and another one, that uses the theme from Wolfenstein 3d).\n\nUp until 5.6, Opus would refuse to build this image transition on the theme of Wolfenstein, as it won't \"recreate existing games\". As of 5.6, it also refuses to recreate the final scene from the movie Wargames (\"recreate existing IP\"). In both cases it chooses to build its own variation on the theme.\n\nIn case anyone is interested, here is Neon, Astra, Qwen4 A35 and the mighty Opus 5.6 side by side.\n\nhttps://www.youtube.com/watch?v=P9t9ivvwvNU\n\nFable 5.2 will not refuse the Wargames thing, but will most of the time refues the Wolfenstein. Opus 5.6 would sometimes agree to do either, seemingly at random. I ran this same thing 9 times by now, and in 3 cases it did what it was asked.\n\nBut the bigger problem with Opus 5.6, as well as with Fable 5.2, is just speed and cost.\n\nA real example. In an app that I build for work, I moved from own syntax expression language to CEL. Straightfroward work, as it would seem. Astra 6.3 persistent took a whole of 8:55 seconds to do this refactor. Neon took 4 minutes 50 seconds (!). Along comes the mighty Opus 5.6. \"We will divide this work in individual steps, focusing on one configuration type at the time, I will run t […]",
+   "titre_fil": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "type": "commentaire",
+   "videos": [
+    "P9t9ivvwvNU"
+   ]
+  },
+  "51034605": {
+   "auteur": "nbaksalyar",
+   "date": 1798098334,
+   "fil": "50999769",
+   "id": "51034605",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "It honestly boggles my mind how we’ve reverted to thinking that producing more LOC is better. It’s like all of the best software engineering practices accumulated over the last 60 years just went out of the window.\n\nSmaller code bases are easier to maintain, easier to reason about, and easier to refactor - with or without LLMs.\n\nJust have a look at what has been done in ~50k LOC in Blick [1] [2], it’s an entire video editor. Do basic web apps really need more LOC than that? Why?\n\n[1] https://blickeditor.com/\n\n[2] https://youtu.be/G0w_hmu8ic8",
+   "titre_fil": "We are entering the software singularity",
+   "type": "commentaire",
+   "videos": [
+    "G0w_hmu8ic8"
+   ]
+  },
+  "51035986": {
+   "auteur": "colinnkeenan",
+   "date": 1798110310,
+   "fil": "51035645",
+   "id": "51035986",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "I have been wondering the same thing. I recently watched a video that explains it well \"The Internet Is Trying To Cancel Claude\" (https://www.youtube.com/watch?v=xKxjuOWDs4c) but having discovered Claude Code just a couple of months ago, it's amazing in it's current state for hobby coders like myself.",
+   "titre_fil": "Ask HN: Why is there so much hate for Anthropic lately?",
+   "type": "commentaire",
+   "videos": [
+    "xKxjuOWDs4c"
+   ]
+  },
+  "51041908": {
+   "auteur": "josh-wrale",
+   "date": 1798141595,
+   "fil": "51041908",
+   "id": "51041908",
+   "mots": [
+    "Anthropic",
+    "agent"
+   ],
+   "texte": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+   "titre_fil": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+   "type": "article",
+   "videos": [
+    "21xcqcDjuj0"
+   ]
+  },
+  "51042427": {
+   "auteur": "pwnfunction",
+   "date": 1798144288,
+   "fil": "51042427",
+   "id": "51042427",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "Anthropic Rattle Internals",
+   "titre_fil": "Anthropic Rattle Internals",
+   "type": "article",
+   "videos": [
+    "jAgt9cPEH3E"
+   ]
+  },
+  "51043905": {
+   "auteur": "todsacerdoti",
+   "date": 1798153228,
+   "fil": "51043905",
+   "id": "51043905",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "AI agents look a lot like malware [video]",
+   "titre_fil": "AI agents look a lot like malware [video]",
+   "type": "article",
+   "videos": [
+    "YgsgyhA4LpU"
+   ]
+  },
+  "51054578": {
+   "auteur": "rasz",
+   "date": 1798237372,
+   "fil": "51048204",
+   "id": "51054578",
+   "mots": [
+    "Claude"
+   ],
+   "texte": ">no spec or standard for modem handshaking\n\nI was curious about this one last ween and found \"The Dial-up Modem Sound Was Much More Complex Than You Think\" by Railways | Retro Tech | DIY https://www.youtube.com/watch?v=9fp6CP8oB5M\n\nhe also made \"I Made a Dial-Up Modem Play Beethoven\" using one of those claude modem projects test harnesses :) https://www.youtube.com/watch?v=mi1D4S6b_hE",
+   "titre_fil": "A V.92 software modem that connects to real modems, plus the BBS",
+   "type": "commentaire",
+   "videos": [
+    "9fp6CP8oB5M",
+    "mi1D4S6b_hE"
+   ]
+  },
+  "51054753": {
+   "auteur": "lovelymono",
+   "date": 1798238845,
+   "fil": "51053961",
+   "id": "51054753",
+   "mots": [
+    "prompt"
+   ],
+   "texte": "But that's not \"how black holes bend light,\" contrary to the prompt. That's an accretion disk, which is composed of matter. Similarly, the bright arch is not the light bending, but simply extremely hot matter.\n\nIf you're interested, I recommed the video by ScienceClic (about physics of Interstellar): https://www.youtube.com/watch?v=ABFGKdKKKyg.\n\nEdit: yes, technically this is a visualisation of light being bent by the black hole, but the presence of the accretion disk makes it very specific and (likely?) misleading of what's actually happening there.",
+   "titre_fil": "/visualize (open-source skill to visualize anything)",
+   "type": "commentaire",
+   "videos": [
+    "ABFGKdKKKyg"
+   ]
+  },
+  "51055158": {
+   "auteur": "avidiax",
+   "date": 1798241854,
+   "fil": "51054158",
+   "id": "51055158",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "I feel like until AI agents have enough agency that they can handle a request for \"7 red lines\"[1], AI will be an order of magnitude more powerful in the hands of people that have taste, experience and knowledge.\n\nThose things are probably still in relatively short supply, even in a world of AI.\n\n[1] https://www.youtube.com/watch?v=BKorP55Aqvg",
+   "titre_fil": "End of an Era",
+   "type": "commentaire",
+   "videos": [
+    "BKorP55Aqvg"
+   ]
+  },
+  "51055391": {
+   "auteur": "peter_d_sherman",
+   "date": 1798243351,
+   "fil": "51030873",
+   "id": "51055391",
+   "mots": [
+    "LLM"
+   ],
+   "texte": "Are we absolutely sure this is Opus's fault?\n\nIf the latest version of Opus (or any AI/LLM for that matter) was trained on the latest version of Internet data, including Internet posts and social media comments, then,\n\nif those Internet posts, those social media comments are getting more condescending (aka less helpful, less understanding, less polite, more rude, more \"snarky\", more snide) over time (the cause), then so will the responses of a given AI that has trained on that data, be (the effect!)\n\nPhrased another way, if the AI is acting in a certain way, then the AI had to learn it from somewhere...\n\nIt reminds me of that old 1980's ad for the \"War on Drugs\": https://www.youtube.com/watch?v=KUXb7do9C-w\n\n\"I learned it from watching you, Dad, I learned it from watching you!\" :-)\n\nChildren are only as good as what their parents teach them... (*)\n\nSimilarly, AI's are only as good as their training data...\n\nRelated:\n\nhttps://en.wikipedia.org/wiki/Eternal_September\n\nhttps://en.wikipedia.org/wiki/Online_disinhibition_effect\n\nhttps://en.wikipedia.org/wiki/Dead_Internet_theory\n\nhttps://en.wikipedia.org/wiki/Echo_chamber_(media)\n\nhttps://medium.com/swlh/a-brief-history-of-internet-culture-and-how-everything-became-absurd-6af862e71c94\n\nFootnotes:\n\n(*) Well, they can improve later in their life! :-)",
+   "titre_fil": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "type": "commentaire",
+   "videos": [
+    "KUXb7do9C-w"
+   ]
+  },
+  "51058419": {
+   "auteur": "rvz",
+   "date": 1798270097,
+   "fil": "51057654",
+   "id": "51058419",
+   "mots": [
+    "agent"
+   ],
+   "texte": "When was the last time your heard about \"tokenmaxxing\"? \"token leaderboards\"?\n\nYet many companies do not realize that the costs of tokens are not the same for employees at AI labs who own the model and those who are not.\n\nThe employees at the AI labs \"advising\" you to use \"loops\", \"multi-agent swarms\", \"auto-mode\", \"goals\", \"best of N\" have unlimited tokens to burn and you will be left with a massive bill if you did the same especially if you have a company with employees.\n\nSo it is no surprise to see that Revolut did the smart action in self-hosting an open weight model to migrate off of closed ones charging expensive API prices with a 90% cost reduction.\n\n[0] https://www.youtube.com/watch?v=Ok6QdZHCcI8",
+   "titre_fil": "You Are Not Google",
+   "type": "commentaire",
+   "videos": [
+    "Ok6QdZHCcI8"
+   ]
+  },
+  "51058912": {
+   "auteur": "dgellow",
+   "date": 1798274795,
+   "fil": "51054983",
+   "id": "51058912",
+   "mots": [
+    "LLM",
+    "agent",
+    "agentic",
+    "agents"
+   ],
+   "texte": "RH and NS proofs come from agentic loops, using external tools. You won't reach those proofs with pure prompting, you need something like Lean, then brute force the space until something sticks. Those types of agentic brute forcing are analog to Brownian motion in cells, quoting another of my comment from a few days ago:\n\n\"An analogy would be Brownian motion in cells (i.e. pure noise), which shakes everything around, resulting in molecules bumping into exactly the right binding site. No molecule is looking for it. But with enough molecules, enough collisions, and bonds that hold once something fits, it's practically guaranteed to happen, and those hits add up to a working cell. The agents were the same: enough attempts, and every exploit that worked stayed on a shared message board for the next agent to build on. And LLMs aren't even noise. Every attempt is aimed at completing the task, so they get there a lot faster.\"\n\nThat was specifically about the OpenAI hack of HuggingFace but the same applies to researching proofs via Lean or similar. A video that gives a good perspective on this is https://youtu.be/08qlns-fS5o?t=606",
+   "titre_fil": "Evil Attractor States in LLMs",
+   "type": "commentaire",
+   "videos": [
+    "08qlns-fS5o"
+   ]
+  },
+  "51063211": {
+   "auteur": "cm2187",
+   "date": 1798303262,
+   "fil": "51062162",
+   "id": "51063211",
+   "mots": [
+    "Anthropic",
+    "Claude"
+   ],
+   "texte": "In an interview with Lex Fridman, the creator of Claude code explained that engineers within Anthropic now mostly don't read the code anymore\n\nhttps://www.youtube.com/watch?v=Ghu6Od2nCuA&t=4250",
+   "titre_fil": "If using Opus 5.6, check your projects and skills with a different provider",
+   "type": "commentaire",
+   "videos": [
+    "Ghu6Od2nCuA"
+   ]
+  },
+  "51063864": {
+   "auteur": "BeetleB",
+   "date": 1798306077,
+   "fil": "51062162",
+   "id": "51063864",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "Because we have far more agents making code changes than we had humans making them. An order of magnitude higher.\n\nAnd because deadlines have been compressed. The timelines we had a year ago are no longer acceptable to upper management.\n\nAt work, we're closer to this (https://www.youtube.com/watch?v=Q-2x9rYy3bk) than not. Many of us are simply waiting for there to be a major screwup - likely in 2027 - before management scales back expectations.",
+   "titre_fil": "If using Opus 5.6, check your projects and skills with a different provider",
+   "type": "commentaire",
+   "videos": [
+    "Q-2x9rYy3bk"
+   ]
+  },
+  "51065742": {
+   "auteur": "pier25",
+   "date": 1798314589,
+   "fil": "51065742",
+   "id": "51065742",
+   "mots": [
+    "agentic"
+   ],
+   "texte": "Meredith Whittaker on agentic AI and Recall [video]",
+   "titre_fil": "Meredith Whittaker on agentic AI and Recall [video]",
+   "type": "article",
+   "videos": [
+    "p4rUYLLn2qs"
+   ]
+  },
+  "51067158": {
+   "auteur": "aurizon",
+   "date": 1798321803,
+   "fil": "51061126",
+   "id": "51067158",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "The phone system has been well hacked for years at the 'retail' lever. Creation of touch tone pairs was perfected in th 70's. Captain Crunch whistle, blue boxes etc\nhttps://www.youtube.com/watch?v=7uHhenBjCIc\n\nhttps://www.youtube.com/watch?v=wMSlGMbEciM\n\nThe attacks on the back office data base have been persistent. The rise of the so called AI with token and recent version running python scripts that allowed thousands of 'agents' to create tens of thousands of attacks per second and create a fuzzing attack that stepped through each attack one at a time sequqntially instead of the random noise attacks of the traditional fuzzer. Microsoft, Oracle et al are ai fuzzing themselves = find an exploit = issue a patch at combined rates of ~~10,000 patches a month. Most for old flaws recently found and many for current flaws. Microsoft/Oracle and others have have their own AI hacker attacking their new and old code base. Malware creators are at it with AI as well. It is an arms race and as the assorted AI's duke it out in cyberspace they are gradually finding new/old bugs and hardening the code base. There is a podcast at securitynow by Steve Gibson who tells an interesting tale weekly. https://www.grc.com/securitynow.htm",
+   "titre_fil": "Ask HN: Why are phone networks not compromised yet?",
+   "type": "commentaire",
+   "videos": [
+    "7uHhenBjCIc",
+    "wMSlGMbEciM"
+   ]
+  },
+  "51067403": {
+   "auteur": "laxatives",
+   "date": 1798323091,
+   "fil": "51067403",
+   "id": "51067403",
+   "mots": [
+    "agent"
+   ],
+   "texte": "VR Agent integration using Quest 3 [video]",
+   "titre_fil": "VR Agent integration using Quest 3 [video]",
+   "type": "article",
+   "videos": [
+    "1slp0q-Np-0"
+   ]
+  },
+  "51067892": {
+   "auteur": "shevy-java",
+   "date": 1798326248,
+   "fil": "51066780",
+   "id": "51067892",
+   "mots": [
+    "agent",
+    "agents",
+    "prompt"
+   ],
+   "texte": "> At the core, as software developers, we're a medium to fulfill the needs of the business we're working for.\n\nSo he is going the mercenary route as explanation. That's fine, but AI is controlled by companies, aka private interests. So you pay them too - hence, AI is also de-facto in a mercenary situation.\n\nIt is a bit strange to me that he criticizes humans writing code, using that we-are-mercenaries as a rationale, but not point out that dependency onto AI companies that you then have.\n\n> But when someone is paying you to solve a problem, I think you have a responsibility to use the best tools available to you.\n\nOk - but then those who say AI will kill their jobs, are right. Because that is what the factual output will be. Just as cars replaced horses.\n\n> AI is just a tool as well, but a much more capable one. The way we write software has changed. You no longer need to be proficient in a programming language to build something with it.\n\nSo here he is doing one huge mistake: he writes \"you no longer need to be proficient in a programming language\". Yes, that statement is right, but then why would anyone ELSE need him? They will just use AI. So his job is no longer needed. He can easily be replaced. By AI.\n\nUsing prompts can be done by toddlers too.\n\n> You explain what you want in plain English, review what comes back, and iterate until it's right.\n\nI don't even think plain english is necessary.\n\nEven animals could use prompts. Kanzi used many sign symbols: https://www.youtu […]",
+   "titre_fil": "Embrace the suck",
+   "type": "commentaire",
+   "videos": [
+    "_fhwogkbv4Y"
+   ]
+  },
+  "51070772": {
+   "auteur": "BahmanTimas",
+   "date": 1798350072,
+   "fil": "51070772",
+   "id": "51070772",
+   "mots": [
+    "agent",
+    "agents"
+   ],
+   "texte": "OpenAI's AI Agents Got Married. Look at What the Human Said [video]",
+   "titre_fil": "OpenAI's AI Agents Got Married. Look at What the Human Said [video]",
+   "type": "article",
+   "videos": [
+    "IGUfJeCfVQQ"
+   ]
+  },
+  "51072748": {
+   "auteur": "alexbw",
+   "date": 1798371130,
+   "fil": "51069669",
+   "id": "51072748",
+   "mots": [
+    "automation"
+   ],
+   "texte": "Hi, founder of Osmo here. Teaching AI to smell is my life's mission. I've been studying our sense of smell for the last 20 years, did a PhD in olfactory neuroscience and then got into AI/ML and exited a couple companies in the space before ending up at Google. I started the digital olfaction group at Google Brain, and spun it out into Osmo.\n\nThere's three steps to digitizing a sense. You have to read the world (for vision, optics and sensors), then understand or map it (RGB, JPEG, CNNs), then write it back out again (inkjet printer, LED displays)\n\nThe devices to accurately read the world have been around for about 100 years, they're called spectrometers. The devices being discussed in this thread are called MOX sensors, which have low sensitivity and selectivity, and poison over time. Their sensing mechanism requires the physical degradation of the sensor itself, so they do not last long. This is why you've never heard of a truly working \"e-nose\". E-noses are all garbage.\n\nHowever, spectrometers of various kinds can be as good as a human nose, and some (although they get pricey, >$1M) are better than a dog's nose. The trouble is they throw off terabytes of data that not many people have taken a close look at, much less recorded. Some of these spectrometers, btw, are portable, and can leave the lab. That's the read part.\n\nNobody has collected much data of the sensor type, nor of the human psychophysical type (people smelling, and saying \"this is cinnamon\" or \"this is more inte […]",
+   "titre_fil": "Ask HN: How Would AI Smell?",
+   "type": "commentaire",
+   "videos": [
+    "eAEYPIgKwpI"
+   ]
+  },
+  "51078364": {
+   "auteur": "manux81",
+   "date": 1798406663,
+   "fil": "51078363",
+   "id": "51078364",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "I’m experimenting with HelenOS and Claude to explore and test one of my ideas. What do you think about it? Watch -> https://youtu.be/EEH_Fsi1myI",
+   "titre_fil": "[dead]",
+   "type": "commentaire",
+   "videos": [
+    "EEH_Fsi1myI"
+   ]
+  },
+  "51080590": {
+   "auteur": "shevy-java",
+   "date": 1798423303,
+   "fil": "51079836",
+   "id": "51080590",
+   "mots": [
+    "LLM",
+    "agent",
+    "agents"
+   ],
+   "texte": "> Projects migrated to Codeberg, where LLM content is banned\n\nThe rise of AI slop intensified that migration, but codeberg\nis actually pretty solid. The default user interface is somewhat\nsimilar to github - and nowhere near as complicated as gitlab.\n\nSo while I agree that AI drives more people to Codeberg, I don't\nthink this was the only or necessary the biggest driver per se.\n\nFor instance, https://git.devuan.org/Daemonratte/gtk2-ng arose\nnot because of AI slop but because of the gtk-devs narrowing gtk\nto a GNOMEy-only toolkit now (and of course old legacy applications\nrunning gtk2, having no maintainers, before that. See also the comment by gtk devs that GTK5 will be wayland-only, so xorg-users will be weeded out here).\n\n> I use AI for my open source projects. Even though I’ve disabled pull requests and locked down issues to contributors, the slop bug reports are coming from inside the house.\n\nWell - if you lock away human contributors to begin with, then AI slop won.\n\nIt is not really open source if you work on it solo only.\n\n> For some reason, AI agents are obsessed with filing bug reports that don’t matter or aren’t real.\n\nNot surprising. AI agents are AI spam bots.\n\n> I don’t think Codeberg, SourceHut, or similar GitHub alternatives will be able to restore the open source community we enjoyed in the 2010s.\n\nIt is not possible anyway due to the rise of AI. I think the humans who don't\nuse AI (that's including me), will eventually die out with regards to their own projec […]",
+   "titre_fil": "Open Source Is Broken",
+   "type": "commentaire",
+   "videos": [
+    "wO6C70QaWSM"
+   ]
+  },
+  "51081299": {
+   "auteur": "erickhill",
+   "date": 1798428345,
+   "fil": "51081299",
+   "id": "51081299",
+   "mots": [
+    "agentic"
+   ],
+   "texte": "Meredith Whittaker explains risks of Agentic AI [video]",
+   "titre_fil": "Meredith Whittaker explains risks of Agentic AI [video]",
+   "type": "article",
+   "videos": [
+    "1iT2IlCkCE8"
+   ]
+  },
+  "51082653": {
+   "auteur": "Lerc",
+   "date": 1798438257,
+   "fil": "51080177",
+   "id": "51082653",
+   "mots": [
+    "Claude"
+   ],
+   "texte": "I have been pulling together bits I have worked in for a while.  I had a tile and sprite based display mode on the rp2350 that generated scanlines on the fly.\n\nI added a framebuffer mode that uses an 8 bit per pixel luminance channel, with a subsampled 4 bit indexed chroma channel.   That makes the colour information 1/8th of the brightness, and I managed to get it compositing along with the tiles and sprite layers.\n\nI got Claude to knock up a dummy FPS level renderer to test it out using the rp2350's interpolators to d texture triangles, and it was fast enough that I could get rid of the back buffer, rendering half of the next frame while the other half of the frame is being output\n\nThere's mquickjs on GitHub that is a slightly incompatible but lighter weight derivative of quickjs.  I added arrow functions and my own js-incompatable extensions. (It now has vec2 vec3 and vec4 as primitives)\n\nGot that up and running and on the rp2350 and can use the display modes.\n\nIt boots to an interesting shell/JavaScript repl.  If you type JavaScript it evaluates it and gives you the result. If you type commands with parameters it runs those.\n\n    4*Math.sin(20) \n\nOutputs 3.6517810029105107\n\n    cat hello/main.js | wc\n\nOutputs 32 99 1101\n\nI have taken an old usb hub and taken the insides out. And making a board with 2 usb A ports, an hdmi and a SD card slot.  The in port of the hub was usb b, so I have a usb c going out to there now.\n\nI have a tiny rp2350 board to put in there and if it al […]",
+   "titre_fil": "Ask HN: What are you building in your Christmas holidays?",
+   "type": "commentaire",
+   "videos": [
+    "q3QQspGVSYs"
+   ]
+  },
+  "51086516": {
+   "auteur": "haxiomic",
+   "date": 1798460981,
+   "fil": "51079241",
+   "id": "51086516",
+   "mots": [
+    "Anthropic"
+   ],
+   "texte": "For reference, last time Anthropic was allowed to kill it bombed a girls school, killing 120 children and 30 adults\n\nDario on the bombing, says a human made the final call, this is what the engineer is proposing to remove\n[0] https://youtube.com/shorts/7DOQlIQxz5M?is=zTue4AbMoXmIYWd9",
+   "titre_fil": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "type": "commentaire",
+   "videos": [
+    "7DOQlIQxz5M"
    ]
   }
  }
